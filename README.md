@@ -16,21 +16,21 @@ AGENTS.md 规范层 —— 告诉任何 agent 怎么维护这个库（核心配�
 
 ## 目录
 
-| 路径 | 作用 |
-| --- | --- |
-| `raw/companies/` | 上市公司档案：126 个申万二级行业 · 5,569 篇，不可变 |
-| `raw/daily/` | 每日信息检索：公告日报、盘后、龙虎榜、资金异动、机构调研 |
-| `raw/assets/` | 附件目录（过渡期仍用 `04_Resources/attachments`） |
-| `wiki/index.md` | 内容字典：所有页面 + 一句话摘要，**先读它** |
-| `wiki/log.md` | 时间线：ingest / query / lint 记录 |
-| `wiki/overview.md` | 认知地图、活跃线索 |
-| `wiki/syntheses/` | 行业与专题研判（当前主产出形态） |
-| `wiki/sources/` | 来源摘要页（一组同源材料一篇） |
-| `wiki/concepts/` | 分析方法与陷阱清单 |
-| `AGENTS.md` | **Schema**：结构、约定、三种工作流，agent 必读 |
-| `CLAUDE.md` | Claude Code 兼容入口，指向 `AGENTS.md` |
-| `tools/wiki_search.py` | 全库 BM25 检索（零依赖） |
-| `tools/wiki_lint.py` | 体检：死链、孤儿页、index 覆盖、frontmatter |
+| 路径                     | 作用                                     |
+| ---------------------- | -------------------------------------- |
+| `raw/companies/`       | 上市公司档案：126 个申万二级行业 · 5,569 篇，不可变       |
+| `raw/daily/`           | 每日信息检索：公告日报、盘后、龙虎榜、资金异动、机构调研           |
+| `raw/assets/`          | 附件目录（过渡期仍用 `04_Resources/attachments`） |
+| `wiki/index.md`        | 内容字典：所有页面 + 一句话摘要，**先读它**              |
+| `wiki/log.md`          | 时间线：ingest / query / lint 记录           |
+| `wiki/overview.md`     | 认知地图、活跃线索                              |
+| `wiki/syntheses/`      | 行业与专题研判（当前主产出形态）                       |
+| `wiki/sources/`        | 来源摘要页（一组同源材料一篇）                        |
+| `wiki/concepts/`       | 分析方法与陷阱清单                              |
+| `AGENTS.md`            | **Schema**：结构、约定、三种工作流，agent 必读        |
+| `CLAUDE.md`            | Claude Code 兼容入口，指向 `AGENTS.md`        |
+| `tools/wiki_search.py` | 全库 BM25 检索（零依赖）                        |
+| `tools/wiki_lint.py`   | 体检：死链、孤儿页、index 覆盖、frontmatter         |
 
 ## 怎么用
 
