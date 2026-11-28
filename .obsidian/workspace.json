@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian使用练习/欢迎.md",
+                "file": "AGENTS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欢迎"
+              "title": "AGENTS"
             }
           }
         ]
@@ -217,21 +217,35 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "860c2c26d1469899",
+  "active": "5db9566c0f2848c0",
   "lastOpenFiles": [
+    "wiki/syntheses/城商行Ⅱ.md",
+    "wiki/syntheses",
+    "wiki/entities",
+    "wiki/comparisons",
+    "raw/assets",
+    "tools/wiki_search.py",
+    "tools/wiki_lint.py",
+    "tools",
+    "wiki/sources/2026-10-21-城商行Ⅱ公司档案集.md",
+    "wiki/sources/2026-09-30-城商行Ⅱ·深读.md",
+    "wiki/sources",
+    "wiki/concepts/银行股分析框架.md",
+    "wiki/concepts",
+    "wiki/overview.md",
+    "wiki/log.md",
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md~RF3290967.TMP",
+    "obsidian使用练习/欢迎.md",
+    "wiki/industry/城商行Ⅱ.md",
     "02_Company_Analysis/城商行Ⅱ/601229_SH_上海银行.md",
     "未命名.canvas",
-    "未命名.base",
-    "obsidian使用练习/未命名 1",
-    "obsidian使用练习/未命名",
-    "obsidian使用练习/欢迎.md",
-    "obsidian使用练习",
     "02_Company_Analysis/环境治理/000068_SZ_华控赛格.md",
     "00_Inbox/剪藏/README-剪藏说明.md",
     "01_Daily/2026-11-13_龙虎榜明细.md",
     "01_Daily/2026-11-13_资金异动.md",
     "01_Daily/2026-11-13_公告机会日报-盘后.md",
-    "00_Inbox/剪藏/剪藏池.base",
     "00_Inbox/剪藏/2026-11-13 交易型开放式指数基金 - 维基百科，自由的百科全书.md",
     "00_Inbox/剪藏/2026-11-13 财经资讯早知道【11月13日 星期五】_腾讯新闻.md",
     "00_Inbox/剪藏/2026-11-13 11月11日东方财富财经晚报（附新闻联播） _ 东方财富网.md",
@@ -243,20 +257,6 @@
     "01_Daily/2026-10-30_资金异动.md",
     "01_Daily/2026-11-02_601021_三季报点评.md",
     "07_行业研究/申万行业结构图.canvas",
-    "00_Inbox/剪藏",
-    "03_Technical/Tools/clip.ps1",
-    "05_Templates/剪藏模板.md",
-    "01_Daily/00_情报总览.md",
-    "00_Dashboard.md",
-    "00_新转换文档索引.md",
-    "08_审计与质地/优质生意池.base",
-    "08_审计与质地/审计风险榜.base",
-    "08_审计与质地/01_优质生意池.md",
-    "08_审计与质地/00_财务审计总览.md",
-    "07_行业研究/00_行业景气度总览.md",
-    "07_行业研究/01_全行业排行明细.md",
-    "02_Company_Analysis/化妆品/603605_SH_珀莱雅.md",
-    "07_行业研究/行业景气排行.base",
     "00_Inbox/Archive/未命名.canvas",
     "Inbox/未命名.canvas"
   ]
