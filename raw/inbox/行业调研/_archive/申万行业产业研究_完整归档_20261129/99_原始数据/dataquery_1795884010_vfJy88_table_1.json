@@ -1,0 +1,30 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至10月电网投资完成额、风电新增装机容量、动力电池装车量月度数据",
+  "TableName": "2026年1月至10月电网投资完成额、风电新增装机容量、动力电池装车量月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:电网基本建设投资完成额:累计值(Wind)",
+      "Dimensions": "亿人民币元",
+      "EnDimensions": "100m cny",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261102"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

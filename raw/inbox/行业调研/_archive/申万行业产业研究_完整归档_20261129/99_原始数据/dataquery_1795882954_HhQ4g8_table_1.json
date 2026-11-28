@@ -1,0 +1,110 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "中国多晶硅月度产量与产能、光伏玻璃2.0mm镀膜价格，2026年1月至11月",
+  "TableName": "中国多晶硅月度产量与产能、光伏玻璃2.0mm镀膜价格，2026年1月至11月",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "(停止)中国:现货价(平均价):光伏玻璃(3.2mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "(停止)中国:现货价(平均价):光伏玻璃(2.0mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "(停止)中国:现货价(最低价):光伏玻璃(3.2mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "(停止)中国:现货价(最低价):光伏玻璃(2.0mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "(停止)中国:现货价(最高价):光伏玻璃(3.2mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "(停止)中国:现货价(最高价):光伏玻璃(2.0mm镀膜)(根据新闻整理)",
+      "Dimensions": "人民币元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

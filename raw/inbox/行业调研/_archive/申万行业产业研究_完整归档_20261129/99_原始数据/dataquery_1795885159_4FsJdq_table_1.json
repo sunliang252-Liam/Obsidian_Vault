@@ -1,0 +1,206 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至11月黄金现货（AU9999）和白银现货（AG9999）月度均价",
+  "TableName": "2026年1月至11月黄金现货（AU9999）和白银现货（AG9999）月度均价",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "上海金交所:最低价:黄金现货:Au99.95(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "上海金交所:最低价:黄金现货:Au100g(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "上海金交所:最高价:黄金现货:iAu9999(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "上海金交所:加权平均价:黄金现货:Au99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "上海金交所:最高价:黄金现货:Au100g(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "上海金交所:最低价:黄金现货:Au99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "上海金交所:加权平均价:黄金现货:Au99.95(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "上海金交所:最高价:黄金现货:Au99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "上海金交所:最高价:黄金现货:Au99.95(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "上海金交所:加权平均价:黄金现货:iAu9999(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "上海金交所:最低价:黄金现货:iAu9999(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col13",
+      "Name": "上海金交所:加权平均价:黄金现货:Au100g(上海黄金交易所)",
+      "Dimensions": "人民币元/克",
+      "EnDimensions": "cny/g",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

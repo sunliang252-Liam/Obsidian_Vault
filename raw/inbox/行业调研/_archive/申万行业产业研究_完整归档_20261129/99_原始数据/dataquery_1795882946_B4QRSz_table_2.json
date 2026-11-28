@@ -1,0 +1,334 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "光伏产业链主要环节产品人民币现货价格：多晶硅致密料、N型硅片、单晶PERC电池片、TOPCon组件，最近半年周度价格",
+  "TableName": "光伏产业链主要环节产品人民币现货价格：多晶硅致密料、N型硅片、单晶PERC电池片、TOPCon组件，最近半年周度价格",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "光伏行业综合价格指数(SPI):硅片(SolarZoom)",
+      "Dimensions": "2014年5月30日=100",
+      "EnDimensions": "2014.05.30=100",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261116"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "现货价(周平均价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "现货价(周最低价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col13",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col14",
+      "Name": "现货价(周最高价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col15",
+      "Name": "现货价(周平均价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col16",
+      "Name": "现货价(周最低价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col17",
+      "Name": "现货价(周最高价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col18",
+      "Name": "现货价(周平均价):单晶硅片(125mm×125mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20160804"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col19",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col20",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col21",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

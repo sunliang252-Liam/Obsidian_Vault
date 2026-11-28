@@ -1,0 +1,62 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "2026年1月至11月黄金现货（AU9999）和白银现货（AG9999）月度均价",
+  "TableName": "2026年1月至11月黄金现货（AU9999）和白银现货（AG9999）月度均价",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "上海金交所:加权平均价:白银现货:Ag99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "上海金交所:最低价:白银现货:Ag99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "上海金交所:最高价:白银现货:Ag99.99(上海黄金交易所)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261104"
+        }
+      ],
+      "EdbSource": "上海黄金交易所",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

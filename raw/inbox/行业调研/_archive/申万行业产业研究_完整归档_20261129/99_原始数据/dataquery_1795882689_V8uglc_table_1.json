@@ -1,0 +1,78 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "光伏行业产业链各环节（多晶硅、硅片、电池片、组件）最近几个月的产量、价格和产能利用率数据",
+  "TableName": "光伏行业产业链各环节（多晶硅、硅片、电池片、组件）最近几个月的产量、价格和产能利用率数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:产量:多晶硅(Wind)",
+      "Dimensions": "吨",
+      "EnDimensions": "ton",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260916"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "产量:硅片(根据新闻整理)",
+      "Dimensions": "万千瓦",
+      "EnDimensions": "10000 kw",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260520"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "产量:电池片(根据新闻整理)",
+      "Dimensions": "万千瓦",
+      "EnDimensions": "10000 kw",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260520"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "苏美达:产量:光伏组件(公司公告)",
+      "Dimensions": "兆瓦",
+      "EnDimensions": "mw",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260719"
+        }
+      ],
+      "EdbSource": "公司公告",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

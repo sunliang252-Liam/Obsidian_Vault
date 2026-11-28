@@ -1,0 +1,64 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "申万光伏设备指数（801735.SI）最近一年涨跌幅、最新市盈率、市净率、总市值",
+  "TableName": "申万光伏设备指数（801735.SI）最近一年涨跌幅、最新市盈率、市净率、总市值",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "Wind代码",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "证券简称",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "近一年涨跌幅",
+      "Dimensions": "%",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "20251130~20261129"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "最新市净率",
+      "Dimensions": "倍",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "20261127"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "最新总市值",
+      "Dimensions": "元",
+      "DataType": "double"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "最新市盈率",
+      "DataType": "double"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "交易时间",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "日期",
+      "DataType": "string"
+    }
+  ],
+  "language": "中文"
+}

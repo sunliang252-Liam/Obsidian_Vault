@@ -1,0 +1,30 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "2026年1月至10月工业机器人产量、制造业PMI、金属切削机床产量月度数据",
+  "TableName": "2026年1月至10月工业机器人产量、制造业PMI、金属切削机床产量月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:制造业PMI(国家统计局)",
+      "Dimensions": "%",
+      "EnDimensions": "%",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261031"
+        }
+      ],
+      "EdbSource": "国家统计局",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

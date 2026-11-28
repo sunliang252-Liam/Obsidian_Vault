@@ -1,0 +1,190 @@
+{
+  "TableId": "table_3",
+  "State": "200",
+  "NewName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "TableName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:吉林:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:山西:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:广西:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:广东:最高价(含税):铜(1#)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "四川:平均价:铜(1#电解铜,阴极铜)(四川省发展和改革委员会)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261106"
+        }
+      ],
+      "EdbSource": "四川省发展和改革委员会",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "中国:辽宁:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "中国:广东:最低价(含税):铜(1#)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "全球:实际市场价格:铜(国际货币基金组织)",
+      "Dimensions": "美元/公吨",
+      "EnDimensions": "usd/mt",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261111"
+        }
+      ],
+      "EdbSource": "国际货币基金组织",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "中国:湖北:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "中国:四川:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "中国:黑龙江:平均价(不含税):铜(二号,92-93%)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

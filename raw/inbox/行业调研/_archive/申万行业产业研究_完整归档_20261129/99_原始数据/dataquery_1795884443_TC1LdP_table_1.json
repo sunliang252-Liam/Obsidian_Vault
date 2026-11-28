@@ -1,0 +1,62 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "东方电缆、大金重工、三一重能、思源电气、特变电工、国轩高科、欣旺达、鸣志电器、科华数据、盛弘股份2026年三季报的营业收入、归母净利润、销售毛利率",
+  "TableName": "东方电缆、大金重工、三一重能、思源电气、特变电工、国轩高科、欣旺达、鸣志电器、科华数据、盛弘股份2026年三季报的营业收入、归母净利润、销售毛利率",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "Wind代码",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "证券简称",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "2026年三季报归母净利润",
+      "Dimensions": "亿元",
+      "EnDimensions": "100m unit",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "9M FY2026"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "记账本位币",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "2026年三季报营业收入",
+      "Dimensions": "亿元",
+      "EnDimensions": "100m unit",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "9M FY2026"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "2026年三季报销售毛利率",
+      "Dimensions": "%",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "Q3 FY2026"
+        }
+      ]
+    }
+  ],
+  "language": "中文"
+}

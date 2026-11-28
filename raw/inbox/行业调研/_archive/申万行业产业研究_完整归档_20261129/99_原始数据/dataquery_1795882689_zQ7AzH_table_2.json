@@ -1,0 +1,894 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "光伏行业产业链各环节（多晶硅、硅片、电池片、组件）最近几个月的产量、价格和产能利用率数据",
+  "TableName": "光伏行业产业链各环节（多晶硅、硅片、电池片、组件）最近几个月的产量、价格和产能利用率数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:现货价:进口多晶硅料(SolarZoom)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261116"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "中国:进口平均单价:已装在组件内或组装成块的光电池(85414300)(海关统计数据平台)",
+      "Dimensions": "美元/个",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "现货价(周平均价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "现货价(周最低价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "现货价(周最高价):单晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20201202"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "(停止)中国:市场价:单晶硅片(156mm×156mm,一线厂商)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250512"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "现货价(周平均价):单晶硅片(125mm×125mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20160804"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col13",
+      "Name": "(停止)中国:市场价:单晶硅片(156mm×156mm,二线厂商)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20211206"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col14",
+      "Name": "(停止)中国:平均价:多晶硅(复投料)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250721"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col15",
+      "Name": "中国:出口平均单价:已装在组件内或组装成块的光电池(85414300)(海关统计数据平台)",
+      "Dimensions": "美元/个",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col16",
+      "Name": "(停止)中国:平均价:多晶硅(颗粒硅)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250721"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col17",
+      "Name": "中国:平均价:多晶硅(N型颗粒硅)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col18",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col19",
+      "Name": "中国:现货价(平均价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col20",
+      "Name": "中国:出口平均单价:7.5cm≤直径≤15.24cm的单晶硅切片(38180011)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col21",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col22",
+      "Name": "(停止)中国:平均价:单晶HJT电池片(G12半片,双面纯银)(Wind)",
+      "Dimensions": "美元/瓦",
+      "EnDimensions": "cny/w",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250508"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col23",
+      "Name": "(停止)中国:平均价:单晶HJT电池片(G12半片,50%银包铜)(Wind)",
+      "Dimensions": "美元/瓦",
+      "EnDimensions": "cny/w",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250508"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col24",
+      "Name": "中国:进口平均单价:直径>15.24cm的单晶硅切片(38180019)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260520"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col25",
+      "Name": "(停止)中国:平均价:N型多晶硅(全球太阳能追踪系统)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col26",
+      "Name": "中国:市场价:多晶硅(一级,太阳能级,国产)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260309"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col27",
+      "Name": "(停止)中国:平均价:多晶硅(致密料)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250721"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col28",
+      "Name": "中国:现货价(最高价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col29",
+      "Name": "(停止)中国:平均价:N型多晶硅(全球太阳能追踪系统)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col30",
+      "Name": "(停止)中国:平均价:多晶硅(菜花料)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250721"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col31",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col32",
+      "Name": "中国:现货价(最低价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col33",
+      "Name": "中国:平均价格指数:多晶硅(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col34",
+      "Name": "中国:平均价:N型多晶硅料(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col35",
+      "Name": "现货价(周最高价):光伏级多晶硅(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col36",
+      "Name": "中国:进口均价:多晶硅:当月值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col37",
+      "Name": "中国:平均价:多晶硅(电子级)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col38",
+      "Name": "中国:平均价:多晶硅(海外光伏级)(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col39",
+      "Name": "(停止)中国:现货价(最低价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col40",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(182-183.75mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250501"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col41",
+      "Name": "中国:出口平均单价:直径>15.24cm的单晶硅切片(38180019)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260320"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col42",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col43",
+      "Name": "中国:现货价:国产多晶硅料(一级料)(SolarZoom)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261116"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col44",
+      "Name": "(停止)中国:现货价(最高价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "cny/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col45",
+      "Name": "光伏行业综合价格指数(SPI):电池片(SolarZoom)",
+      "Dimensions": "2014年5月30日=100",
+      "EnDimensions": "2014.05.30=100",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261116"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col46",
+      "Name": "中国:进口价格:多晶硅(28046190)(海关总署)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col47",
+      "Name": "中国:出口价格:多晶硅(28046190)(海关总署)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col48",
+      "Name": "现货价(周平均价):光伏级多晶硅(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col49",
+      "Name": "现货价(周最低价):光伏级多晶硅(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col50",
+      "Name": "中国:进口均价:多晶硅:累计值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col51",
+      "Name": "现货价(周平均价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col52",
+      "Name": "现货价(周最低价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col53",
+      "Name": "现货价(周最高价):多晶硅片(156mm×156mm)(Wind)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col54",
+      "Name": "(停止)中国:现货价(平均价):单晶P型硅片(210mm,150μm)(根据新闻整理)",
+      "Dimensions": "美元/片",
+      "EnDimensions": "usd/unit",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250123"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col55",
+      "Name": "现货价(周平均价):次级多晶硅(Wind)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20210804"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col56",
+      "Name": "中国:进口平均单价:7.5cm≤直径≤15.24cm的单晶硅切片(38180011)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260512"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

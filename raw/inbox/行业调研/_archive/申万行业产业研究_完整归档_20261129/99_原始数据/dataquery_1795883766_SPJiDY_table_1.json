@@ -1,0 +1,19 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "申万一级行业与其下属二级行业的从属关系清单，列出每个一级行业下包含哪些二级行业",
+  "TableName": "申万一级行业与其下属二级行业的从属关系清单，列出每个一级行业下包含哪些二级行业",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "申万一级行业",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "该申万一级行业下的二级行业数量",
+      "DataType": "long"
+    }
+  ],
+  "language": "中文"
+}

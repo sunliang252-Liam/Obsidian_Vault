@@ -1,0 +1,74 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "光伏产业链主要上市公司通威股份、大全能源、协鑫科技、隆基绿能、晶科能源、晶澳科技、天合光能、爱旭股份、钧达股份、福斯特、福莱特、阳光电源2026年三季报的营业收入、归母净利润、毛利率、销售净利率",
+  "TableName": "光伏产业链主要上市公司通威股份、大全能源、协鑫科技、隆基绿能、晶科能源、晶澳科技、天合光能、爱旭股份、钧达股份、福斯特、福莱特、阳光电源2026年三季报的营业收入、归母净利润、毛利率、销售净利率",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "Wind代码",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "证券简称",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "2026年三季报归母净利润",
+      "Dimensions": "亿元",
+      "EnDimensions": "100m unit",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "9M FY2026"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "记账本位币",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "2026年三季报营业收入",
+      "Dimensions": "亿元",
+      "EnDimensions": "100m unit",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "9M FY2026"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "2026年三季报销售毛利率",
+      "Dimensions": "%",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "Q3 FY2026"
+        }
+      ]
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "2026年三季报销售净利率",
+      "Dimensions": "%",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "Q3 FY2026"
+        }
+      ]
+    }
+  ],
+  "language": "中文"
+}

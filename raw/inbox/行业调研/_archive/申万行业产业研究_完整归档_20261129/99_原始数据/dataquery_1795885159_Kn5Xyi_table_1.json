@@ -1,0 +1,78 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至11月碳酸锂、电解钴、电解镍现货月度均价",
+  "TableName": "2026年1月至11月碳酸锂、电解钴、电解镍现货月度均价",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:进口平均单价:锂的碳酸盐(28369100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:出口平均单价:锂的碳酸盐(28369100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "欧洲:报价:电解钴(99.8%)(根据新闻整理)",
+      "Dimensions": "美元/磅",
+      "EnDimensions": "usd/pound",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": ""
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:现货平均价:电解镍(1#)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光伏产业信息层级全景｜2026年11月</title>
+<style>
+  :root{
+    --ink:#12181f; --sub:#5b6672; --line:#e3e7ec; --bg:#fbfcfd;
+    --accent:#0b6b5b; --accent2:#c47f19; --warn:#a8321f; --chip:#eef4f2;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans CJK JP","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75; font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px; margin:0 auto; padding:clamp(20px,4vw,56px) clamp(16px,4vw,40px) 80px;}
+  header.top{border-bottom:3px solid var(--ink); padding-bottom:20px; margin-bottom:36px;}
+  .kicker{font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.4rem); line-height:1.3; margin:.35em 0 .3em; letter-spacing:-.01em;}
+  .meta{font-size:.85rem; color:var(--sub); display:flex; flex-wrap:wrap; gap:6px 18px;}
+  h2{font-size:clamp(1.15rem,2.6vw,1.45rem); margin:2.6em 0 .7em; padding-left:12px; border-left:5px solid var(--accent); line-height:1.45;}
+  h3{font-size:1.02rem; margin:1.8em 0 .5em; color:var(--accent);}
+  h4{font-size:.95rem; margin:1.3em 0 .35em;}
+  p{margin:.6em 0;}
+  small,.note{font-size:.82rem; color:var(--sub);}
+  .lede{font-size:1.02rem; color:#26303a;}
+  .grid{display:grid; gap:14px;}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr));}
+  @media(max-width:760px){.g2,.g3,.g4{grid-template-columns:1fr;}}
+  .card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px;}
+  .card .lbl{font-size:.76rem; color:var(--sub); letter-spacing:.06em;}
+  .card .val{font-size:1.34rem; font-weight:700; margin:.15em 0 .1em; letter-spacing:-.01em;}
+  .card .val.neg{color:var(--warn);}
+  .card .val.pos{color:var(--accent);}
+  .tblwrap{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:14px 0; border:1px solid var(--line); border-radius:10px; background:#fff;}
+  table{border-collapse:collapse; width:100%; font-size:.88rem; min-width:560px;}
+  th,td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top;}
+  th{background:#f2f5f7; font-weight:700; font-size:.82rem; color:#2c3742; white-space:nowrap;}
+  tr:last-child td{border-bottom:none;}
+  td.num,th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap;}
+  .tblwrap.narrow table{min-width:520px;}
+  ul,ol{margin:.5em 0 .8em; padding-left:1.3em;}
+  li{margin:.3em 0;}
+  blockquote{
+    margin:1.2em 0; padding:12px 18px; background:var(--chip);
+    border-left:4px solid var(--accent); border-radius:0 8px 8px 0; font-size:.92rem; color:#22303a;
+  }
+  .chip{display:inline-block; background:var(--chip); color:var(--accent); font-size:.74rem;
+    padding:2px 9px; border-radius:20px; margin-right:6px; font-weight:600;}
+  .chip.warn{background:#fbeceb; color:var(--warn);}
+  .chip.amb{background:#fdf3e2; color:var(--accent2);}
+  /* chain */
+  .chain{display:flex; flex-wrap:wrap; gap:8px; align-items:stretch; margin:16px 0;}
+  .node{flex:1 1 130px; background:#fff; border:1px solid var(--line); border-top:3px solid var(--accent);
+    border-radius:8px; padding:10px 12px; min-width:120px;}
+  .node .nm{font-weight:700; font-size:.92rem;}
+  .node .ds{font-size:.76rem; color:var(--sub); line-height:1.5; margin-top:2px;}
+  .node.aux{border-top-color:var(--accent2);}
+  /* bar chart */
+  .chart{background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 18px 12px; margin:16px 0;}
+  .chart .ttl{font-size:.86rem; font-weight:700; margin-bottom:14px;}
+  .row{display:grid; grid-template-columns:64px 1fr 62px; gap:10px; align-items:center; margin-bottom:7px; font-size:.8rem;}
+  .row .k{color:var(--sub); text-align:right; font-variant-numeric:tabular-nums;}
+  .track{background:#f1f4f6; border-radius:4px; height:17px; overflow:hidden;}
+  .fill{height:100%; background:linear-gradient(90deg,#12806d,#3aa891); border-radius:4px;}
+  .fill.b{background:linear-gradient(90deg,#c47f19,#e0a94a);}
+  .row .v{font-variant-numeric:tabular-nums; text-align:right; font-weight:600;}
+  .legend{font-size:.75rem; color:var(--sub); margin-top:10px;}
+  footer{margin-top:56px; padding-top:18px; border-top:1px solid var(--line); font-size:.78rem; color:var(--sub);}
+  .hr{height:1px; background:var(--line); margin:34px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="kicker">Industry Intelligence · 产业信息层级</div>
+  <h1>光伏产业信息层级全景</h1>
+  <div class="meta">
+    <span>数据截至 2026-11-27（行情）/ 2026-11-25（现货价）</span>
+    <span>报告日 2026-11-29</span>
+    <span>口径：中国为主，全球需求含预测</span>
+  </div>
+</header>
+
+<p class="lede">本报告把光伏行业拆成<b>六层可查询、可更新的信息结构</b>：从行业总览、产业链结构，到环节量价、供需格局、政策制度，再到公司映射与估值交易。每层均给出<strong>具体字段、当前取值、数据来源与更新频率</strong>，可直接作为日常跟踪表使用。</p>
+
+<h2>一、结论摘要</h2>
+<div class="grid g4">
+  <div class="card"><div class="lbl">多晶硅致密料（11/25）</div><div class="val pos">40.0 元/kg</div><div class="note">较 7 月低点 32.1 元 +24.6%，连续 9 周持平</div></div>
+  <div class="card"><div class="lbl">电池片价格指数（11/16）</div><div class="val pos">7.01</div><div class="note">较 7 月低点 6.08 +15.3%，年内仍低于 1 月 9.09</div></div>
+  <div class="card"><div class="lbl">国内装机 1–9 月</div><div class="val neg">110.83 GW</div><div class="note">同比 −54%，高基数来自 2025 年抢装</div></div>
+  <div class="card"><div class="lbl">申万光伏设备指数</div><div class="val neg">近一年 −39.7%</div><div class="note">PB 2.13 倍，PE 46.8 倍（亏损致失真）</div></div>
+</div>
+
+<ol>
+  <li><b>价格是唯一已经反转的变量，但不是全链条反转。</b>硅料、硅片、电池片价格自 7–8 月低点回升 15%–25%，而组件价格基本没动——涨价卡在"能否向下游顺价"这一环，这是当前产业链最核心的观察点。</li>
+  <li><b>需求端处于十年级别负增长。</b>国内 1–9 月装机同比 −54%，全球 2026 年预计同比下滑；海外出口量基本持平（1–10 月 4.446 亿个 vs 4.429 亿个，+0.4%），但出口金额 1–9 月 +14.6%，说明<b>量的支撑来自海外、价的支撑来自上游</b>。</li>
+  <li><b>供给过剩是"2 倍于需求"的量级。</b>硅料产能约 350 万吨、全行业产能超 1000GW，对应 2026 年全球需求 500–550GW；多晶硅开工率不足 40%。</li>
+  <li><b>出清靠制度而非行政命令。</b>能耗能效三项强标 + 制造规范条件（改扩建组件效率 ≥24%）于 <b>2027 年 1 月 1 日</b>执行，测算可淘汰 20%–30% 产能，是最近的一个确定性事件窗口。</li>
+  <li><b>报表端已见分化。</b>2026 前三季度，一体化组件与硅料环节全线亏损（通威 −67.6 亿、隆基 −47.1 亿、晶澳 −36.4 亿、晶科 −33.7 亿），而逆变器与胶膜逆势盈利（阳光电源 +66.0 亿、福斯特 +11.3 亿），环节选择比行业判断更重要。</li>
+</ol>
+
+<h2>二、六层信息架构总表</h2>
+<p>这是本报告的骨架。做行业研究时，任何一条信息都可以归入下面某一层；层级越靠上越稳定（结构），越靠下越高频（交易）。</p>
+
+<div class="tblwrap">
+<table>
+<thead>
+<tr><th>层级</th><th>信息内容</th><th>核心字段</th><th>数据来源</th><th>更新频率</th></tr>
+</thead>
+<tbody>
+<tr><td><b>L1 行业总览</b></td><td>行业属性、规模、周期定位、发展阶段</td><td>组件市场规模、全球装机、当前周期轮次、成长/周期属性拆分</td><td>协会（CPIA）、券商研究框架</td><td>年度 / 季度</td></tr>
+<tr><td><b>L2 产业链结构</b></td><td>主链、辅材、设备、系统集成的环节划分与价值分布</td><td>环节名称、工艺、投资强度、扩产周期、壁垒类型、代表企业</td><td>券商深度、招股书、公司公告</td><td>半年度</td></tr>
+<tr><td><b>L3 环节量价</b></td><td>各环节产量、产能、开工率、现货价、进出口量价</td><td>多晶硅/硅片/电池片/组件/玻璃/胶膜价格；产量；出口量额</td><td>Wind、SolarZoom、SMM、海关总署</td><td>周度 / 月度</td></tr>
+<tr><td><b>L4 供需与格局</b></td><td>产能 vs 需求、库存、集中度、出清进度</td><td>名义产能、需求预测、供需比、CR5、库存天数、开工率</td><td>协会、SMM、券商测算</td><td>月度 / 季度</td></tr>
+<tr><td><b>L5 政策与制度</b></td><td>标准、价格监管、兼并重组、电价机制</td><td>强标编号与生效日、效率门槛、成本核算通则、机制电价</td><td>工信部、发改委、市场监管总局</td><td>事件驱动</td></tr>
+<tr><td><b>L6 公司映射与估值</b></td><td>环节—标的对应、财务验证、估值与交易</td><td>营收、归母净利、毛利率、PE/PB、指数涨跌</td><td>Wind 财务与行情</td><td>季度 / 日度</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">说明：L1–L2 是"理解框架"，一年更新一次即可；L3–L4 是"跟踪主体"，决定你能不能提前一个季度看到拐点；L5 是"事件触发器"；L6 是"落地与验证"。</p>
+
+<h2>三、L1 行业总览：周期与成长的定位</h2>
+
+<h3>3.1 行业的双重属性</h3>
+<p>光伏是典型的<b>周期成长型</b>行业，两股力量同时作用，判断错配就会得出相反结论：</p>
+<div class="tblwrap narrow">
+<table>
+<thead><tr><th>周期类型</th><th>驱动因素</th><th>影响对象</th><th>当前状态</th></tr></thead>
+<tbody>
+<tr><td>政策周期</td><td>上网电价、补贴、招标机制</td><td>下游需求</td><td>136 号文后国内电价下行，2025 年抢装透支 2026 年需求</td></tr>
+<tr><td>产能周期</td><td>上下游扩产节奏错配（硅片/电池/组件 3 季度–1 年，硅料/玻璃 2 年）</td><td>价格与盈利</td><td>全行业产能超 1000GW，供需比约 2:1，处于出清中段</td></tr>
+<tr><td>技术周期</td><td>类摩尔定律的效率迭代（多晶→单晶→PERC→TOPCon→BC/钙钛矿）</td><td>竞争格局与龙头更替</td><td>TOPCon 为主流，BC 加速渗透，钙钛矿处 GW 级导入期</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>3.2 市场规模锚</h3>
+<ul>
+  <li>组件环节年市场规模约 <b>4500 亿元</b>（按上一年产业链价格与出货量测算）。</li>
+  <li>下游电站系统集成对应市场空间 <b>万亿级</b>。</li>
+  <li>中国在硅料、硅片、电池、组件各环节的全球产量占比均<b>超过 90%</b>（2025 年末口径：多晶硅 96.0%、硅片 96.2%、电池 91.3%、组件 80.1%）。</li>
+  <li>全球年新增装机 500–600GW，2030 年预计达 1000GW（太瓦时代）。</li>
+</ul>
+
+<blockquote><b>周期定位：</b>本轮产能过剩自 2023 年四季度开始，已持续约三年。与 2012 年（国内补贴接棒）、2018 年（海外平价接棒）不同，本轮<b>缺少明确的需求增量接力</b>，只能依赖"需求超预期"或"供给出清到位"两条路径，因此出清时间显著长于历史。</blockquote>
+
+<h2>四、L2 产业链结构：四条链、七个环节</h2>
+
+<h4>主产业链（制造端）</h4>
+<div class="chain">
+  <div class="node"><div class="nm">硅料</div><div class="ds">高纯多晶硅，纯度 6N–9N；重资产、强周期；单万吨投资 8–10 亿元</div></div>
+  <div class="node"><div class="nm">硅片</div><div class="ds">单晶为主；产品差异化低，核心拼成本与非硅成本</div></div>
+  <div class="node"><div class="nm">电池片</div><div class="ds">TOPCon 主流，BC/HJT 分化；新技术预期驱动行情</div></div>
+  <div class="node"><div class="nm">组件</div><div class="ds">核心是品牌力与可融资性（Tier1）；类 ToC，调价慢</div></div>
+</div>
+
+<h4>配套环节</h4>
+<div class="chain">
+  <div class="node aux"><div class="nm">辅材</div><div class="ds">胶膜、光伏玻璃、银浆、焊带、边框、石英坩埚、金刚线</div></div>
+  <div class="node aux"><div class="nm">设备</div><div class="ds">还原炉、单晶炉、切片机、串焊机；订单随资本开支波动</div></div>
+  <div class="node aux"><div class="nm">系统集成</div><div class="ds">逆变器、支架、储能；不参与主辅材价格博弈，逻辑独立</div></div>
+</div>
+
+<h3>4.1 各环节关键属性对照</h3>
+<div class="tblwrap">
+<table>
+<thead><tr><th>环节</th><th>投资强度</th><th>扩产周期</th><th>核心壁垒</th><th>定价特征</th><th>周期属性</th></tr></thead>
+<tbody>
+<tr><td>硅料</td><td>1 万吨约 8–10 亿元，5 万吨起具经济性</td><td>1.5–2 年建设 + 3–6 个月爬坡</td><td>能耗、纯度控制、电价</td><td>B2B，调价最快</td><td>最强</td></tr>
+<tr><td>硅片</td><td>中等</td><td>3 季度–1 年</td><td>成本、良率、细线化</td><td>B2B，跟随硅料传导</td><td>强</td></tr>
+<tr><td>电池片</td><td>中高（技术迭代快，设备折旧压力大）</td><td>3 季度–1 年</td><td>技术路线选择、效率</td><td>B2B，新技术期溢价</td><td>中强</td></tr>
+<tr><td>组件</td><td>中等</td><td>3 季度–1 年</td><td>品牌、渠道、可融资性</td><td>类 ToC，涨跌均滞后</td><td>中（下行期盈利反而扩张）</td></tr>
+<tr><td>光伏玻璃</td><td>高（单窑炉投资大）</td><td>1 年以上，冷修重启约半年</td><td>大窑炉规模、上游布局</td><td>刚性强，价格弹性大</td><td>强</td></tr>
+<tr><td>胶膜</td><td>低（轻资产）</td><td>短</td><td>配方、客户绑定、格局</td><td>成本加成</td><td>中</td></tr>
+<tr><td>逆变器</td><td>低</td><td>短</td><td>渠道、品牌、储能协同</td><td>海外溢价明显</td><td>弱（独立逻辑）</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote><b>结构性推论：</b>由于组件调价慢于上游，<b>产业链下行期组件的盈利反而相对扩张，上行期则被上游挤压</b>。这解释了为什么在 2026 年前三季度全链条亏损中，一体化组件企业的毛利率（晶科 4.3%、隆基 3.1%）仍高于纯硅料企业（大全 −34.8%）。</blockquote>
+
+<h2>五、L3 环节量价：已经反转的部分与没反转的部分</h2>
+
+<h3>5.1 价格：上游修复、中游反弹、下游未动</h3>
+
+<div class="chart">
+  <div class="ttl">多晶硅致密料现货均价（元/千克，周度，2026-06 至 2026-11）</div>
+  <div class="row"><div class="k">06 月</div><div class="track"><div class="fill" style="width:75%"></div></div><div class="v">33.75</div></div>
+  <div class="row"><div class="k">07 月</div><div class="track"><div class="fill" style="width:71.3%"></div></div><div class="v">32.10</div></div>
+  <div class="row"><div class="k">08 月</div><div class="track"><div class="fill" style="width:74.7%"></div></div><div class="v">33.62</div></div>
+  <div class="row"><div class="k">09 月</div><div class="track"><div class="fill" style="width:88.9%"></div></div><div class="v">40.00</div></div>
+  <div class="row"><div class="k">10 月</div><div class="track"><div class="fill" style="width:88.9%"></div></div><div class="v">40.00</div></div>
+  <div class="row"><div class="k">11 月</div><div class="track"><div class="fill" style="width:88.9%"></div></div><div class="v">40.00</div></div>
+  <div class="legend">数据：Wind，中国现货价（平均价），截至 2026-11-25；月内取周度均值。7 月低点至 11 月累计 +24.6%。</div>
+</div>
+
+<div class="chart">
+  <div class="ttl">电池片价格指数（SolarZoom，2014/5/30=100，周度，2026-01 至 2026-11）</div>
+  <div class="row"><div class="k">01 月</div><div class="track"><div class="fill b" style="width:82.6%"></div></div><div class="v">9.09</div></div>
+  <div class="row"><div class="k">02 月</div><div class="track"><div class="fill b" style="width:91.2%"></div></div><div class="v">10.03</div></div>
+  <div class="row"><div class="k">03 月</div><div class="track"><div class="fill b" style="width:83.1%"></div></div><div class="v">9.14</div></div>
+  <div class="row"><div class="k">04 月</div><div class="track"><div class="fill b" style="width:70.0%"></div></div><div class="v">7.70</div></div>
+  <div class="row"><div class="k">05 月</div><div class="track"><div class="fill b" style="width:68.2%"></div></div><div class="v">7.50</div></div>
+  <div class="row"><div class="k">06 月</div><div class="track"><div class="fill b" style="width:63.0%"></div></div><div class="v">6.93</div></div>
+  <div class="row"><div class="k">07 月</div><div class="track"><div class="fill b" style="width:55.3%"></div></div><div class="v">6.08</div></div>
+  <div class="row"><div class="k">08 月</div><div class="track"><div class="fill b" style="width:62.5%"></div></div><div class="v">6.88</div></div>
+  <div class="row"><div class="k">09 月</div><div class="track"><div class="fill b" style="width:63.7%"></div></div><div class="v">7.01</div></div>
+  <div class="row"><div class="k">10 月</div><div class="track"><div class="fill b" style="width:64.6%"></div></div><div class="v">7.11</div></div>
+  <div class="row"><div class="k">11 月</div><div class="track"><div class="fill b" style="width:63.7%"></div></div><div class="v">7.01</div></div>
+  <div class="legend">数据：Wind / SolarZoom，截至 2026-11-16。年初受银价上涨冲高后回落，7 月见底、8–10 月修复，11 月小幅回落。</div>
+</div>
+
+<div class="tblwrap">
+<table>
+<thead><tr><th>产品</th><th class="num">最新值</th><th>单位</th><th>日期</th><th>参考低点</th><th class="num">较低点</th><th>状态</th></tr></thead>
+<tbody>
+<tr><td>多晶硅（致密料）</td><td class="num">40.00</td><td>元/千克</td><td>2026-11-25</td><td>32.10（7 月）</td><td class="num" style="color:#0b6b5b">+24.6%</td><td>已修复至成本线附近</td></tr>
+<tr><td>单晶硅片（SPI 指数）</td><td class="num">13.99</td><td>指数</td><td>2026-11-16</td><td>12.75（7 月）</td><td class="num" style="color:#0b6b5b">+9.7%</td><td>跟随硅料传导</td></tr>
+<tr><td>电池片（SPI 指数）</td><td class="num">7.01</td><td>指数</td><td>2026-11-16</td><td>6.08（7 月）</td><td class="num" style="color:#0b6b5b">+15.3%</td><td>修复后小幅回落</td></tr>
+<tr><td>单晶 TOPCon 组件</td><td class="num">0.763</td><td>元/瓦</td><td>2026-04-15</td><td>—</td><td class="num">—</td><td><span class="chip warn">序列已停更</span></td></tr>
+<tr><td>光伏玻璃 2.0mm（镀膜）</td><td class="num">10.35</td><td>元/平方米</td><td>2026-10-29</td><td>约 8（7 月）</td><td class="num" style="color:#0b6b5b">+29%</td><td>三次提价，仍多数亏损</td></tr>
+<tr><td>组件出口均价（85414300）</td><td class="num">326.48</td><td>元/个</td><td>2026-10</td><td>292.48（1 月）</td><td class="num" style="color:#0b6b5b">+11.6%</td><td>海外价格支撑</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">组件价格说明：Wind 内单晶 TOPCon 组件人民币现货价序列标注"停止"，仅存 2026-04-15 单点 0.763 元/瓦，不可用于趋势判断；券商测算全产业链不低于全成本销售的组件含税价需回升至 <b>0.80 元/瓦以上</b>，当前顺价尚未完成。</p>
+
+<h3>5.2 量：国内塌、海外平</h3>
+<div class="grid g2">
+  <div class="card">
+    <div class="lbl">国内新增装机（2026 年 1–9 月）</div>
+    <div class="val neg">110.83 GW</div>
+    <p class="note" style="margin:0">同比 −54%，降幅逐季收窄。高基数源于 2025 年 136 号文前的抢装。CPIA 预计 2026 全年 180–240GW。</p>
+  </div>
+  <div class="card">
+    <div class="lbl">组件出口数量（2026 年 1–10 月累计）</div>
+    <div class="val">4.446 亿个</div>
+    <p class="note" style="margin:0">2025 年同期 4.429 亿个，同比 <b>+0.4%</b>；同期出口金额 1–9 月 <b>+14.6%</b>，量平价升。</p>
+  </div>
+</div>
+
+<div class="tblwrap">
+<table>
+<thead><tr><th>月份</th><th class="num">2026 出口数量（万个）</th><th class="num">2025 出口数量（万个）</th><th class="num">同比</th></tr></thead>
+<tbody>
+<tr><td>1 月</td><td class="num">3,792.7</td><td class="num">4,335.1</td><td class="num">−12.5%</td></tr>
+<tr><td>2 月</td><td class="num">3,415.1</td><td class="num">3,123.9</td><td class="num">+9.3%</td></tr>
+<tr><td>3 月</td><td class="num">6,587.7</td><td class="num">4,652.2</td><td class="num">+41.6%</td></tr>
+<tr><td>4 月</td><td class="num">4,611.3</td><td class="num">4,358.4</td><td class="num">+5.8%</td></tr>
+<tr><td>5 月</td><td class="num">3,696.4</td><td class="num">4,709.4</td><td class="num">−21.5%</td></tr>
+<tr><td>6 月</td><td class="num">4,085.6</td><td class="num">4,311.7</td><td class="num">−5.2%</td></tr>
+<tr><td>7 月</td><td class="num">4,101.6</td><td class="num">4,723.4</td><td class="num">−13.2%</td></tr>
+<tr><td>8 月</td><td class="num">4,040.8</td><td class="num">5,204.8</td><td class="num">−22.4%</td></tr>
+<tr><td>9 月</td><td class="num">5,455.5</td><td class="num">4,933.5</td><td class="num">+10.6%</td></tr>
+<tr><td>10 月</td><td class="num">4,671.1</td><td class="num">3,934.6</td><td class="num">+18.7%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">数据：海关总署商品编码 85414300（已装在组件内或组装成块的光电池），出口数量以"个"计，非 GW，仅用于同比趋势判断。</p>
+
+<h2>六、L4 供需与格局：2 倍产能对应 1 倍需求</h2>
+
+<div class="grid g3">
+  <div class="card"><div class="lbl">硅料名义产能</div><div class="val">约 350 万吨</div><div class="note">协鑫、通威、新特、大全四家合计近 200 万吨</div></div>
+  <div class="card"><div class="lbl">全行业产能</div><div class="val">&gt;1000 GW</div><div class="note">硅料/硅片/电池/组件名义产能均超 1200GW</div></div>
+  <div class="card"><div class="lbl">2026 全球需求</div><div class="val">500–550 GW</div><div class="note">SolarPowerEurope 口径 612GW，均同比下滑</div></div>
+</div>
+
+<h3>6.1 出清进度跟踪表</h3>
+<div class="tblwrap">
+<table>
+<thead><tr><th>指标</th><th>当前状态</th><th>拐点信号</th><th>数据来源</th></tr></thead>
+<tbody>
+<tr><td>多晶硅开工率</td><td>不足 40%</td><td>回升至 60% 以上且价格不跌</td><td>券商引用行业数据</td></tr>
+<tr><td>行业库存</td><td>11 月去化明确，库存拐点已现</td><td>库存天数连续 2 个月下降</td><td>太平洋证券（2026-11-18）</td></tr>
+<tr><td>落后产能退出</td><td>强标 2027/1/1 执行，测算淘汰 20%–30%</td><td>实际关停公告、冷修数量</td><td>工信部标准文本 + 券商测算</td></tr>
+<tr><td>集中度</td><td>组件 CR5 约 65%（2026Q1），较 2024 年 +15pct</td><td>CR5 继续上行</td><td>行业统计</td></tr>
+<tr><td>企业偿债能力</td><td>"现金及等价物−短期借款−一年内到期长债"多数尾部企业为负</td><td>商票持续逾期、债务重组</td><td>中金测算（2026-10）</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote><b>出清路径判断：</b>光伏以民营企业为主，缺乏"一刀切"压减产能的行政手段，因此出清主要通过<b>三条并行路径</b>：① 能耗/能效强标抬升准入门槛（2027/1/1）；② 成本核算 + 价格执法守住成本底线；③ 债务到期倒逼（2022–2023 年扩产的项目贷集中到期，无展期空间）。极端悲观情形下出清或延后至 2028–2029 年龙头转债到期。</blockquote>
+
+<h2>七、L5 政策与制度：一条清晰的时间轴</h2>
+
+<div class="tblwrap">
+<table>
+<thead><tr><th>时间</th><th>政策 / 事件</th><th>核心内容</th><th>作用机制</th></tr></thead>
+<tbody>
+<tr><td>2024-10</td><td>供给侧改革 2.0 提出</td><td>首次系统性提出光伏供给治理框架</td><td>预期引导</td></tr>
+<tr><td>2025-06/07</td><td>"反内卷"定调</td><td>行业自律 + 收储机制讨论</td><td>预期引导</td></tr>
+<tr><td>2025-07</td><td>《光伏行业成本核算模型通则》</td><td>统一各环节成本核算口径，要求企业填报成本明细</td><td>为价格执法提供抓手</td></tr>
+<tr><td>2026-04</td><td>工信部等四部门座谈会</td><td>首次将产能调控、价格执法、兼并重组统筹推进</td><td>制度化</td></tr>
+<tr><td>2026-05</td><td>组件安全、名牌标志两项强标</td><td>规范功率/效率标注，防数据造假</td><td>质量门槛</td></tr>
+<tr><td>2026-06</td><td>多晶硅、硅片、组件三项能耗能效强标</td><td>设定单位产品能耗限额与能效等级</td><td>淘汰高能耗尾部产能</td></tr>
+<tr><td>2026-10</td><td>《光伏制造行业规范条件（2026 年本）》征求意见</td><td>改扩建组件效率门槛提升至 <b>24%</b>；未达 23.2% 不得在国内主要场景销售</td><td>抬升改造门槛，单 GW 改造投入 200–400 万元</td></tr>
+<tr><td>2027-01-01</td><td><b>三项强制国标正式执行</b></td><td>能效不达标产能退出</td><td>产能收缩 20%–30%</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><b>政策效果的三个观察层次：</b></p>
+<ol>
+  <li><b>短期（1 个季度）</b>——涨价能否被下游电站接受。当前硅料已涨至 40 元/千克，对应组件成本约 0.74 元/瓦，而终端对 0.80 元/瓦以上的接受度仍需验证。</li>
+  <li><b>中期（2027Q1）</b>——强标执行后尾部产能的实际退出规模，以及是否出现集中关停/破产。</li>
+  <li><b>中长期（2027H2–2028）</b>——需求边际修复（国内机制电价企稳 + 储能配套）与供给收缩共振，龙头盈利转正幅度扩大。</li>
+</ol>
+
+<h2>八、L6 公司映射与财务验证</h2>
+
+<h3>8.1 环节—标的—业绩对照（2026 年前三季度累计）</h3>
+<div class="tblwrap">
+<table>
+<thead>
+<tr><th>环节</th><th>公司</th><th>代码</th><th class="num">营业收入（亿元）</th><th class="num">归母净利（亿元）</th><th class="num">毛利率</th><th class="num">净利率</th></tr>
+</thead>
+<tbody>
+<tr><td>硅料</td><td>通威股份</td><td>600438.SH</td><td class="num">583.37</td><td class="num" style="color:#a8321f">−67.59</td><td class="num">−0.44%</td><td class="num">−15.26%</td></tr>
+<tr><td>硅料</td><td>大全能源</td><td>688303.SH</td><td class="num">19.49</td><td class="num" style="color:#a8321f">−20.06</td><td class="num">−34.79%</td><td class="num">−102.92%</td></tr>
+<tr><td>硅片/一体化</td><td>隆基绿能</td><td>601012.SH</td><td class="num">438.64</td><td class="num" style="color:#a8321f">−47.13</td><td class="num">3.05%</td><td class="num">−11.28%</td></tr>
+<tr><td>电池/组件</td><td>晶科能源</td><td>688223.SH</td><td class="num">383.40</td><td class="num" style="color:#a8321f">−33.67</td><td class="num">4.33%</td><td class="num">−8.81%</td></tr>
+<tr><td>电池/组件</td><td>晶澳科技</td><td>002459.SZ</td><td class="num">281.13</td><td class="num" style="color:#a8321f">−36.40</td><td class="num">1.54%</td><td class="num">−13.14%</td></tr>
+<tr><td>组件/系统</td><td>天合光能</td><td>688599.SH</td><td class="num">479.78</td><td class="num" style="color:#a8321f">−19.42</td><td class="num">7.60%</td><td class="num">−3.85%</td></tr>
+<tr><td>电池（BC）</td><td>爱旭股份</td><td>600732.SH</td><td class="num">144.72</td><td class="num" style="color:#a8321f">−7.09</td><td class="num">9.83%</td><td class="num">−5.10%</td></tr>
+<tr><td>电池（专业化）</td><td>钧达股份</td><td>002865.SZ</td><td class="num">52.23</td><td class="num" style="color:#a8321f">−4.28</td><td class="num">2.57%</td><td class="num">−8.37%</td></tr>
+<tr><td>光伏玻璃</td><td>福莱特</td><td>601865.SH</td><td class="num">95.82</td><td class="num" style="color:#a8321f">−8.36</td><td class="num">4.07%</td><td class="num">−8.72%</td></tr>
+<tr><td>胶膜</td><td>福斯特</td><td>603806.SH</td><td class="num">106.38</td><td class="num" style="color:#0b6b5b">+11.31</td><td class="num">16.37%</td><td class="num">10.64%</td></tr>
+<tr><td>逆变器/储能</td><td>阳光电源</td><td>300274.SZ</td><td class="num">488.63</td><td class="num" style="color:#0b6b5b">+65.99</td><td class="num">33.54%</td><td class="num">13.20%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">口径：2026 年三季报为<b>前三季度累计</b>（1–9 月），非单季度。数据来源 Wind。协鑫科技为港股上市，本次查询未返回，未纳入。</p>
+
+<h3>8.2 从报表能读出什么</h3>
+<ul>
+  <li><b>亏损集中在主链的"重资产 + 同质化"环节</b>：硅料（通威、大全）与一体化组件（隆基、晶科、晶澳）合计亏损超 200 亿元。</li>
+  <li><b>毛利率分化揭示了定价权归属</b>：大全 −34.79%（纯硅料、成本刚性）vs 阳光电源 33.54%（海外渠道 + 储能），差距近 70 个百分点，说明"是否参与主链价格战"是盈利的第一分水岭。</li>
+  <li><b>三季报已体现环比减亏</b>：多晶硅毛利率改善来自排产提升后停机损失减少与销量摊薄成本；组件一体化受益于降本与高功率产品放量。</li>
+  <li><b>资产负债表是隐忧</b>：多数主链企业资产负债率上升，多家逼近 80%；短期偿债指标为负的企业，恰恰也是无力完成 24% 效率改造的企业——<b>财务约束与技术淘汰指向同一批产能</b>。</li>
+</ul>
+
+<h2>九、估值与交易层面</h2>
+<div class="grid g3">
+  <div class="card"><div class="lbl">申万光伏设备指数（801735.SI）</div><div class="val neg">近一年 −39.70%</div><div class="note">2026-11-27 收盘口径</div></div>
+  <div class="card"><div class="lbl">市净率 PB</div><div class="val">2.13 倍</div><div class="note">处于历史偏低区间</div></div>
+  <div class="card"><div class="lbl">市盈率 PE</div><div class="val">46.84 倍</div><div class="note">行业整体亏损导致 PE 失真，应看 PB</div></div>
+</div>
+<p>交易层面的特征很典型：<b>政策预期驱动估值、基本面拖累业绩</b>，两者方向相反，导致板块在三季度大幅调整（电力设备板块单季下跌约 23%）。因此在盈利拐点确认前，股价更多由政策事件与涨价信号驱动，而非业绩。</p>
+
+<h3>9.1 关键时间窗口</h3>
+<div class="tblwrap narrow">
+<table>
+<thead><tr><th>窗口</th><th>观察事件</th><th>对估值的意义</th></tr></thead>
+<tbody>
+<tr><td>2026Q4–2027Q1</td><td>组件顺价能否落地；硅料 40 元/千克能否守住</td><td>决定涨价逻辑真伪</td></tr>
+<tr><td>2027-01-01</td><td>三项能耗能效强标执行</td><td>产能收缩兑现，估值修复的第一个硬催化</td></tr>
+<tr><td>2027Q2–Q3</td><td>国内需求同比转正 + 龙头单季盈利转正</td><td>业绩驱动接棒，行情从主题转向基本面</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>十、可直接落地的高频跟踪清单</h2>
+<p>把下面 10 个指标做成周报表格，基本可以覆盖光伏行业 80% 的信息需求。</p>
+<div class="tblwrap">
+<table>
+<thead><tr><th>#</th><th>指标</th><th>频率</th><th>来源</th><th>当前值</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>多晶硅致密料现货均价</td><td>周</td><td>Wind / SMM</td><td>40.0 元/kg</td></tr>
+<tr><td>2</td><td>硅片价格指数 SPI</td><td>周</td><td>SolarZoom</td><td>13.99</td></tr>
+<tr><td>3</td><td>电池片价格指数 SPI</td><td>周</td><td>SolarZoom</td><td>7.01</td></tr>
+<tr><td>4</td><td>组件成交价（集中式/分布式）</td><td>周</td><td>InfoLink / SMM</td><td>约 0.76 元/W（4 月）</td></tr>
+<tr><td>5</td><td>光伏玻璃 2.0mm 均价</td><td>周</td><td>SMM</td><td>10.35 元/㎡</td></tr>
+<tr><td>6</td><td>多晶硅开工率 / 库存天数</td><td>月</td><td>SMM / 硅业分会</td><td>开工率 &lt;40%</td></tr>
+<tr><td>7</td><td>国内新增装机</td><td>月</td><td>国家能源局</td><td>1–9 月 110.83GW</td></tr>
+<tr><td>8</td><td>组件出口量 / 额</td><td>月</td><td>海关总署</td><td>1–10 月 4.446 亿个</td></tr>
+<tr><td>9</td><td>主链企业季度毛利率</td><td>季</td><td>Wind 财报</td><td>见 8.1</td></tr>
+<tr><td>10</td><td>光伏设备指数 PB</td><td>日</td><td>Wind</td><td>2.13 倍</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>十一、数据口径与限制</h2>
+<ul>
+  <li><b>价格口径不统一</b>：硅料为元/千克，硅片/电池片仅有 SolarZoom 指数（2014/5/30=100），组件为元/瓦，玻璃为元/平方米，出口为元/个。跨环节比较只能用<b>涨跌幅</b>，不能直接比绝对值。</li>
+  <li><b>部分序列已停止更新</b>：单晶 TOPCon 组件人民币现货价、光伏玻璃人民币现货价在 Wind 中标注"停止"，本报告组件与玻璃价格分别引用单点值与券商口径，并已注明。</li>
+  <li><b>产量类数据稀疏</b>：分环节月度产量、产能利用率多为年度值或新闻整理值，缺乏连续月度序列，因此产能与开工率判断主要依赖券商与 SMM 引述。</li>
+  <li><b>国内月度装机无数据库直连序列</b>：本报告采用华安证券统计的 1–9 月累计值（110.83GW，−54%）与 CPIA 全年预测（180–240GW），已在正文标注来源。</li>
+  <li><b>供需预测存在口径差异</b>：2026 年全球需求有 500–550GW（券商）与 612GW（SolarPowerEurope）两个口径，差异约 10%，使用时需固定同一来源做趋势比较。</li>
+  <li><b>结构性判断带观点属性</b>：产业链划分、周期定位、出清路径属于卖方研究观点，非官方统计，需交叉验证。</li>
+</ul>
+
+<div class="hr"></div>
+<p class="note">本报告基于公开数据与卖方研究整理，仅用于产业研究与信息结构梳理，不构成投资建议。价格与财务数据截至 2026 年 11 月下旬，后续应按下表频率更新。</p>
+
+<footer>
+  光伏产业信息层级全景 · 数据源：Wind 金融终端、SolarZoom、海关总署、工信部、CPIA，以及东吴/长江/中金/国金/华安/太平洋/广发等券商研究 · 生成日期 2026-11-29
+</footer>
+
+</div>
+</body>
+</html>

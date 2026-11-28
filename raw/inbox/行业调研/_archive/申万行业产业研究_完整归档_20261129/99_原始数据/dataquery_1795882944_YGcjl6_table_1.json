@@ -1,0 +1,46 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "中国光伏新增装机月度数据、光伏组件出口量月度数据，2025年1月至2026年10月",
+  "TableName": "中国光伏新增装机月度数据、光伏组件出口量月度数据，2025年1月至2026年10月",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:出口数量:已装在组件内或组装成块的光电池(85414300)(海关统计数据平台)",
+      "Dimensions": "个",
+      "EnDimensions": "unit",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:出口数量:已装在组件内或组装成块的光电池(85414300):累计值(海关统计数据平台)",
+      "Dimensions": "个",
+      "EnDimensions": "unit",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

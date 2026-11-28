@@ -1,0 +1,94 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至11月中国铜1#、铝A00、锌0#、铅1#现货月度均价（元/吨）及铜精矿加工费",
+  "TableName": "2026年1月至11月中国铜1#、铝A00、锌0#、铅1#现货月度均价（元/吨）及铜精矿加工费",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:平均价:锌(0#)(Wind)",
+      "Dimensions": "人民币元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:平均价:铅(1#)(Wind)",
+      "Dimensions": "人民币元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:平均价:铝(A00)(Wind)",
+      "Dimensions": "人民币元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:现货价:铝(A00)(中华人民共和国商务部)",
+      "Dimensions": "人民币元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "中华人民共和国商务部",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "中国:现货平均价:电解铜(1#)(Wind)",
+      "Dimensions": "人民币元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

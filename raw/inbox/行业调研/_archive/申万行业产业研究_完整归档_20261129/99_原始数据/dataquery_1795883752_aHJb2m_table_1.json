@@ -1,0 +1,31 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "申万一级行业31个行业的成分股数量、总市值、最新市盈率",
+  "TableName": "申万一级行业31个行业的成分股数量、总市值、最新市盈率",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "申万一级行业名称",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "成分股个数",
+      "DataType": "long"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "行业总市值",
+      "Dimensions": "万亿元",
+      "EnDimensions": "t unit",
+      "DataType": "double"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "行业平均市盈率",
+      "DataType": "double"
+    }
+  ],
+  "language": "中文"
+}

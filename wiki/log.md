@@ -13,6 +13,28 @@ status: active
 > 只追加，不删改。格式固定为 `## [YYYY-MM-DD] ingest|query|lint | 标题`，
 > 便于 `grep "^## \[" wiki/log.md | tail -5` 取最近 5 条。
 
+## [2026-11-29] ingest | 工业金属（59 家）
+- 原始资料：`raw/companies/工业金属/`（59 篇公司档案 + 产业信息层级页，抽读 8 篇：紫金/江铜/洛钼/云铝/神火/罗平锌电/ST利源/闽发铝业）；`07_行业研究/行业深读/工业金属·深读.md`（数据期 20260630）；VPS `industry_profile` / `income_statement` / `stk_daily_basic`
+- 新增：wiki/sources/2026-11-29-工业金属·产业信息层级.md
+- 新增：wiki/syntheses/工业金属.md
+- 更新：wiki/index.md
+- 备注：按 §3.1 七问产出；口径冲突四处（`industry_profile` 中位 PE 17.11/PB 1.88 与深读底稿 18.6/2.10 并列不合并；电解铝库存 1,266.4 万吨绝对值失真只采变化率；`cash_quality.py` 返回 87 个代码多于深读 59 家，只用交集；市值/PE/PB 只取前 12 大且 3 家不在 59 家名单内）；铜精矿 TC/RC 未取到，冶炼端吨毛利无法验证，"利润停在矿山"结论靠报表反推
+
+## [2026-11-29] ingest | 电池（97 家）
+- 原始资料：`raw/companies/电池/`（97 篇公司档案 + 产业信息层级页，抽读 7 篇）；`07_行业研究/行业深读/电池·深读.md`（数据期 20260630）；VPS `industry_profile` / `income_statement` / `stk_daily_basic`
+- 新增：wiki/sources/2026-11-29-电池·产业信息层级.md
+- 新增：wiki/syntheses/电池.md
+- 更新：wiki/index.md, wiki/overview.md
+- 备注：按 §3.1 七问产出；口径冲突三处（指数 PE 15.18 整体法 vs 成分股中位 34.4 vs 深读 40.3，并列不合并；行业净利 747.4 亿中宁德占 57.9%，总量同比不代表个体；ST南都 FCF 为正但 EBITDA 为负，未当作反转证据）；隔膜/铜箔价格序列缺证据，紧平衡判断降级
+
+## [2026-11-29] ingest | 光伏设备（66 家）
+- 原始资料：`raw/companies/光伏设备/`（66 篇公司档案 + 产业信息层级页）；`07_行业研究/行业深读/光伏设备·深读.md`（数据期 20260630）；VPS `industry_profile` / `income_statement` / `stk_daily_basic`
+- 新增：wiki/sources/2026-09-30-光伏设备·深读.md
+- 新增：wiki/sources/2026-11-29-光伏设备·产业信息层级.md
+- 新增：wiki/syntheses/光伏设备.md
+- 更新：wiki/index.md, wiki/overview.md
+- 备注：按 §3.1 七问产出；发现两处口径冲突（`np_yoy +82.6%` 与绝对额 −141 亿矛盾，已按绝对额处理；指数 PB 2.13 与成分股中位 PB 2.65 并列不合并）；组件/玻璃现货序列停更，顺价判断降级
+
 ## [2026-11-28] ingest | 城商行Ⅱ（17 家）
 - 原始资料：`raw/companies/城商行Ⅱ/`（17 篇，dossier_updated 2026-10-19/21）；`07_行业研究/行业深读/城商行Ⅱ·深读.md`（数据期 20260630）
 - 新增：wiki/sources/2026-09-30-城商行Ⅱ·深读.md

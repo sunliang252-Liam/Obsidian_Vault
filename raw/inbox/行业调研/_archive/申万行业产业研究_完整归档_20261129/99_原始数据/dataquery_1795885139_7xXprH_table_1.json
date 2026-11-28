@@ -1,0 +1,510 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至11月铜、铝、锌、锡、铅、锡的国内现货月度均价",
+  "TableName": "2026年1月至11月铜、铝、锌、锡、铅、锡的国内现货月度均价",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:出口平均单价:未列名工业用铜制品(74199991)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260513"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:进口平均单价:含铝量<99.95%的未锻轧非合金铝(76011090)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:出口平均单价:未列名工业用铜制品(74198091)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:进口平均单价:其他非工业用铝制品(76169990)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "中国:出口平均单价:未锻轧的铜锌合金(黄铜)(74032100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "中国:进口平均单价:未锻造的铝及铝材:当月值(海关总署)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "中国:出口平均单价:其他锌制品(79070090)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "中国:最低价:锡(1#)(北京安泰科信息股份有限公司)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "北京安泰科信息股份有限公司",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "中国:现货领先价格:锡(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "中国:最低价:锡(1#)(中国白银网)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "中国白银网",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "中国:出口平均单价:未锻轧的精炼铅(78011000)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col13",
+      "Name": "中国:出口平均单价:其他非工业用铝制品(76169990)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col14",
+      "Name": "中国:进口平均单价:未列名工业用铜制品(74199991)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260513"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col15",
+      "Name": "中国:最高价:锡(1#)(中国白银网)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "中国白银网",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col16",
+      "Name": "中国:出口均价:未锻轧铝及铝材:累计值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col17",
+      "Name": "中国:平均价:锡(1#)(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col18",
+      "Name": "中国:最高价:锡(1#)(北京安泰科信息股份有限公司)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "北京安泰科信息股份有限公司",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col19",
+      "Name": "中国:出口平均单价:含铝量<99.95%的未锻轧非合金铝(76011090)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col20",
+      "Name": "中国:出口平均单价:未锻造的铝及铝材:当月值(海关总署)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col21",
+      "Name": "中国:出口均价:未锻轧铝及铝材:当月值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col22",
+      "Name": "中国:平均价:锡(1#)(中国白银网)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "中国白银网",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col23",
+      "Name": "中国:进口平均单价:未锻轧的铜锌合金(黄铜)(74032100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col24",
+      "Name": "中国:进口平均单价:未锻轧的铜锡合金(青铜)(74032200)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261122"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col25",
+      "Name": "中国:平均价:锡(1#)(北京安泰科信息股份有限公司)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "北京安泰科信息股份有限公司",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col26",
+      "Name": "中国:进口均价:未锻轧铝及铝材:累计值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col27",
+      "Name": "中国:平均价:锡(1#):有色市场(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col28",
+      "Name": "中国:出口平均单价:未锻轧的铜锡合金(青铜)(74032200)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col29",
+      "Name": "中国:进口平均单价:未锻轧的精炼铅(78011000)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col30",
+      "Name": "中国:进口平均单价:未列名工业用铜制品(74198091)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261020"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col31",
+      "Name": "中国:进口平均单价:其他锌制品(79070090)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col32",
+      "Name": "中国:进口均价:未锻轧铝及铝材:当月值(Wind)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "usd 10 th/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

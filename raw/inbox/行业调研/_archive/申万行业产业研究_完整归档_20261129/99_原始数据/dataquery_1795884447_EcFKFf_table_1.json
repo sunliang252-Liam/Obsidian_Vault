@@ -1,0 +1,35 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "TableName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "Wind代码",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "证券简称",
+      "DataType": "string"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "2026年1月到2026年11月每月末收盘价",
+      "Dimensions": "元",
+      "DataType": "double"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "2026年1月到2026年11月每月末收盘价时间",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "交易币种",
+      "DataType": "string"
+    }
+  ],
+  "language": "中文"
+}

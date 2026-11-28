@@ -1,0 +1,174 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至11月单晶硅片、单晶电池片、光伏组件的人民币价格月度或周度数据",
+  "TableName": "2026年1月至11月单晶硅片、单晶电池片、光伏组件的人民币价格月度或周度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "(停止)中国:平均价:单晶硅(储能)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "(停止)中国:平均价:单晶硅(高密度)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "(停止)中国:平均价:单晶硅(爆米花结构)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20241203"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:出口平均单价:已装在组件内或组装成块的光电池(85414300)(海关统计数据平台)",
+      "Dimensions": "人民币元/个",
+      "EnDimensions": "usd/unit",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261120"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "光伏行业综合价格指数(SPI):电池片(SolarZoom)",
+      "Dimensions": "2014年5月30日=100",
+      "EnDimensions": "2014.05.30=100",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261116"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "(停止)中国:平均价:单晶硅(储能)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "(停止)中国:现货价:多晶电池片(156mm*156mm)(SolarZoom)",
+      "Dimensions": "人民币元/瓦",
+      "EnDimensions": "usd/w",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20211213"
+        }
+      ],
+      "EdbSource": "SolarZoom",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "(停止)中国:平均价:单晶硅(高密度)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250224"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "中国:进口平均单价:已装在组件内或组装成块的光电池(85414300)(海关统计数据平台)",
+      "Dimensions": "人民币元/个",
+      "EnDimensions": "usd/unit",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "(停止)中国:平均价:单晶硅(爆米花结构)(全球太阳能追踪系统)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20241203"
+        }
+      ],
+      "EdbSource": "全球太阳能追踪系统",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

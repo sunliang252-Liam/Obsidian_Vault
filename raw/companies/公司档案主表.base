@@ -2,6 +2,8 @@ filters:
   and:
     - file.inFolder("raw/companies")
     - file.ext == "md"
+    - '!/^00_/.matches(file.basename)'
+    - 'code != ""'
 formulas:
   days_since_update: (now() - file.mtime).days
   roe_pct: if(roe, (roe * 100).round(1), "")

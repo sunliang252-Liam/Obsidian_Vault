@@ -1,0 +1,30 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年铜精矿加工费TC/RC、国内电解铝库存、LME铜库存月度数据",
+  "TableName": "2026年铜精矿加工费TC/RC、国内电解铝库存、LME铜库存月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:库存量:电解铝(Wind)",
+      "Dimensions": "万吨",
+      "EnDimensions": "10000 tons",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "Wind",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

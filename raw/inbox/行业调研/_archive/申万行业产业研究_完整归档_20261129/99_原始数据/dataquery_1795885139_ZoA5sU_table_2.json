@@ -1,0 +1,30 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "2026年铜精矿加工费TC/RC、国内电解铝库存、LME铜库存月度数据",
+  "TableName": "2026年铜精矿加工费TC/RC、国内电解铝库存、LME铜库存月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "开盘库存量:LME铜(伦敦金属交易所)",
+      "Dimensions": "吨",
+      "EnDimensions": "ton",
+      "Currency": "",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "伦敦金属交易所",
+      "EdbCountry": "英国"
+    }
+  ],
+  "language": "中文"
+}

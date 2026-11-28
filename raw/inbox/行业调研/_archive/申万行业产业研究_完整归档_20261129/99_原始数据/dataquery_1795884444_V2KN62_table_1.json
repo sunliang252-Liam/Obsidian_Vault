@@ -1,0 +1,78 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "2026年1月至10月变压器出口金额、特高压工程核准数量、电网设备招标金额",
+  "TableName": "2026年1月至10月变压器出口金额、特高压工程核准数量、电网设备招标金额",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:出口金额:变压器:人民币:累计值(海关总署)",
+      "Dimensions": "万美元",
+      "EnDimensions": "10k usd",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:出口金额:变压器:当月值(海关总署)",
+      "Dimensions": "万美元",
+      "EnDimensions": "10k usd",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:出口金额:变压器:人民币:当月值(海关总署)",
+      "Dimensions": "万美元",
+      "EnDimensions": "10k usd",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:出口金额:变压器:累计值(海关总署)",
+      "Dimensions": "万美元",
+      "EnDimensions": "10k usd",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261118"
+        }
+      ],
+      "EdbSource": "海关总署",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

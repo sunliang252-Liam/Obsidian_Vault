@@ -1,0 +1,62 @@
+{
+  "TableId": "table_1",
+  "State": "200",
+  "NewName": "光伏产业链主要环节产品人民币现货价格：多晶硅致密料、N型硅片、单晶PERC电池片、TOPCon组件，最近半年周度价格",
+  "TableName": "光伏产业链主要环节产品人民币现货价格：多晶硅致密料、N型硅片、单晶PERC电池片、TOPCon组件，最近半年周度价格",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:现货价(平均价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "中国:现货价(最高价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:现货价(最低价):多晶硅(致密料)(根据新闻整理)",
+      "Dimensions": "人民币元/千克",
+      "EnDimensions": "cny/kg",
+      "Currency": "人民币",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261126"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}

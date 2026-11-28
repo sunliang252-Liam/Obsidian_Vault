@@ -1,0 +1,206 @@
+{
+  "TableId": "table_2",
+  "State": "200",
+  "NewName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "TableName": "碳酸锂价格、电解液价格、隔膜价格、铜笔加工费2026年1月至11月月度数据",
+  "Headers": [
+    {
+      "ColumnId": "col1",
+      "Name": "日期",
+      "DataType": "datetime"
+    },
+    {
+      "ColumnId": "col2",
+      "Name": "中国:价格:电解液(高电压,4.4V)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny 10k/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col3",
+      "Name": "(停止)中国:价格:隔膜(陶瓷涂覆,7+2μm,国产中端)(根据新闻整理)",
+      "Dimensions": "美元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250801"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col4",
+      "Name": "中国:价格:电解液(高电压,>4.4V)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny 10k/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col5",
+      "Name": "中国:价格:电解液(高电压,4.35V)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny 10k/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col6",
+      "Name": "中国:价格:电解液:三元圆柱(2.6Ah)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny 10k/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col7",
+      "Name": "中国:进口平均单价:锂的碳酸盐(28369100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col8",
+      "Name": "中国:出口平均单价:锂的碳酸盐(28369100)(海关统计数据平台)",
+      "Dimensions": "美元/千克",
+      "EnDimensions": "usd/kg",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261121"
+        }
+      ],
+      "EdbSource": "海关统计数据平台",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col9",
+      "Name": "中国:价格:电解液:三元圆柱(2.2Ah)(根据新闻整理)",
+      "Dimensions": "美元/吨",
+      "EnDimensions": "cny 10k/ton",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20261127"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col10",
+      "Name": "(停止)中国:价格:隔膜(陶瓷涂覆,12+4μm,国产中端)(根据新闻整理)",
+      "Dimensions": "美元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260311"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col11",
+      "Name": "(停止)中国:价格:隔膜(陶瓷涂覆,9+3μm,国产中端)(根据新闻整理)",
+      "Dimensions": "美元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20250801"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col12",
+      "Name": "(停止)中国:价格:隔膜(陶瓷+PVDF涂覆,7+2+1+1μm,国产中端)(根据新闻整理)",
+      "Dimensions": "美元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260605"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    },
+    {
+      "ColumnId": "col13",
+      "Name": "(停止)中国:价格:隔膜(陶瓷+PVDF涂覆,9+3+1+1μm,国产中端)(根据新闻整理)",
+      "Dimensions": "美元/平方米",
+      "EnDimensions": "cny/㎡",
+      "Currency": "美元",
+      "DataType": "double",
+      "Parameters": [
+        {
+          "Name": "时间",
+          "Value": "最新披露时间:20260311"
+        }
+      ],
+      "EdbSource": "根据新闻整理",
+      "EdbCountry": "中国"
+    }
+  ],
+  "language": "中文"
+}
