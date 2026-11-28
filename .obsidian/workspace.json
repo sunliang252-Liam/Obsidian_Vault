@@ -13,10 +13,10 @@
             "state": {
               "type": "vscode-editor",
               "state": {
-                "file": "tools/wiki_lint.py"
+                "file": "tools/vps_query.py"
               },
               "icon": "lucide-file",
-              "title": "wiki_lint"
+              "title": "vps_query"
             }
           }
         ]
@@ -217,20 +217,28 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
-    "tools/wiki_search.py",
+    "raw/daily/2026-11-27_资金异动.md",
+    "raw/daily/2026-11-27_龙虎榜明细.md",
+    "raw/daily/2026-11-26_公告机会日报-盘后.md",
+    "raw/daily/2026-11-27_公告机会日报-盘后.md",
+    "raw/daily/2026-11-25_公告机会日报-盘后.md",
+    "raw/daily/2026-11-20_公告机会日报-盘后.md",
+    "AGENTS.md",
+    "wiki/log.md",
+    "tools/vps_query.py",
+    "wiki/syntheses/城商行Ⅱ.md",
+    "wiki/sources/2026-09-30-城商行Ⅱ·深读.md",
+    "wiki/sources/2026-10-21-城商行Ⅱ公司档案集.md",
+    "wiki/concepts/银行股分析框架.md",
     "tools/wiki_lint.py",
+    "tools/wiki_search.py",
     "raw/companies/白色家电/000521_SZ_长虹美菱.md",
     "raw/companies/白色家电/000016_SZ_ST康佳A.md",
     "07_行业研究/白酒Ⅱ.md",
     "07_行业研究/申万行业结构图.canvas",
-    "AGENTS.md",
     "Tech & Learning/git.md",
     "Tech & Learning/Python接口使用手册.pdf",
-    "wiki/log.md",
     "wiki/index.md",
-    "wiki/syntheses/城商行Ⅱ.md",
-    "wiki/sources/2026-10-21-城商行Ⅱ公司档案集.md",
-    "wiki/concepts/银行股分析框架.md",
     "README.md",
     "00_Inbox/剪藏/2026-11-13 11月11日东方财富财经晚报（附新闻联播） _ 东方财富网.md",
     "00_Inbox/剪藏/README-剪藏说明.md",
@@ -240,8 +248,6 @@
     "wiki/comparisons",
     "raw/assets",
     "tools",
-    "wiki/sources/2026-09-30-城商行Ⅱ·深读.md",
-    "wiki/sources",
     "wiki/overview.md",
     "CLAUDE.md",
     "obsidian使用练习/欢迎.md",
@@ -249,11 +255,6 @@
     "02_Company_Analysis/城商行Ⅱ/601229_SH_上海银行.md",
     "未命名.canvas",
     "02_Company_Analysis/环境治理/000068_SZ_华控赛格.md",
-    "01_Daily/2026-11-13_龙虎榜明细.md",
-    "01_Daily/2026-11-13_资金异动.md",
-    "01_Daily/2026-11-13_公告机会日报-盘后.md",
-    "00_Inbox/剪藏/2026-11-13 交易型开放式指数基金 - 维基百科，自由的百科全书.md",
-    "00_Inbox/剪藏/2026-11-13 财经资讯早知道【11月13日 星期五】_腾讯新闻.md",
     "00_Inbox/Archive/未命名.canvas",
     "Inbox/未命名.canvas"
   ]
