@@ -48,3 +48,17 @@ status: active
 - 工具：tools/wiki_lint.py
 - 变更：Schema 上移至根 `AGENTS.md`（原 `agent/AGENTS.md` 并入）；新增 `CLAUDE.md`、`README.md`；wiki 改为 concepts/entities/sources/syntheses/comparisons 五类 + index/log/overview 三件套；新增 `tools/`（wiki_search / wiki_lint）
 - 备注：结果见该次运行输出
+
+## [2026-11-30] query | 航发动力 通航动力并表口径
+- 问题：动研所与南方公司把 AES100 等产品划归通航动力后，这部分销售额还在航发动力表里吗
+- 结论：在。南方公司持股 26.5938%，经《一致行动协议》可支配 47.1429% 表决权、控制过半董事席位，**实际控制 → 纳入合并报表**（公告 2026-012 明示）；收入 100% 并表，但归母只享 26.59%，73.41% 为少数股东损益
+- 新增：wiki/entities/航发动力.md
+- 更新：wiki/index.md
+- 来源：航发动力公告 2026-004 / 2026-012、第一财经、`raw/companies/航空装备Ⅱ/600893_SH_航发动力.md`、VPS `income_statement`
+- 备注：产品应为 AES100（非 ASE100）；通航动力单体财务未披露，合并范围明细待年报附注
+
+## [2026-11-30] lint | index 全量重建（55 页）
+- 工具：tools/wiki_lint.py
+- 变更：index.md 补全 24 篇行业研判 + 26 篇来源摘要 + 实体页；wiki_lint.py 死链解析增加「重名优先 wiki 页」规则（此前行业同名双链因 `07_行业研究/` 与 `wiki/syntheses/` 重名被误判为死链）
+- 结果：页面 55 篇、入链 156、死链 0 / 孤儿页 0 / 未收录 0 / frontmatter 齐备
+- 备注：此前批次失败导致 41 条未收录、12 条误报死链，本次一并清理

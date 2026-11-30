@@ -79,7 +79,21 @@ def main() -> int:
             return by_rel[t]
         base = t.rsplit("/", 1)[-1]
         hits = by_stem.get(base, [])
-        return hits[0] if len(hits) == 1 else None
+        if len(hits) == 1:
+            return hits[0]
+        if hits:
+            # 重名时按优先级取：wiki 页 > raw/companies > raw 其他 > 库外目录
+            def rank(p: Path) -> int:
+                s = p.relative_to(ROOT).as_posix()
+                if s.startswith("wiki/"):
+                    return 0
+                if s.startswith("raw/companies/"):
+                    return 1
+                if s.startswith("raw/"):
+                    return 2
+                return 3
+            return sorted(hits, key=rank)[0]
+        return None
 
     inbound = {p: 0 for p in pages}
     dead: list[tuple[Path, str]] = []
