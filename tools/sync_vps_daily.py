@@ -85,7 +85,8 @@ def ssh(cfg, remote_cmd, timeout=90):
         "-o", "StrictHostKeyChecking=no", "-p", str(cfg.get("port", "22")),
         f"{cfg['user']}@{cfg['host']}", remote_cmd,
     ]
-    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8", timeout=timeout)
+    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=timeout)
     if r.returncode != 0:
         raise RuntimeError(f"ssh 失败: {(r.stderr or '').strip()[:300]}")
     return r.stdout
@@ -117,7 +118,8 @@ def fetch_text(cfg, remote_name):
 
 def run(script, *args, timeout=900):
     r = subprocess.run([PY, str(script), *map(str, args)],
-                       capture_output=True, text=True, encoding="utf-8", timeout=timeout)
+                       capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", timeout=timeout)
     out = (r.stdout or "").strip()
     err = (r.stderr or "").strip()
     if r.returncode != 0:

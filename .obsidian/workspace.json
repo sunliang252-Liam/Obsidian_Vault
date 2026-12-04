@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/sources/2026-11-30-六家机构Q3十大流通股东共现.md",
+                "file": "wiki/comparisons/白色家电公司质地对比.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-30-六家机构Q3十大流通股东共现"
+              "title": "白色家电公司质地对比"
             }
           }
         ]
@@ -219,13 +219,13 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
+    "wiki/sources/2026-11-30-六家机构Q3十大流通股东共现.md",
     "wiki/comparisons/厨卫电器公司质地对比.md",
     "wiki/comparisons/白色家电公司质地对比.md",
     "tools/sync_vps_daily.cmd",
     "wiki/concepts/机构持股共现.md",
     "raw/daily/2026-11-28_公告机会日报-盘后.md",
     "raw/daily/2026-12-02_公告机会日报-盘后.md",
-    "wiki/sources/2026-11-30-六家机构Q3十大流通股东共现.md",
     "tools/sync_vps_daily.py",
     "raw/daily/2026-12-02_公告机会日报.md",
     "raw/daily/2026-12-02_龙虎榜明细.md",
