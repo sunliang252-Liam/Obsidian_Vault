@@ -169,23 +169,19 @@ FROM sw_industry ORDER BY level, industry_code
 """
 
 
-def fetch_all(cfg: dict, period: str) -> dict:
+def fetch_static(cfg: dict) -> dict:
+    """跨年不变的数据：股票池、申万分类、行情、指数成分、行业表。"""
     print("[1/6] 股票池 stock_basic ...", file=sys.stderr)
     universe = fetch_paged(cfg, SQL_UNIVERSE)
     time.sleep(SLEEP)
-
     print(f"    {len(universe)} 家上市", file=sys.stderr)
+
     print("[2/6] 申万分类 sw_member ...", file=sys.stderr)
     sw = fetch_paged(cfg, SQL_SW, keyexpr="m.con_code")
     time.sleep(SLEEP)
 
     print("[2b/6] 仅有申万一级的公司 ...", file=sys.stderr)
     sw_l1 = fetch_paged(cfg, SQL_SW_L1, keyexpr="m.con_code")
-    time.sleep(SLEEP)
-
-    print("[3/6] 财务三表 FY2025 ...", file=sys.stderr)
-    fin = fetch_paged(cfg, SQL_FIN.format(period=period, where="{where}", limit="{limit}"),
-                      keyexpr="i.ts_code")
     time.sleep(SLEEP)
 
     print("[4/6] 行情 stk_daily_basic ...", file=sys.stderr)
@@ -203,8 +199,22 @@ def fetch_all(cfg: dict, period: str) -> dict:
 
     print("[6/6] 申万行业表 sw_industry ...", file=sys.stderr)
     sw_list = query(cfg, SQL_SW_LIST)
-    return {"universe": universe, "sw": sw, "sw_l1": sw_l1, "fin": fin, "mv": mv,
+    return {"universe": universe, "sw": sw, "sw_l1": sw_l1, "mv": mv,
             "idx": idx, "sw_list": sw_list}
+
+
+def fetch_fin(cfg: dict, period: str) -> list[dict]:
+    print(f"[3/6] 财务三表 {period} ...", file=sys.stderr)
+    fin = fetch_paged(cfg, SQL_FIN.format(period=period, where="{where}", limit="{limit}"),
+                      keyexpr="i.ts_code")
+    time.sleep(SLEEP)
+    return fin
+
+
+def fetch_all(cfg: dict, period: str) -> dict:
+    d = fetch_static(cfg)
+    d["fin"] = fetch_fin(cfg, period)
+    return d
 
 
 # ---------------------------------------------------------------- 评分
@@ -554,52 +564,114 @@ def note_link_map() -> dict[str, str]:
     return out
 
 
+YEAR_PERIODS = {"2023": "20231231", "2024": "20241231", "2025": "20251231"}
+DEFAULT_YEARS = "2023,2024,2025"
+HISTORY_KEYS = ("revenue", "ebitda", "ebitda_margin", "fcf", "fcf_margin",
+                "ocf", "ocf_margin", "roe", "score")
+
+
+def run_period(cfg: dict, note_map: dict, period: str, static: dict | None = None):
+    if static is not None:
+        fetch = dict(static)
+        fetch["fin"] = fetch_fin(cfg, period)
+    else:
+        fetch = fetch_all(cfg, period)
+    print("[评分] 计算分位与综合评分 ...", file=sys.stderr)
+    rows = build_companies(fetch, note_map)
+    return fetch, rows
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="全市场 FY2025 财务质量评分底稿")
-    ap.add_argument("--period", default="20251231")
+    ap = argparse.ArgumentParser(description="全市场财务质量评分底稿（支持多年年报）")
+    ap.add_argument("--period", default=None, help="单期模式，如 20251231；与 --years 二选一")
+    ap.add_argument("--years", default=DEFAULT_YEARS, help="多年模式：2023,2024,2025")
     ap.add_argument("--dry", action="store_true", help="只跑不写文件")
-    ap.add_argument("--csv", default="wiki/_data/2026-12-05_全市场财务评分_FY2025.csv")
+    ap.add_argument("--csv",
+                    default="wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv")
     ap.add_argument("--json", dest="json_path",
-                    default="wiki/_data/2026-12-05_全市场财务评分_FY2025.json")
+                    default="wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json")
     args = ap.parse_args()
 
     cfg = load_config()
-    fetch = fetch_all(cfg, args.period)
-    print("[评分] 计算分位与综合评分 ...", file=sys.stderr)
     note_map = note_link_map()
     print(f"    公司档案链接映射 {len(note_map)} 条", file=sys.stderr)
-    rows = build_companies(fetch, note_map)
+
+    if args.period:
+        years = [args.period[:4]]
+        fetches = {}
+        per_year = {}
+        fetch, rows = run_period(cfg, note_map, args.period)
+        fetches[years[0]] = fetch
+        per_year[years[0]] = rows
+        latest_meta_period = args.period
+    else:
+        years = [y.strip() for y in args.years.split(",") if y.strip()]
+        fetches, per_year = {}, {}
+        static = fetch_static(cfg)
+        for y in years:
+            period = YEAR_PERIODS.get(y, f"{y}1231")
+            print(f"\n===== {y} 年报（{period}）=====", file=sys.stderr)
+            fetch, rows = run_period(cfg, note_map, period, static=static)
+            fetches[y] = fetch
+            per_year[y] = rows
+            scored_y = sum(1 for r in rows if r["score"] is not None)
+            print(f"    {y}: 公司 {len(rows)} 家，可评分 {scored_y} 家", file=sys.stderr)
+        latest_meta_period = YEAR_PERIODS.get(years[-1], f"{years[-1]}1231")
+
+    latest_year = years[-1]
+    rows = per_year[latest_year]
+    fetch = fetches[latest_year]
     industries = build_industries(rows, fetch)
     indices = build_indices(rows)
 
+    # 把历年的 EBITDA / FCF / OCF / ROE / 评分挂到最新一年的公司行上
+    if len(years) > 1:
+        idx_by_year = {y: {r["ts_code"]: r for r in per_year[y]} for y in years}
+        for r in rows:
+            hist = {}
+            for y in years:
+                x = idx_by_year[y].get(r["ts_code"])
+                if not x:
+                    continue
+                hist[y] = {k: x.get(k) for k in HISTORY_KEYS}
+            r["history"] = hist
+
     scored = [r for r in rows if r["score"] is not None]
-    print(f"[完成] 公司 {len(rows)} 家，可评分 {len(scored)} 家；"
+    print(f"\n[完成] 最新年 {latest_year}：公司 {len(rows)} 家，可评分 {len(scored)} 家；"
           f"二级行业 {len(industries['l2'])} 个，一级 {len(industries['l1'])} 个", file=sys.stderr)
-    for k, v in indices.items():
-        print(f"    {v['label']}: {v['n']} 家（可评分 {v['n_scored']}）", file=sys.stderr)
 
     if args.dry:
         print(json.dumps({"sample": rows[:2], "l1_top": industries["l1"][:3]},
                          ensure_ascii=False, indent=1)[:4000])
         return 0
 
+    # CSV：最新年基础列 + 各年 ebitda/fcf/ocf/roe/score
+    extra = [f"{k}_{y}" for y in years for k in HISTORY_KEYS]
+    csv_fields = CSV_FIELDS + extra
     csv_path = ROOT / args.csv
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     with csv_path.open("w", encoding="utf-8-sig", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=CSV_FIELDS, extrasaction="ignore")
+        w = csv.DictWriter(fh, fieldnames=csv_fields, extrasaction="ignore")
         w.writeheader()
         for r in rows:
-            w.writerow(r)
+            out = dict(r)
+            for y in years:
+                h = (r.get("history") or {}).get(y, {})
+                for k in HISTORY_KEYS:
+                    out[f"{k}_{y}"] = h.get(k)
+            w.writerow(out)
 
     json_path = ROOT / args.json_path
     payload = {
         "meta": {
             "generated": time.strftime("%Y-%m-%d"),
             "generated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "score_version": "v4-20261206-m4",
+            "score_version": "v5-20261206-annual3y",
             "m4_name": M4_NAME,
             "index_snapshot": "index_components 2026-04-30",
-            "period": args.period,
+            "period": latest_meta_period,
+            "years": years,
+            "periods": {y: YEAR_PERIODS.get(y, f"{y}1231") for y in years},
             "universe": len(rows),
             "scored": len(scored),
             "quote_date": next(iter(fetch["mv"]), {}).get("quote_date") or "stk_daily_basic 最新交易日",

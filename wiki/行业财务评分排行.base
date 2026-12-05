@@ -17,14 +17,14 @@ views:
         direction: DESC
   - type: table
     name: 按一级行业
-    filters:
-      and:
-        - sw_level == "一级"
     order:
       - file.name
       - n
       - score_median
       - med_roe
+    filters:
+      and:
+        - sw_level == "一级"
     sort:
       - property: score_median
         direction: DESC

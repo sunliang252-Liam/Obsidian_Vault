@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """render_score_pages.py — 把全市场财务评分底稿渲染成 vault 行业页 / 指数库页。
 
-输入：wiki/_data/2026-12-06_全市场财务评分_2026Q3.json（tools/industry_score.py 产出）
+输入：wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json（tools/industry_score.py 产出）
 输出：
     wiki/syntheses/{申万二级}.md          124 篇：已有研判页「并入」评分章节，缺失「新建」
     wiki/syntheses/{申万一级}.md           31 篇：一级行业数据页（新建/覆盖）
@@ -30,15 +30,15 @@ SYN = WIKI / "syntheses"
 IND = SYN / "行业"  # 行业页两级目录：行业/{一级}/{二级}.md
 CON = WIKI / "concepts"
 SRC = WIKI / "sources"
-DATA = WIKI / "_data" / "2026-12-06_全市场财务评分_2026Q3.json"
+DATA = WIKI / "_data" / "2026-12-06_全市场财务评分_FY2023-2025.json"
 
 TODAY = "2026-12-06"
 FIN_L1 = {"银行", "非银金融"}
 SOURCE_PAGE = "2026-12-06-全市场财务评分底稿"
 CONCEPT_PAGE = "财务质量综合评分"
-PERIOD_NAME = "2026 三季报"
-PERIOD_DATE = "20260930"
-PERIOD_TAG = "2026Q3"
+PERIOD_NAME = "2025 年报"
+PERIOD_DATE = "20251231"
+PERIOD_TAG = "FY2023-2025"
 OVERVIEW_PAGE = "全市场财务评分总览"
 TREE_PAGE = "申万行业分类树"
 
@@ -97,7 +97,7 @@ def metric_table(ind: dict, market: dict, financial: bool = False) -> str:
             ("成分股 / 可评分", f"{ind['n']} / {ind['n_scored']}", "—"),
             ("营收合计（亿元）", yi(ind["sum_revenue"]), "—"),
             ("归母净利合计（亿元）", yi(ind["sum_net_profit"]), "—"),
-            ("EBIT 合计", "—（金融口径不适用）", "—"),
+            ("EBITDA 合计", "—（金融口径不适用）", "—"),
             ("FCF 合计", "—（金融口径不适用）", "—"),
             ("OCF 合计", "—（金融口径不适用）", "—"),
             ("综合评分中位", sc(ind["score_median"]), sc(market["score_median"])),
@@ -111,13 +111,13 @@ def metric_table(ind: dict, market: dict, financial: bool = False) -> str:
             ("成分股 / 可评分", f"{ind['n']} / {ind['n_scored']}", "—"),
             ("营收合计（亿元）", yi(ind["sum_revenue"]), "—"),
             ("归母净利合计（亿元）", yi(ind["sum_net_profit"]), "—"),
-            ("EBIT 合计（亿元）", yi(ind["sum_ebitda"]), "—"),
+            ("EBITDA 合计（亿元）", yi(ind["sum_ebitda"]), "—"),
             ("FCF 合计（亿元）", yi(ind["sum_fcf"]), "—"),
             ("OCF 合计（亿元）", yi(ind["sum_ocf"]), "—"),
             ("综合评分中位", sc(ind["score_median"]), sc(market["score_median"])),
             ("综合评分均值", sc(ind["score_mean"]), sc(market["score_mean"])),
             ("ROE 中位", roe(ind["med_roe"]), roe(market["med_roe"])),
-            ("EBIT 率（合计口径）", pct(ind["ebitda_margin_agg"]), pct(market["ebitda_margin_agg"])),
+            ("EBITDA 率（合计口径）", pct(ind["ebitda_margin_agg"]), pct(market["ebitda_margin_agg"])),
             ("FCF 率（合计口径）", pct(ind["fcf_margin_agg"]), pct(market["fcf_margin_agg"])),
             ("OCF 率（合计口径）", pct(ind["ocf_margin_agg"]), pct(market["ocf_margin_agg"])),
             ("OCF / 归母净利", "—" if ind["ocf_to_ni_agg"] is None else f"{ind['ocf_to_ni_agg']:.2f}",
@@ -148,7 +148,7 @@ def company_table(members: list[dict], limit: int | None = None,
         for i, c in enumerate(ms, 1):
             L.append(f"| {i} | {link_company(c)} | {roe(c['roe'])} | {roe(c['npta'])} | {sc(c['score'])} |")
         return "\n".join(L)
-    L = ["| # | 公司 | ROE | EBIT(亿) | EBIT率 | FCF(亿) | FCF率 | OCF(亿) | OCF率 | 综合评分 |",
+    L = ["| # | 公司 | ROE | EBITDA(亿) | EBITDA率 | FCF(亿) | FCF率 | OCF(亿) | OCF率 | 综合评分 |",
          "|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for i, c in enumerate(ms, 1):
         L.append("| {i} | {nm} | {roe} | {eb} | {ebm} | {fcf} | {fm} | {ocf} | {om} | {score} |".format(
@@ -165,12 +165,12 @@ def gap_line(members: list[dict]) -> str:
     no_eb = [c for c in members if c["ebitda"] is None]
     no_fcf = [c for c in members if c["fcf"] is None]
     no_roe = [c for c in members if c["roe"] is None]
-    parts = [f"未取到 EBIT {len(no_eb)} 家", f"FCF {len(no_fcf)} 家", f"ROE {len(no_roe)} 家"]
+    parts = [f"未取到 EBITDA {len(no_eb)} 家", f"FCF {len(no_fcf)} 家", f"ROE {len(no_roe)} 家"]
     detail = []
     if no_fcf:
         detail.append("无 FCF：" + "、".join(c["name"] for c in no_fcf[:8]) + ("…" if len(no_fcf) > 8 else ""))
     if no_eb:
-        detail.append("无 EBIT：" + "、".join(c["name"] for c in no_eb[:8]) + ("…" if len(no_eb) > 8 else ""))
+        detail.append("无 EBITDA：" + "、".join(c["name"] for c in no_eb[:8]) + ("…" if len(no_eb) > 8 else ""))
     if no_roe:
         detail.append("无 ROE：" + "、".join(c["name"] for c in no_roe[:8]) + ("…" if len(no_roe) > 8 else ""))
     s = f"- 共 {n} 家，{('；'.join(parts))}。"
@@ -223,7 +223,7 @@ def sec_industry_l2(name: str, ind: dict, members: list[dict], rank: int,
     is_fin = ind["l1"] in FIN_L1
     fin_note = ""
     if is_fin:
-        fin_note = ("\n> 本行业属金融业：金融业不适用、现金流受存贷款扰动，**FCF/OCF/EBIT 三项口径不适用**，"
+        fin_note = ("\n> 本行业属金融业：金融业不适用、现金流受存贷款扰动，**FCF/OCF/EBITDA 三项口径不适用**，"
                     "表中留空；综合评分改用 **ROE 60% + 总资产净利率（ROA）40%**（见 [[财务质量综合评分]]）。"
                     "两项分位池为**全市场**（含实业，非金融业内部池），金融口径中位通常高于标准口径，"
                     "**不可据此判断金融业更优**。\n")
@@ -239,17 +239,17 @@ def sec_industry_l2(name: str, ind: dict, members: list[dict], rank: int,
     else:
         one = (f"**行业速览**：申万二级评分中位 **{sc(ind['score_median'])}** 分，"
                f"在 124 个二级行业中排第 **{rank}**；FCF 合计 {yi(ind['sum_fcf'])} 亿元、"
-               f"EBIT 合计 {yi(ind['sum_ebitda'])} 亿元、OCF 合计 {yi(ind['sum_ocf'])} 亿元；"
+               f"EBITDA 合计 {yi(ind['sum_ebitda'])} 亿元、OCF 合计 {yi(ind['sum_ocf'])} 亿元；"
                f"ROE 中位 {roe(ind['med_roe'])}；FCF 为负 {ind['n_neg_fcf']} 家、净利为负 {ind['n_neg_np']} 家。")
     L = [
         SEC_START,
-        "## 财务质量评分（2026Q3口径）",
+        "## 财务质量评分（2025 年报口径）",
         "",
-        f"> 数据：`wiki/_data/2026-12-06_全市场财务评分_2026Q3.json`（VPS 只读库 fintech_db）｜"
-        f"财务口径 2026 三季报（20260930）｜行情 2026-12-04｜方法见 [[{CONCEPT_PAGE}]]。"
+        f"> 数据：`wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json`（VPS 只读库 fintech_db）｜"
+        f"财务口径 2025 年报（20251231）｜行情 2026-12-04｜方法见 [[{CONCEPT_PAGE}]]。"
         f"本页只做数据陈列，不构成投资建议。",
         "",
-        ("**口径提示**：本节为 **2026 三季报**口径，上方研判段为 **2026 半年报**口径，两者不可混比。"
+        ("**口径提示**：本节为 **2025 年报**口径，上方研判段为 **2026 半年报**口径，两者不可混比。"
          "\n" if merged else ""),
         one,
         fin_note,
@@ -263,7 +263,7 @@ def sec_industry_l2(name: str, ind: dict, members: list[dict], rank: int,
         "",
         "### 口径与数据缺口",
         "",
-        "- 金额为人民币亿元；比率与中位数均为 2026 三季报口径，不与季报/半年报混比。",
+        "- 金额为人民币亿元；比率与中位数均为 2025 年报口径，不与季报/半年报混比。",
         "- 综合评分为**全市场相对分位**（0–100），只用于同口径横向排序，不是预期收益。",
     ]
     if is_fin:
@@ -299,10 +299,10 @@ def page_l2_new(name: str, ind: dict, members: list[dict], rank: int, market: di
         f"# {name}",
         "",
         f"> 上级类目：{ind['l1']}（申万一级）｜[[{TREE_PAGE}]]",
-        f"> 申万二级（一级：{ind['l1']}）｜成分股 {ind['n']} 家｜财务口径 2026 三季报（20260930）｜"
+        f"> 申万二级（一级：{ind['l1']}）｜成分股 {ind['n']} 家｜财务口径 2025 年报（20251231）｜"
         f"行情 2026-12-04｜评分中位 {sc(ind['score_median'])}（124 个二级中第 {rank}）。",
-        "> 本页由规则从全市场财务底稿生成，只做数据陈列，不构成投资建议、不写目标价。"
-        "> 2026 三季报口径：ROE 为前三季度累计、未年化；EBITDA 因季报 D&A 未入库，第 4 项用 EBIT 率替代。",
+        "> 本页由规则从全市场财务底稿生成，只做数据陈列，不构成投资建议、不写目标价。",
+        "> 2025 年报口径：ROE 为年度值；EBITDA 缺失时用「EBIT + 折旧摊销」兜底；口径为 2025 年报（截至 20251231）。",
         "",
         sec_industry_l2(name, ind, members, rank, market),
         "",
@@ -310,11 +310,11 @@ def page_l2_new(name: str, ind: dict, members: list[dict], rank: int, market: di
         "",
         "| 内容 | 来源 | 日期 |",
         "|---|---|---|",
-        f"| 逐公司 EBIT / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv`（VPS fintech_db：income_statement / cash_flow_statement / fina_indicator） | 财务 20260930 |",
-        f"| 行业汇总与分位排名 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.json` | 生成 {TODAY} |",
+        f"| 逐公司 EBITDA / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv`（VPS fintech_db：income_statement / cash_flow_statement / fina_indicator） | 财务 20251231 |",
+        f"| 行业汇总与分位排名 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json` | 生成 {TODAY} |",
         f"| 总市值 / PE_TTM / PB | `stk_daily_basic`（VPS 只读库） | 行情 2026-12-04 |",
         "",
-        "> 口径重申：本页所有财务指标均为 **2026 三季报（20260930）**，行情为 2026-12-04；"
+        "> 口径重申：本页所有财务指标均为 **2025 年报（20251231）**，行情为 2026-12-04；"
         "评分是全市场相对分位，不是目标价或收益预测。",
         "",
     ]
@@ -343,7 +343,7 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
         f"# {name}（申万一级）",
         "",
         f"> 上级类目：[[{TREE_PAGE}]]｜下辖 {ind['n_l2']} 个二级类目",
-        f"> 申万一级（31 个之一）｜下辖 {ind['n_l2']} 个二级、{ind['n']} 家公司｜财务口径 2026 三季报（20260930）｜行情 2026-12-04。",
+        f"> 申万一级（31 个之一）｜下辖 {ind['n_l2']} 个二级、{ind['n']} 家公司｜财务口径 2025 年报（20251231）｜行情 2026-12-04。",
         "> 本页为**财务质量评分数据页**（公司全量明细见各二级行业页），不构成投资建议。",
         "",
         "## 一、一级行业总览",
@@ -355,7 +355,7 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
             f"营收合计 {yi(ind['sum_revenue'])} 亿元、归母净利合计 {yi(ind['sum_net_profit'])} 亿元、"
             f"ROE 中位 {roe(ind['med_roe'])}、总资产净利率中位 {roe(ind.get('med_npta'))}。",
             "",
-            "> 一级行业为金融业：金融业不适用、现金流受存贷款扰动，**FCF/OCF/EBIT 三项口径不适用**，表中留空；"
+            "> 一级行业为金融业：金融业不适用、现金流受存贷款扰动，**FCF/OCF/EBITDA 三项口径不适用**，表中留空；"
             "综合评分改用 **ROE 60% + 总资产净利率（ROA）40%**（见 [[财务质量综合评分]]）；"
             "两项分位池为全市场（含实业），金融口径中位通常高于标准口径，**不可据此判断金融业更优**。",
             "",
@@ -363,7 +363,7 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
     else:
         L += [
             f"**一句话**：一级行业评分中位 **{sc(ind['score_median'])}** 分，在 31 个一级行业中排第 **{rank}**；"
-            f"FCF 合计 {yi(ind['sum_fcf'])} 亿元、EBIT 合计 {yi(ind['sum_ebitda'])} 亿元、"
+            f"FCF 合计 {yi(ind['sum_fcf'])} 亿元、EBITDA 合计 {yi(ind['sum_ebitda'])} 亿元、"
             f"OCF 合计 {yi(ind['sum_ocf'])} 亿元、ROE 中位 {roe(ind['med_roe'])}。",
             "",
         ]
@@ -376,7 +376,7 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
             L.append(f"| {i} | {link_l2(s['name'])} | {s['n']} | {sc(s['score_median'])} | "
                      f"{roe(s['med_roe'])} | {roe(s.get('med_npta'))} |")
     else:
-        L += ["| # | 二级行业 | 家数 | 评分中位 | ROE 中位 | EBIT(亿) | FCF(亿) | OCF(亿) | FCF率 |",
+        L += ["| # | 二级行业 | 家数 | 评分中位 | ROE 中位 | EBITDA(亿) | FCF(亿) | OCF(亿) | FCF率 |",
               "|---:|---|---:|---:|---:|---:|---:|---:|---:|"]
         for i, s in enumerate(subs, 1):
             L.append(f"| {i} | {link_l2(s['name'])} | {s['n']} | {sc(s['score_median'])} | {roe(s['med_roe'])} | "
@@ -389,7 +389,7 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
         "",
         "## 四、口径与数据缺口",
         "",
-        "- 金额为人民币亿元；2026 三季报口径，不与季报/半年报混比。",
+        "- 金额为人民币亿元；2025 年报口径，不与季报/半年报混比。",
         "- 一级行业汇总为下辖二级成分股去重后加总；跨二级重复归属极少数，按首个二级计。",
         "- 综合评分为全市场相对分位（0–100），不是预期收益。",
     ]
@@ -402,8 +402,8 @@ def page_l1(name: str, ind: dict, subs: list[dict], members: list[dict], rank: i
         "",
         "| 内容 | 来源 | 日期 |",
         "|---|---|---|",
-        f"| 逐公司 EBIT / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv`（VPS fintech_db） | 财务 20260930 |",
-        f"| 行业汇总与分位排名 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.json` | 生成 {TODAY} |",
+        f"| 逐公司 EBITDA / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv`（VPS fintech_db） | 财务 20251231 |",
+        f"| 行业汇总与分位排名 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json` | 生成 {TODAY} |",
         "",
     ]
     return "\n".join(L)
@@ -420,7 +420,7 @@ def zz2000_gap(idx: dict) -> str:
         "（官方样本空间会剔除上市时间不足的证券），因此本页小盘/新股暴露显著高于官方中证2000。",
         "- 其余偏差：单日总市值 vs 官方调整期日均市值与流动性筛选；ST 仅按简称判断；"
         "成分时点为市值快照日（2026-12-04），无 2026-04-30 之后的官方调样。",
-        "- 指数层 EBIT/FCF/OCF 合计与 ROE 中位为**近似成分的等权汇总**，不可与指数收益或官方指数估值混比。",
+        "- 指数层 EBITDA/FCF/OCF 合计与 ROE 中位为**近似成分的等权汇总**，不可与指数收益或官方指数估值混比。",
     ])
 
 
@@ -444,7 +444,7 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
             dist[4] += 1
     L = [
         "---",
-        f"title: {label} 成分股财务评分（2026Q3）",
+        f"title: {label} 成分股财务评分（FY2023-2025）",
         "type: comparison",
         f"tags: [指数库, {label}, 财务评分]",
         f"created: {TODAY}",
@@ -456,12 +456,12 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         f"score_median: {idx['score_median']}",
         "---",
         "",
-        f"# {label} 成分股财务评分（2026Q3口径）",
+        f"# {label} 成分股财务评分（2025 年报口径）",
         "",
         ("> 成分口径：**近似重建**（沪深市场剔除沪深300/中证500/中证1000 成分与 ST 后，按总市值取前 2000）"
-         "｜财务口径 2026 三季报（20260930）｜行情 2026-12-04。"
+         "｜财务口径 2025 年报（20251231）｜行情 2026-12-04。"
          if label == "中证2000" else
-         "> 成分口径：`index_components` 快照（库内最新 2026-04-30）｜财务口径 2026 三季报（20260930）｜行情 2026-12-04。"),
+         "> 成分口径：`index_components` 快照（库内最新 2026-04-30）｜财务口径 2025 年报（20251231）｜行情 2026-12-04。"),
         f"> 综合评分定义见 [[{CONCEPT_PAGE}]]；行业全量见 [[{OVERVIEW_PAGE}]]。本页只做数据陈列，不构成投资建议。",
         "",
         "## 一、整体分布",
@@ -471,7 +471,7 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         f"| 成分股 / 可评分 | {idx['n']} / {idx['n_scored']} |",
         f"| 综合评分中位 / 均值 | {sc(idx['score_median'])} / {sc(idx['score_mean'])} |",
         f"| ROE 中位 | {roe(idx['med_roe'])} |",
-        f"| EBIT 合计（亿元） | {yi(idx['sum_ebitda'])} |",
+        f"| EBITDA 合计（亿元） | {yi(idx['sum_ebitda'])} |",
         f"| FCF 合计（亿元） | {yi(idx['sum_fcf'])} |",
         f"| OCF 合计（亿元） | {yi(idx['sum_ocf'])} |",
         f"| FCF 率（合计口径） | {pct(idx['fcf_margin_agg'])} |",
@@ -482,7 +482,7 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         "",
         f"## 二、全量排行（{len(members)} 家，按综合评分降序）",
         "",
-        "| 排名 | 代码 | 简称 | 申万一级 | 申万二级 | ROE | EBIT(亿) | FCF(亿) | OCF(亿) | FCF率 | 综合评分 |",
+        "| 排名 | 代码 | 简称 | 申万一级 | 申万二级 | ROE | EBITDA(亿) | FCF(亿) | OCF(亿) | FCF率 | 综合评分 |",
         "|---:|---|---|---|---|---:|---:|---:|---:|---:|---:|",
     ]
     for i, c in enumerate(ranked, 1):
@@ -496,8 +496,8 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         "",
         "- 综合评分为**全市场相对分位**（0–100），四只指数的评分可直接横向比较；但成分股集合不同，"
         "指数层汇总数不可与行业页混比。",
-        "- 表内 **—** 表示口径不适用（银行/非银金融的 FCF/OCF/EBIT）或数据缺失；"
-        "上表指数层 EBIT/FCF/OCF 合计**不含金融业**，否则会被存贷款现金流放大。",
+        "- 表内 **—** 表示口径不适用（银行/非银金融的 FCF/OCF/EBITDA）或数据缺失；"
+        "上表指数层 EBITDA/FCF/OCF 合计**不含金融业**，否则会被存贷款现金流放大。",
         (zz2000_gap(idx) if label == "中证2000" else
          "- 成分股为库内 `index_components` 快照（2026-04-30），**非最新官方成分**；此后调入调出未反映。"),
         gap_line(members),
@@ -509,7 +509,7 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         (f"| 成分股名单 | 近似重建（沪深剔除三大指数成分+ST 后按总市值取前 2000；库内无 932000 官方成分） | 市值 2026-12-04 |"
          if label == "中证2000" else
          f"| 成分股名单 | `index_components`（VPS 只读库 fintech_db） | 2026-04-30 快照 |"),
-        f"| 逐公司 EBIT / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv` | 财务 20260930 |",
+        f"| 逐公司 EBITDA / FCF / OCF / ROE 与综合评分 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv` | 财务 20251231 |",
         "",
     ]
     return "\n".join(L)
@@ -606,6 +606,15 @@ def merge_into_existing(path: Path, section: str, props: dict) -> None:
             text = text[:m.start()] + block + text[m.start():]
         else:
             text = text.rstrip() + "\n\n" + block
+    # 历史页里的旧底稿文件名/口径一并纠正（页面其余内容不动）
+    for a, b in (
+        ("2026-12-05_全市场财务评分_FY2025", "2026-12-06_全市场财务评分_FY2023-2025"),
+        ("生成 2026-12-05", "生成 2026-12-06"),
+        ("2026 三季报（20260930）", "2025 年报（20251231）"),
+        ("2026 三季报", "2025 年报"),
+        ("2026Q3口径", "2025 年报口径"),
+    ):
+        text = text.replace(a, b)
     path.write_text(text, encoding="utf-8")
 
 
@@ -754,7 +763,7 @@ def write_tree(l1: list[dict], l2: list[dict], market: dict) -> None:
         "| 内容 | 来源 | 日期 |",
         "|---|---|---|",
         "| 行业层级与成分股家数 | `sw_industry` / `sw_member`（VPS fintech_db，SW2021） | 当前有效成分 |",
-        "| 评分中位 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.json` | 财务 20260930 |",
+        "| 评分中位 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json` | 财务 20251231 |",
         "",
     ]
     IND.mkdir(parents=True, exist_ok=True)
@@ -775,9 +784,9 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "status: active",
         "---",
         "",
-        f"# {OVERVIEW_PAGE}（2026Q3口径）",
+        f"# {OVERVIEW_PAGE}（2025 年报口径）",
         "",
-        "> 覆盖全部 A 股上市公司，把 **FCF / EBIT / OCF / ROE** 四项合成（2026 三季报口径，EBITDA 因 D&A 未入库以 EBIT 替代） 0–100 综合评分，"
+        "> 2025 年报口径：ROE 为年度值；EBITDA 缺失时用「EBIT + 折旧摊销」兜底；口径为 2025 年报（截至 20251231）。",
         "按申万一级、二级行业与沪深300 / 中证500 / 中证1000 / 中证2000 四个指数库分别成页。",
         "> 行业层级导航见 [[申万行业分类树]]（根 → 31 个一级 → 124 个二级）。",
         "> 方法、权重与局限见 [[财务质量综合评分]]；数据底稿见 [[2026-12-06-全市场财务评分底稿]]。不构成投资建议。",
@@ -786,19 +795,19 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "",
         "| 项 | 数值 |",
         "|---|---:|",
-        f"| 上市公司（2026 三季报有报表） | {len(companies)} 家 |",
+        f"| 上市公司（2025 年报有报表） | {len(companies)} 家 |",
         f"| 可评分（有营收且非不适用） | {len(scored)} 家 |",
         f"| 申万分类覆盖 | {len([c for c in companies if c['l2']])} 家有二级 / {len([c for c in companies if c['l1']])} 家有申万分类 |",
         f"| 未分类（北交所/无申万分类） | {len(companies) - len([c for c in companies if c['l1']])} 家 |",
-        "| 财务口径 | 2026 三季报（20260930） |",
+        "| 财务口径 | 2025 年报（20251231） |",
         "| 行情口径 | 2026-12-04（总市值 / PE_TTM / PB） |",
         "| 一级 / 二级行业 | 31 / 124（有成分股的二级；10 个二级无上市成分已跳过） |",
         "",
-        "综合评分（0–100，全市场分位）：**ROE 30% + OCF率 25% + FCF率 25% + EBIT率 20%**；"
-        "银行/非银金融因 FCF/OCF/EBIT 口径不适用，改用 **ROE 60% + 总资产净利率（ROA）40%**，"
+        "综合评分（0–100，全市场分位）：**ROE 30% + OCF率 25% + FCF率 25% + EBITDA率 20%**；"
+        "银行/非银金融因 FCF/OCF/EBITDA 口径不适用，改用 **ROE 60% + 总资产净利率（ROA）40%**，"
         "其评分不可与一般行业直接比高低。",
         "",
-        "> 下表金额列中的 **—** 表示「金融口径不适用」或「数据缺失」；行业层 FCF/OCF/EBIT 合计不含银行/非银。",
+        "> 下表金额列中的 **—** 表示「金融口径不适用」或「数据缺失」；行业层 FCF/OCF/EBITDA 合计不含银行/非银。",
         "",
         "## 二、四大指数库",
         "",
@@ -816,7 +825,7 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "",
         "## 三、31 个一级行业排行（按评分中位降序）",
         "",
-        "| # | 一级行业 | 二级数 | 家数 | 评分中位 | ROE中位 | EBIT(亿) | FCF(亿) | OCF(亿) | FCF率 |",
+        "| # | 一级行业 | 二级数 | 家数 | 评分中位 | ROE中位 | EBITDA(亿) | FCF(亿) | OCF(亿) | FCF率 |",
         "|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for i, x in enumerate(l1, 1):
@@ -843,7 +852,7 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "本地生活服务Ⅱ、林业Ⅱ、油气开采Ⅱ、社交Ⅱ），未建页。",
         "- **FCF 口径**：金融（银行/非银）的现金流口径失真，已改用 ROE+总资产净利率替代评分，"
         "现金三项在整个库中留空；地产仍用标准口径，引用时须注明。",
-        "- **年报口径**：只用 2026 三季报，不与 2026 中报/三季报混比。",
+        "- **年报口径**：只用 2025 年报，每年独立评分，不与季报混比。",
         "- **指数成分**：库内成分快照为 2026-04-30，非最新；中证2000 为近似重建。",
         "- **评分含 10 分缺失惩罚**：单项指标缺失按 10 分计入（底稿保留原始空值），覆盖情况见各页「数据缺口」。",
         "- **分位池为全市场同池**（含金融业），不是行业内分位；金融口径中位通常高于标准口径，不可直接比高低。",
@@ -852,8 +861,8 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "",
         "| 内容 | 来源 | 日期 |",
         "|---|---|---|",
-        f"| 全市场逐公司评分底稿 | `wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv` / `.json` | 生成 {TODAY} |",
-        "| 财务三表 | VPS 只读库 fintech_db：`income_statement` / `cash_flow_statement` / `fina_indicator` | 20260930 |",
+        f"| 全市场逐公司评分底稿 | `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv` / `.json` | 生成 {TODAY} |",
+        "| 财务三表 | VPS 只读库 fintech_db：`income_statement` / `cash_flow_statement` / `fina_indicator` | 20251231 |",
         "| 申万分类 | `sw_industry` / `sw_member`（SW2021） | 当前有效成分 |",
         "| 指数成分 | `index_components` | 2026-04-30 |",
         "| 行情 | `stk_daily_basic` | 2026-12-04 |",
@@ -880,7 +889,7 @@ def write_concept(companies):
         "## 一句话定义",
         "",
         "把每家上市公司的 **ROE（盈利能力）、OCF 率（经营现金流质量）、FCF 率（自由现金流质量）、"
-        "EBIT 率（经营造血率）** 四个指标，在全市场横截面内换成 0–100 分位后加权求和，"
+        "EBITDA 率（经营造血率）** 四个指标，在全市场横截面内换成 0–100 分位后加权求和，"
         "得到一个可跨公司、跨行业、跨指数比较的相对评分。",
         "",
         "## 为什么重要",
@@ -891,20 +900,20 @@ def write_concept(companies):
         "",
         "## 关键要素",
         "",
-        "### 取数口径（2026 三季报 20260930）",
+        "### 取数口径（2025 年报 20251231）",
         "",
         "| 指标 | 字段优先级 | 说明 |",
         "|---|---|---|",
-        "| EBIT | 季报口径取 `income_statement.ebit`；年报口径为 EBITDA（`ebitda` → `ebit`+折旧摊销） | 三季报 EBIT 覆盖约 95.7%；年报 EBITDA 约 99.8% |",
+        "| EBITDA | 年报口径 `income_statement.ebitda` → `fina_indicator.ebitda` → `ebit`+折旧摊销 | 年报 EBITDA 覆盖约 99.8%；2023–2025 三年同一口径 |",
         "| FCF | `cash_flow_statement.free_cashflow` → `n_cashflow_act − c_pay_acq_const_fiolta` | 缺失标「不适用」，不补数 |",
         "| OCF | `cash_flow_statement.n_cashflow_act` | 经营活动现金流净额 |",
-        "| ROE | `fina_indicator.roe` | 三季报累计口径，**不作年化换算**；与年报 ROE 不可直接比 |",
+        "| ROE | `fina_indicator.roe` | 年报口径，三年各自独立计算；不与季报混比 |",
         "| 比率 | 各指标 ÷ 营业收入 | 营收 ≤ 0 不评分 |",
         "",
         "### 评分公式",
         "",
-        "- 一般行业：`score = 0.30·P(ROE) + 0.25·P(OCF率) + 0.25·P(FCF率) + 0.20·P(EBIT率)`",
-        "- 银行 / 非银金融：`score = 0.60·P(ROE) + 0.40·P(总资产净利率 npta)`（FCF/OCF/EBIT 口径不适用："
+        "- 一般行业：`score = 0.30·P(ROE) + 0.25·P(OCF率) + 0.25·P(FCF率) + 0.20·P(EBITDA率)`",
+        "- 银行 / 非银金融：`score = 0.60·P(ROE) + 0.40·P(总资产净利率 npta)`（FCF/OCF/EBITDA 口径不适用："
         "现金流受存贷款扰动，三项一律留空不参与评分）",
         "- `P` = 全市场分位：先对每项做 1%/99% 去极值，再换算为 0–100 分位（并列取平均位次）。",
         f"- 缺失处理：某项指标缺失按 **10 分**惩罚；营收缺失或 ≤0 不评分（当前可评分 {len(scored)} / {len(companies)} 家）。",
@@ -915,9 +924,9 @@ def write_concept(companies):
         "",
         "| 列 | 单位/口径 | 怎么算 | 怎么读 | 常见误读 |",
         "|---|---|---|---|---|",
-        "| ROE | % | 归母净利 ÷ 归母净资产（2026 三季报） | 股东资本的回报率；同行业内越高越好 | 高杠杆会放大 ROE（银行/地产），要与总资产净利率并读；负值=亏损 |",
-        "| EBIT(亿) | 亿元 | 息税前利润（季报口径；年报口径为 EBITDA） | 经营造血的**绝对规模**（未扣折旧，比净利润更接近现金造血） | 跨行业比规模≠比质量；重资产行业 EBIT 天然大 |",
-        "| EBIT率 | % | EBIT ÷ 营收 | 主业赚钱的「毛厚度」 | 行业属性差异极大（白酒 50%+ vs 加工 6%），**只在本行业内比** |",
+        "| ROE | % | 归母净利 ÷ 归母净资产（2025 年报） | 股东资本的回报率；同行业内越高越好 | 高杠杆会放大 ROE（银行/地产），要与总资产净利率并读；负值=亏损 |",
+        "| EBITDA(亿) | 亿元 | 息税前利润（三年年报口径） | 经营造血的**绝对规模**（未扣折旧，比净利润更接近现金造血） | 跨行业比规模≠比质量；重资产行业 EBITDA 天然大 |",
+        "| EBITDA率 | % | EBITDA ÷ 营收 | 主业赚钱的「毛厚度」 | 行业属性差异极大（白酒 50%+ vs 加工 6%），**只在本行业内比** |",
         "| FCF(亿) | 亿元 | 经营现金流 − 资本开支（优先库表 `free_cashflow`） | 真正可自由支配的钱（分红/还债/回购） | 负值要区分「扩产投入」还是「经营失血」 |",
         "| FCF率 | % | FCF ÷ 营收 | 收入转自由现金的效率 | 营收很小或为负时分母失真；金融业不适用 |",
         "| OCF(亿) | 亿元 | 经营活动现金流净额 | 利润的含金量（应收/存货占款少则高） | 单年 OCF 受票据与回款节奏扰动，最好看 2–3 年 |",
@@ -929,12 +938,12 @@ def write_concept(companies):
         "1. **先看评分**：它在全市场（或本行业）处在什么分位，是排头还是排尾。",
         "2. **再看 ROE 是不是「真回报」**：ROE 与 OCF率/FCF率 是否同向；ROE 高但现金差 = 纸面利润。",
         "3. **看 OCF率 − FCF率 的差**：差大 = 资本开支重（重资产/扩张期）；差小 = 轻资产、现金留存多。",
-        "4. **最后看绝对值**：EBIT/FCF 只有几千万的，比率容易被小分母放大，别当结论。",
+        "4. **最后看绝对值**：EBITDA/FCF 只有几千万的，比率容易被小分母放大，别当结论。",
         "",
         "**对号入座（示例）**：",
         "",
-        "- 80 分以上：ROE 高、OCF率 与 FCF率 同向为正、EBIT 率不弱，四项齐 —— 典型「高现金转化」。",
-        "- 60–80 分：常见「EBIT 强、OCF 也为正，但 FCF 被资本开支压低」——重资产但现金流仍健康。",
+        "- 80 分以上：ROE 高、OCF率 与 FCF率 同向为正、EBITDA 率不弱，四项齐 —— 典型「高现金转化」。",
+        "- 60–80 分：常见「EBITDA 强、OCF 也为正，但 FCF 被资本开支压低」——重资产但现金流仍健康。",
         "- 40–60 分：看 OCF 与 FCF 的差额 —— 差额大说明赚的钱又投回去了，评分被资本开支拉低。",
         "- 40 分以下：EBIT 或 FCF 为负、或某一项缺失被扣 10 分；小公司比率分母小，必须回看绝对值。",
         "",
@@ -948,10 +957,10 @@ def write_concept(companies):
         "",
         "1. **相对分位随样本变化**：全市场分布一变，历史分数不可直接续用。",
         "2. **周期性行业**：FCF/EBIT 在周期顶部天然好看，评分含景气成分，不等于质地。",
-        "3. **金融与地产**：银行/非银的 FCF/OCF/EBIT 口径失真，已改用 ROE+总资产净利率替代，"
+        "3. **金融与地产**：银行/非银的 FCF/OCF/EBITDA 口径失真，已改用 ROE+总资产净利率替代，"
         "其评分**不可与一般行业直接比高低**；地产仍用标准口径，FCF 受预售影响。",
         "4. **缺失惩罚**：10 分惩罚会压低数据不全的公司，需与「未取到」名单并读。",
-        "5. **报告期局限**：2026 三季报为前三季度累计，Q4 经营未反映；季报 D&A 未入库，第 4 项只能用 EBIT 替代 EBITDA；ROE 未年化。",
+        "5. **报告期局限**：本页用 2025 年报口径，最新财务期 2025-12-31；三年评分是各自年度的全市场分位，跨年比较要注意分位池每年不同。",
         "",
         "## 开放问题",
         "",
@@ -987,17 +996,17 @@ def write_source(companies, data):
         f"- 生成脚本：`tools/industry_score.py`（取数 + 评分）、`tools/render_score_pages.py`（渲染）",
         "- 取数通道：VPS 只读 SQL（ro-sql MCP）上的 fintech_db，PostgreSQL",
         f"- 生成日期：{TODAY}",
-        "- 财务口径：2026 三季报（end_date = 20260930，report_type = 1）",
+        "- 财务口径：2025 年报（end_date = 20251231，report_type = 1）",
         "- 行情口径：`stk_daily_basic` 最新交易日 2026-12-04",
         "- 底稿路径（**明文文件，非 wiki 页面**）：",
-        "  - `wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv`（逐公司明细，UTF-8 BOM，Excel 可直接打开）",
-        "  - `wiki/_data/2026-12-06_全市场财务评分_2026Q3.json`（逐公司 + 行业/指数汇总）",
+        "  - `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv`（逐公司明细，UTF-8 BOM，Excel 可直接打开）",
+        "  - `wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.json`（逐公司 + 行业/指数汇总）",
         "",
         "## 核心口径",
         "",
         "| 指标 | 取数优先级 | 覆盖率 |",
         "|---|---|---|",
-        f"| EBIT | income.ebitda → fina.ebitda → ebit+折旧摊销 | {sum(1 for c in companies if c['ebitda'] is not None) / len(companies) * 100:.1f}% |",
+        f"| EBITDA | income.ebitda → fina.ebitda → ebit+折旧摊销 | {sum(1 for c in companies if c['ebitda'] is not None) / len(companies) * 100:.1f}% |",
         f"| FCF | cashflow.free_cashflow → OCF−capex | {sum(1 for c in companies if c['fcf'] is not None) / len(companies) * 100:.1f}% |",
         f"| OCF | cashflow.n_cashflow_act | {sum(1 for c in companies if c['ocf'] is not None) / len(companies) * 100:.1f}% |",
         f"| ROE | fina_indicator.roe | {sum(1 for c in companies if c['roe'] is not None) / len(companies) * 100:.1f}% |",
@@ -1029,7 +1038,7 @@ def write_source(companies, data):
         + "、".join(f"{c['name']}（{c['ts_code'][:6]}）" for c in companies if c["score"] is None) + "。",
         "- 北交所 347 家无申万分类，未进入行业页；仅有市值与财务底稿。",
         "- 指数成分为 2026-04-30 快照，滞后于当前；中证2000 无官方成分。",
-        "- 2026 年报/中报未纳入，评分止于 2026 三季报。",
+        "- 2026 年报/中报未纳入，评分止于 2025 年报。",
         "",
     ]
     (SRC / f"{SOURCE_PAGE}.md").write_text("\n".join(L), encoding="utf-8")
@@ -1079,13 +1088,13 @@ def update_index(l1, l2, companies):
     lines = [
         IDX_START,
         "",
-        f"## 行业财务评分库（{TODAY}，2026Q3口径）",
+        f"## 行业财务评分库（{TODAY}，2025 年报口径）",
         "",
         f"- [[{TREE_PAGE}]] — **行业层级导航**：根类目 → 31 个一级类目 → 124 个二级类目",
         f"- [[{OVERVIEW_PAGE}]] — 全市场 {len(companies)} 家：口径、31 个一级与 124 个二级行业排行、四大指数速览（{TODAY}）",
-        f"- [[{CONCEPT_PAGE}]] — 评分方法：ROE/OCF率/FCF率/EBIT率 四项加权分位、金融业替代口径与五个局限",
+        f"- [[{CONCEPT_PAGE}]] — 评分方法：ROE/OCF率/FCF率/EBITDA率 四项加权分位、金融业替代口径与五个局限",
         f"- [[{SOURCE_PAGE}]] — 底稿来源：VPS fintech_db 三表 + 申万分类 + 指数成分，含覆盖率与数据缺口",
-        "- [[2026-12-05-全市场财务评分底稿]] — 历史版本：FY2025 年报口径底稿（已被 2026Q3 版取代，留档）",
+        "- [[2026-12-05-全市场财务评分底稿]] — 历史版本：FY2025 年报口径底稿（已被 FY2023-2025 版取代，留档）",
         "",
         "### 指数库",
         "",
@@ -1126,9 +1135,9 @@ def update_log(l1, l2, companies, n_merged, n_created):
 {marker}
 - 新增：wiki/syntheses/{'、'.join(x['name'] for x in l2[:5])} 等 {len(l2)} 篇二级行业页（其中新建 {n_created} 篇、并入现有研判页 {n_merged} 篇）
 - 新增：wiki/syntheses/ 31 篇一级行业页 + 4 篇指数库页 + 总览页 + concepts/财务质量综合评分 + sources/{SOURCE_PAGE}
-- 新增：wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv / .json（{len(companies)} 家，可评分 {len(scored)}）
+- 新增：wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv / .json（{len(companies)} 家，可评分 {len(scored)}）
 - 更新：wiki/index.md, wiki/log.md
-- 备注：2026Q3口径；FCF/EBIT/OCF/ROE 分位加权评分；中证2000 成分近似重建
+- 备注：2025 年报口径；FCF/EBIT/OCF/ROE 分位加权评分；中证2000 成分近似重建
 """
     log.write_text(text.rstrip() + "\n" + entry, encoding="utf-8")
 

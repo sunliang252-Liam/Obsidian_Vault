@@ -18,7 +18,11 @@
 | `industry_score.py` | 全市场 FY2025 财务质量评分底稿：FCF/EBITDA/OCF/ROE + 全市场分位加权评分，写 `wiki/_data/*.csv|json` | **是**（VPS ro-sql） | `python tools/industry_score.py [--dry]` |
 | `render_score_pages.py` | 把评分底稿渲染成 124 篇二级 + 31 篇一级行业页、4 个指数库页、总览/方法/来源页与 `.base` 视图 | 否（读底稿写 wiki） | `python tools/render_score_pages.py` |
 | `futu_probe.py` | 富途 OpenAPI 连通性自检（需本机启动 OpenD 并 `pip install futu-api`）：快照/历史K线/额度 | 是（连 OpenD） | `python tools/futu_probe.py --code HK.00700` |
+| `futu_hk_pull.py` | 纯富途单源拉取港股 103 个行业板块成分股的三张财报（最新 FY），落 JSONL，支持断点续跑 | 是（futu-cli OAuth） | `python tools/futu_hk_pull.py [--limit N] [--workers 3]` |
+| `futu_hk_snapshot.py` | 批量拉港股最新行情快照（每批≤400 只，价格/PE/PB/股息率/市值/52周/Beta/买卖盘），落 CSV | 是（futu-cli OAuth） | `python tools/futu_hk_snapshot.py` |
 | `event_tag.py` | 公司事件时间线（公告+调研，按规则分类） | 否（扫本库 raw/daily） | `python tools/event_tag.py --code 600519 --name 贵州茅台 --days 60` |
+| `industry_score.py` | 全市场财务评分底稿（支持 `--years` 多年年报，逐年独立评分） | **是**（VPS ro-sql） | `python tools/industry_score.py --years 2023,2024,2025` |
+| `company_3y_section.py` | 把 2023–2025 三年财务数据追加到 raw 公司档案页（幂等标记块） | 否 | `python tools/company_3y_section.py --industry 白酒Ⅱ` |
 
 ## 2. 其他组件
 

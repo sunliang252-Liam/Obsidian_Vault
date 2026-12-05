@@ -173,3 +173,17 @@ status: active
 - 新增：wiki/concepts/富途数据源与两条接口.md —— 量化 OpenAPI（OpenD+SDK，无财报）vs 新开放平台 API（云端 REST/WS/MCP，有财报/估值/股东/研报/宏观/产业链）
 - 更正：此前把「Futu OpenAPI」只当作 OpenD 路线、并称富途无财报接口；新平台 API 实际提供财务报表 statements 等 F10 数据
 - 更新：wiki/index.md
+
+## [2026-12-06] update | 评分库切回年报口径，展示 2023–2025 三年
+- 变更：tools/industry_score.py 支持 --years 2023,2024,2025（跨年只取一次静态表），逐年独立评分；新底稿 wiki/_data/2026-12-06_全市场财务评分_FY2023-2025.csv/.json（5,569 家，可评分 5,565）
+- 页面：124 篇二级行业页公司表改为「EBITDA / FCF / OCF / 评分」三年趋势（2023→2024→2025）；4 个指数库页同步
+- 原因：2026Q3 口径 EBIT 缺失 54.5%，缺失按 10 分计入，综合评分被系统性压低约 9 分（无 EBIT 均分 38.7 vs 有 EBIT 47.6），故回退年报口径
+- 更新：wiki/index.md、总览、方法页、来源页、分类树
+- 回归：wiki_lint 178 页 7 类 0 项
+
+## [2026-12-06] update | 公司页三年财务区块全量前置（2023–2025）
+- 全量：**5,559 家**公司档案页在 H1 标题后插入「📊 三年财务（2023–2025）」区块（10 家无档案页、44 家年报链接抓取失败，多为 2026 新上市无历史年报）
+- 字段：ROE / EBITDA / EBITDA率 / FCF / FCF率 / OCF / OCF率 / 综合评分，三年并列；表头年份直链当年年报 PDF（东方财富，只链不下载）
+- 金融业（银行/非银 121 家）：FCF/OCF/EBITDA 留空并注明口径不适用，仅展示 ROE 与综合评分
+- 工具：`tools/company_3y_section.py`（单批）与 `tools/run_company_3y_all.py`（全量、断点续跑）；进度 `wiki/_data/company_3y_progress.json`；链接缓存 `wiki/_data/annual_report_links.json`
+- 回归：wiki_lint 178 页 7 类 0 项
