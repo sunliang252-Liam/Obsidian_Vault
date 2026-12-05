@@ -239,6 +239,7 @@ def pct_map(pairs: list[tuple[str, float]]) -> dict[str, float]:
 
 
 FIN_L1 = {"银行", "非银金融"}
+M4_NAME = "EBITDA"  # 第4项指标名：年报 EBITDA / 季报 EBIT
 
 
 def build_companies(fetch: dict, note_map: dict) -> list[dict]:
@@ -316,12 +317,14 @@ def build_companies(fetch: dict, note_map: dict) -> list[dict]:
             "revenue": revenue,
             "net_profit": net_profit,
             "ebitda": ebitda,
+            "ebit": ebit,
             "fcf": fcf,
             "ocf": ocf,
             "capex": capex,
             "roe": roe,
             "npta": fnum(f.get("npta")),
             "net_margin": div(net_profit, revenue) if revenue and revenue > 0 else None,
+            "ebit_margin": div(ebit, revenue) if revenue and revenue > 0 else None,
             "ebitda_margin": div(ebitda, revenue) if revenue and revenue > 0 else None,
             "fcf_margin": div(fcf, revenue) if revenue and revenue > 0 else None,
             "ocf_margin": div(ocf, revenue) if revenue and revenue > 0 else None,
@@ -339,11 +342,28 @@ def build_companies(fetch: dict, note_map: dict) -> list[dict]:
         }
         rows.append(row)
 
+    # —— 第 4 项：年报口径用 EBITDA；季报口径 D&A 未入库时降级用 EBIT
+    n_ebitda = sum(1 for r in rows if r["ebitda"] is not None)
+    global M4_NAME
+    m4_name = "EBITDA" if n_ebitda / max(len(rows), 1) >= 0.5 else "EBIT"
+    M4_NAME = m4_name
+    for r in rows:
+        m4 = r["ebitda"] if m4_name == "EBITDA" else r["ebit"]
+        if r["revenue"] and r["revenue"] > 0:
+            r["m4"] = m4
+            r["m4_margin"] = div(m4, r["revenue"])
+        else:
+            r["m4"] = m4
+            r["m4_margin"] = None
+        r["m4_source"] = "income.ebitda" if r["ebitda"] is not None else "ebit"
+        if m4_name == "EBIT":
+            r["m4_source"] = "ebit（季报 D&A 未入库，替代 EBITDA）"
+
     # —— 分位池：营收 > 0 且该指标有效
     valid = [r for r in rows if r["revenue"] is not None and r["revenue"] > 0]
 
     pools = {}
-    for key in ("roe", "npta", "net_margin", "ocf_margin", "fcf_margin", "ebitda_margin"):
+    for key in ("roe", "npta", "net_margin", "ocf_margin", "fcf_margin", "m4_margin"):
         pairs = [(r["ts_code"], r[key]) for r in valid if r[key] is not None]
         vals = winsorize([v for _, v in pairs])
         pools[key] = pct_map([(c, v) for (c, _), v in zip(pairs, vals)])
@@ -365,10 +385,10 @@ def build_companies(fetch: dict, note_map: dict) -> list[dict]:
             parts = {"roe": round(p["roe"], 2), "npta": round(p["npta"], 2)}
         else:
             score = (0.30 * p["roe"] + 0.25 * p["ocf_margin"]
-                     + 0.25 * p["fcf_margin"] + 0.20 * p["ebitda_margin"])
+                     + 0.25 * p["fcf_margin"] + 0.20 * p["m4_margin"])
             basis = "标准口径"
             parts = {"roe": round(p["roe"], 2), "ocf": round(p["ocf_margin"], 2),
-                     "fcf": round(p["fcf_margin"], 2), "ebitda": round(p["ebitda_margin"], 2)}
+                     "fcf": round(p["fcf_margin"], 2), "m4": round(p["m4_margin"], 2)}
         r["score"] = round(score, 1)
         r["score_basis"] = basis
         r["score_parts"] = parts
@@ -390,6 +410,7 @@ def _agg(rows: list[dict]) -> dict:
         return sum(vals) if vals else None
 
     eb, fcf, ocf = csum("ebitda"), csum("fcf"), csum("ocf")
+    m4 = csum("m4")
 
     def med(key, pool=None):
         pool = pool or rows
@@ -411,11 +432,13 @@ def _agg(rows: list[dict]) -> dict:
         "sum_revenue": rev,
         "sum_net_profit": npf,
         "sum_ebitda": eb,
+        "sum_m4": m4,
         "sum_fcf": fcf,
         "sum_ocf": ocf,
         "fcf_margin_agg": div(fcf, cash_rev),
         "ocf_margin_agg": div(ocf, cash_rev),
         "ebitda_margin_agg": div(eb, cash_rev),
+        "m4_margin_agg": div(m4, cash_rev),
         "ocf_to_ni_agg": div(ocf, npf) if npf > 0 else None,
         "med_roe": med("roe"),
         "med_npta": med("npta"),
@@ -423,6 +446,7 @@ def _agg(rows: list[dict]) -> dict:
         "med_fcf_margin": med("fcf_margin", cash),
         "med_ocf_margin": med("ocf_margin", cash),
         "med_ebitda_margin": med("ebitda_margin", cash),
+        "med_m4_margin": med("m4_margin", cash),
         "score_median": med_score(),
         "score_mean": mean_score(),
         "n_neg_fcf": sum(1 for r in cash if r["fcf"] is not None and r["fcf"] < 0),
@@ -503,7 +527,7 @@ def build_indices(rows: list[dict]) -> dict:
 
 CSV_FIELDS = [
     "ts_code", "name", "market", "list_date", "l1", "l2", "note",
-    "revenue", "net_profit", "ebitda", "fcf", "ocf", "capex", "roe",
+    "revenue", "net_profit", "ebitda", "ebit", "m4", "fcf", "ocf", "capex", "roe",
     "net_margin", "npta", "ebitda_margin", "fcf_margin", "ocf_margin", "ocf_to_ni",
     "total_mv", "pe_ttm", "pb",
     "hs300", "zz500", "zz1000", "zz2000", "cash_applicable",
@@ -572,7 +596,8 @@ def main() -> int:
         "meta": {
             "generated": time.strftime("%Y-%m-%d"),
             "generated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "score_version": "v3-20261205-npta",
+            "score_version": "v4-20261206-m4",
+            "m4_name": M4_NAME,
             "index_snapshot": "index_components 2026-04-30",
             "period": args.period,
             "universe": len(rows),
