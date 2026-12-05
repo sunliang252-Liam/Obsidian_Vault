@@ -1,0 +1,59 @@
+﻿{
+  "kline_list": [
+    {
+      "change_rate": -1.4285714285714286,
+      "close_price": 345,
+      "code": "HK.00700",
+      "date": 20261202,
+      "high_price": 351.4,
+      "last_close_price": 350,
+      "low_price": 339,
+      "name": "TENCENT",
+      "open_price": 347.2,
+      "pe": 12.601,
+      "sc_name": "腾讯控股",
+      "tc_name": "騰訊控股",
+      "time_key": 1796140800000,
+      "turnover": 8252315394,
+      "turnover_rate": 0.00264,
+      "volume": 24026461
+    },
+    {
+      "change_rate": -0.927536231884058,
+      "close_price": 341.8,
+      "code": "HK.00700",
+      "date": 20261203,
+      "high_price": 347.8,
+      "last_close_price": 345,
+      "low_price": 339.6,
+      "name": "TENCENT",
+      "open_price": 347.8,
+      "pe": 12.484,
+      "sc_name": "腾讯控股",
+      "tc_name": "騰訊控股",
+      "time_key": 1796227200000,
+      "turnover": 4625110465,
+      "turnover_rate": 0.00149,
+      "volume": 13525378
+    },
+    {
+      "change_rate": -2.1650087770626096,
+      "close_price": 334.4,
+      "code": "HK.00700",
+      "date": 20261204,
+      "high_price": 346,
+      "last_close_price": 341.8,
+      "low_price": 334.2,
+      "name": "TENCENT",
+      "open_price": 339,
+      "pe": 12.211,
+      "sc_name": "腾讯控股",
+      "tc_name": "騰訊控股",
+      "time_key": 1796313600000,
+      "turnover": 8369057535,
+      "turnover_rate": 0.00273,
+      "volume": 24833868
+    }
+  ]
+}
+

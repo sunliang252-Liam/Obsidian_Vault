@@ -1,0 +1,36 @@
+﻿futu.exe : Error: get history kline: [SERVER_ERROR] no quota for a new historical target
+所在位置 行:6 字符: 3
++   & $f history-kline $c --ktype 2 --num 5 --format json 2>&1 | Out-St ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: get hist...storical target:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Hint: Server error. Try again later or contact support.
+Usage:
+  futu history-kline <symbol> [flags]
+
+Examples:
+  futu history-kline HK.00700
+  futu history-kline US.AAPL --start 2026-01-01 --end 2026-03-01 --num 100
+  futu history-kline HK.00700 --next-time 1779163200000 --format json
+
+Flags:
+      --autype int          Adjustment type (default: 1 forward-adjusted). 0=none 1=forward 2=backward (default 1)
+      --end string          End date yyyy-MM-dd, inclusive (default: today)
+      --extended-time int   Extended-hours switch (default: 0). 0=regular only 1=include pre/post-market for US intrada
+y bars 2=include overnight for US
+  -h, --help                help for history-kline
+      --ktype int           K-line type (default: 2 daily). Seconds: 101=1s 105=5s 110=10s 115=15s 130=30s 145=45s; reg
+ular: 1=1m 2=day 3=week 4=month 5=year 6=5m 7=15m 8=30m 9=60m 10=3m 11=quarter 14=120m 15=240m 26=10m 29=180m (default 
+2)
+      --next-time int       Backward pagination cursor as a millisecond timestamp (default: 0, disabled). Pass the prev
+ious response next_time; takes precedence over --end
+  -n, --num int             Number of K-line bars to return (default: 100, max 370) (default 100)
+      --pred-side int       Event-contract side (default: 0). 0=keep symbol as-is 1=YES 2=NO
+      --start string        Start date yyyy-MM-dd, inclusive (default: inferred backward from end by num)
+
+Global Flags:
+  -f, --format string       Output format: table or json (default: table) (default "table")
+      --token-file string   OAuth token file path (default: config token_file)
+
+
