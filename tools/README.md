@@ -15,6 +15,8 @@
 | `seat_game.py` | 生成 `raw/daily/<日期>_席位画像.md`（龙虎榜资金结构 + 席位行为画像） | 否（读本地 market JSON，调 lhb-analyzer 脚本） | `python tools/seat_game.py --date 2026-11-26` |
 | `cash_quality.py` | 年度 EBITDA/FCF 快照（引擎① 数据层），支持按代码/行业/覆盖率 | **是**（VPS ro-sql） | `python tools/cash_quality.py --period 20251231 --sw-l2 白酒Ⅱ` |
 | `industry_brief.py` | 行业汇总快照（引擎④ 输入）：营收/净利/增速/毛利/ROE/PE/PB + 成分股 TOP | **是**（VPS ro-sql） | `python tools/industry_brief.py --industry 白酒Ⅱ` |
+| `industry_score.py` | 全市场 FY2025 财务质量评分底稿：FCF/EBITDA/OCF/ROE + 全市场分位加权评分，写 `wiki/_data/*.csv|json` | **是**（VPS ro-sql） | `python tools/industry_score.py [--dry]` |
+| `render_score_pages.py` | 把评分底稿渲染成 124 篇二级 + 31 篇一级行业页、4 个指数库页、总览/方法/来源页与 `.base` 视图 | 否（读底稿写 wiki） | `python tools/render_score_pages.py` |
 | `event_tag.py` | 公司事件时间线（公告+调研，按规则分类） | 否（扫本库 raw/daily） | `python tools/event_tag.py --code 600519 --name 贵州茅台 --days 60` |
 
 ## 2. 其他组件

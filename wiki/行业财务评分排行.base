@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.hasTag("行业财务")
+views:
+  - type: table
+    name: 行业财务评分排行
+    order:
+      - file.name
+      - sw_level
+      - n
+      - score_median
+      - med_roe
+      - fcf_margin_agg
+      - updated
+    sort:
+      - property: score_median
+        direction: DESC
+  - type: table
+    name: 按一级行业
+    order:
+      - file.name
+      - n
+      - score_median
+      - med_roe
+    filters:
+      and:
+        - sw_level == "一级"
+    sort:
+      - property: score_median
+        direction: DESC

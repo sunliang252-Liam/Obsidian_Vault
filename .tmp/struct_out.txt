@@ -1,0 +1,9 @@
+rows after profile dedup: 729
+营业部 220758
+北向 -6350
+机构专用 -4725
+散户集合 -59967
+其他(未归类) 29983
+深股通专用 buy_wan 275250 sell_wan 240820 net_wan 34430
+沪股通专用 buy_wan 241987 sell_wan 282766 net_wan -40780
+rows where net_buy != buy-sell: 0 of 729

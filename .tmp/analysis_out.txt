@@ -1,0 +1,72 @@
+DIR 2026-12-01 top_list 104 top_inst 1040 block 98 data_dates ['20261201']
+DIR 2026-12-02 top_list 104 top_inst 1040 block 98 data_dates ['20261201']
+DIR 2026-12-03 top_list 85 top_inst 850 block 87 data_dates ['20261203']
+DIR 2026-12-05 top_list 87 top_inst 870 block 67 data_dates ['20261204']
+12-01 vs 12-02 top_list identical: True
+top_inst raw 870 dedup 829 removed 41
+top_list rows 87 unique stocks 76
+== class net (wan) [raw]
+  营业部              buy    1537336 sell    1230660 net    +306676
+  深股通              buy     550500 sell     481640 net     +68860
+  拉萨(散户集合)         buy     111866 sell     110432 net      +1434
+  机构专用             buy     354111 sell     373954 net     -19844
+  沪股通              buy     271565 sell     308603 net     -37038
+  自然人/中小投资者        buy     361069 sell     421036 net     -59967
+  TOTAL net 260123
+== class net (wan) [dedup]
+  营业部              buy    1428989 sell    1177615 net    +251374
+  深股通              buy     540804 sell     477089 net     +63714
+  拉萨(散户集合)         buy     108284 sell     106555 net      +1729
+  机构专用             buy     349284 sell     359599 net     -10314
+  沪股通              buy     271565 sell     308603 net     -37038
+  自然人/中小投资者        buy     361069 sell     421036 net     -59967
+  TOTAL net 209498
+unique seats dedup 243
+== top net buyers (dedup)
+  深股通专用                                    net    +63714 buy    540804 sell    477089 n=23
+  国泰海通证券股份有限公司上海长宁区江苏路证券营业部                net    +42515 buy    124134 sell     81620 n=12
+  国泰海通证券股份有限公司长宁区江苏路证券营业部                  net    +42155 buy     47704 sell      5549 n=5
+  开源证券股份有限公司西安西大街证券营业部                     net    +33464 buy     93567 sell     60103 n=9
+  国新证券股份有限公司北京分公司                          net    +28102 buy     35649 sell      7547 n=6
+  机构                                       net    +26241 buy    166128 sell    139886 n=1
+  甬兴证券有限公司安徽分公司                            net    +23511 buy     23511 sell         0 n=1
+  国泰海通证券股份有限公司武汉紫阳东路证券营业部                  net    +22773 buy     23163 sell       390 n=2
+  华泰证券股份有限公司总部                             net    +19980 buy     23062 sell      3081 n=8
+  东莞证券股份有限公司南京分公司                          net    +19537 buy     22176 sell      2639 n=3
+== top net sellers (dedup)
+  摩根大通证券(中国)有限公司上海银城中路证券营业部                net    -41187 buy      6182 sell     47369 n=10
+  沪股通专用                                    net    -40780 buy    241987 sell    282766 n=24
+  中国国际金融股份有限公司上海分公司                        net    -37037 buy     17434 sell     54471 n=13
+  自然人                                      net    -29983 buy    180535 sell    210518 n=1
+  华泰证券股份有限公司天津东丽开发区二纬路证券营业部                net    -23500 buy         0 sell     23500 n=1
+  高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部            net    -23017 buy     48839 sell     71856 n=19
+  其他自然人                                    net    -21200 buy    119854 sell    141054 n=1
+  国泰海通证券股份有限公司上海静安区新闸路证券营业部                net    -18156 buy      2898 sell     21054 n=3
+  中国银河证券股份有限公司北京学院南路证券营业部                  net    -12782 buy       392 sell     13174 n=2
+  国信证券股份有限公司浙江互联网分公司                       net    -11961 buy     38155 sell     50116 n=15
+== block trades: n= 67 amount(wan)= 86080
+  premium vs close: n=6 mean=-14.93% median=-14.29% 折价笔数=6 溢价=0 平=0
+== top_list net vs seats-sum mismatch count: 51 of 87
+    ('000066.SZ', '中国长城', 16629, 15150)
+    ('000158.SZ', '常山北明', 53268, 68232)
+    ('000409.SZ', '云鼎科技', -4872, -6755)
+    ('000536.SZ', '华映科技', 4203, 1773)
+    ('000536.SZ', '华映科技', 4203, 1773)
+    ('000545.SZ', '金浦钛业', 3981, 5426)
+    ('000555.SZ', '神州信息', 10739, 13098)
+    ('000628.SZ', '高新发展', 20926, 24612)
+    ('000668.SZ', '荣丰控股', -570, -817)
+    ('000892.SZ', 'ST欢瑞', -1181, -1229)
+== top stocks net (top_list)
+  000158.SZ 常山北明 +8.2% net   +53268 wan reason=连续三个交易日内，涨幅偏离值累计达到20%的证券
+  002642.SZ 荣联科技 +9.3% net   +32524 wan reason=连续三个交易日内，涨幅偏离值累计达到20%的证券
+  002086.SZ 东方海洋 +10.1% net   +27523 wan reason=日换手率达到20%的前5只证券
+  002086.SZ 东方海洋 +10.1% net   +27523 wan reason=日涨幅偏离值达到7%的前5只证券
+  002642.SZ 荣联科技 +9.3% net   +26411 wan reason=日换手率达到20%的前5只证券
+  600410.SH 华胜天成 +10.0% net   +25906 wan reason=有价格涨跌幅限制的日换手率达到20%的前五只证券
+  002226.SZ 江南化工 +10.0% net   +25742 wan reason=日涨幅偏离值达到7%的前5只证券
+  002226.SZ 江南化工 +10.0% net   +25640 wan reason=连续三个交易日内，涨幅偏离值累计达到20%的证券
+  002026.SZ 山东威达 +10.0% net   +20983 wan reason=连续三个交易日内，涨幅偏离值累计达到20%的证券
+  000628.SZ 高新发展 +10.0% net   +20926 wan reason=日涨幅偏离值达到7%的前5只证券
+  002268.SZ 电科网安 +10.0% net   +19404 wan reason=连续三个交易日内，涨幅偏离值累计达到20%的证券
+  300324.SZ 旋极信息 +4.3% net   +16911 wan reason=日换手率达到30%的前5只证券

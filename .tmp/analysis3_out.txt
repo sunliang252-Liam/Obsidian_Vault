@@ -1,0 +1,13 @@
+daily.json rows 5578 dates [None]
+daily sample keys ['ts_code', 'close', 'pct_chg']
+unique code+seat+side = 725
+unique code+seat+side+amounts = 829
+unique code+seat+amounts = 729
+block rows 67 unique 65 dups {('003040.SZ', 12.3, 16.5, 202.95, '机构专用', '国泰海通证券股份有限公司上海浦东新区陆家嘴东路证券营业部'): 3}
+block premium n=47 mean=-2.74 median=0.00 折价=17 溢价=2 平=28
+block total wan 86080.36
+block top buyers: [('机构专用', 36758), ('民生证券股份有限公司河南分公司', 6956), ('西部证券股份有限公司上海分公司', 6500), ('中国银河证券股份有限公司总部', 5020), ('方正证券股份有限公司总部', 3992), ('中信建投证券股份有限公司北京东城分公司', 3956)]
+top_list: stocks=76 rows=87 涨停(>=9.8)=38 跌停<=-9.8=18
+LHB 总净买入(按代码去重后简单相加,万)= 262738
+board distribution: {'主板': 55, '创业板': 12, '科创板': 13, '北交所': 7}
+unique stocks net top: [('002642.SZ', 58936), ('002642.SZ', 58936), ('002086.SZ', 55045), ('002086.SZ', 55045), ('000158.SZ', 53268)]
