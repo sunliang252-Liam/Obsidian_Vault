@@ -168,3 +168,8 @@ status: active
 - 标注：紫金银行 2026Q3 ROE/npta 缺失，评分 10.0 为缺省占位分（页内已显式说明，不等于真实垫底）
 - 更新：wiki/overview.md 活跃线索
 - 回归：wiki_lint 177 页 7 类 0 项
+
+## [2026-12-06] query | 富途两条接口辨析
+- 新增：wiki/concepts/富途数据源与两条接口.md —— 量化 OpenAPI（OpenD+SDK，无财报）vs 新开放平台 API（云端 REST/WS/MCP，有财报/估值/股东/研报/宏观/产业链）
+- 更正：此前把「Futu OpenAPI」只当作 OpenD 路线、并称富途无财报接口；新平台 API 实际提供财务报表 statements 等 F10 数据
+- 更新：wiki/index.md
