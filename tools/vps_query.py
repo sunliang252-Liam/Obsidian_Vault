@@ -3,7 +3,7 @@
 """vps_query.py — 通过 VPS 只读 SQL 服务（MCP）取数，纯标准库、零依赖。
 
 服务端：ro-sql.service（/opt/fintech/repo/scripts/ro_sql_server.py）
-        http://67.209.191.213:18080/mcp ，Bearer Token，PG 角色 reader 只读
+        http://67.216.201.237:18080/mcp ，Bearer Token，PG 角色 reader 只读
         配额：2000 次/日、30 次/分；单次 max_rows=1000；语句超时 15s；逐条审计
 
 令牌位置（不在本仓库内，勿提交）：
@@ -53,7 +53,7 @@ def load_config() -> dict:
                 return cfg
     raise SystemExit(
         "找不到 ro-sql 配置。请创建 ~/.dsh/config/ro_sql.json：\n"
-        '  {"base": "http://67.209.191.213:18080/mcp", "token": "<your-token>"}\n'
+        '  {"base": "http://67.216.201.237:18080/mcp", "token": "<your-token>"}\n'
         "（服务端签发：python scripts/ro_sql_server.py token add --person <name>）"
     )
 
@@ -66,7 +66,9 @@ def rpc(cfg: dict, method: str, params: dict | None = None, rpc_id: int = 1) -> 
         headers={"Content-Type": "application/json",
                  "Accept": "application/json, text/event-stream",
                  "Authorization": f"Bearer {cfg['token']}"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    # 强制直连：忽略环境变量里的 http(s)_proxy，避免被本机失效代理截走（2026-12-05）
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    with opener.open(req, timeout=60) as resp:
         payload = json.loads(resp.read().decode("utf-8"))
     if "error" in payload:
         raise SystemExit(f"MCP 错误: {payload['error']}")
