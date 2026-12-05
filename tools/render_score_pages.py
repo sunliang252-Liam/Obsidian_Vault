@@ -243,7 +243,7 @@ def sec_industry_l2(name: str, ind: dict, members: list[dict], rank: int,
                f"ROE 中位 {roe(ind['med_roe'])}；FCF 为负 {ind['n_neg_fcf']} 家、净利为负 {ind['n_neg_np']} 家。")
     L = [
         SEC_START,
-        "## 财务质量评分（FY2026 三季报口径）",
+        "## 财务质量评分（2026Q3口径）",
         "",
         f"> 数据：`wiki/_data/2026-12-06_全市场财务评分_2026Q3.json`（VPS 只读库 fintech_db）｜"
         f"财务口径 2026 三季报（20260930）｜行情 2026-12-04｜方法见 [[{CONCEPT_PAGE}]]。"
@@ -456,7 +456,7 @@ def page_index(label: str, key: str, idx: dict, members: list[dict], note: str) 
         f"score_median: {idx['score_median']}",
         "---",
         "",
-        f"# {label} 成分股财务评分（FY2026 三季报口径）",
+        f"# {label} 成分股财务评分（2026Q3口径）",
         "",
         ("> 成分口径：**近似重建**（沪深市场剔除沪深300/中证500/中证1000 成分与 ST 后，按总市值取前 2000）"
          "｜财务口径 2026 三季报（20260930）｜行情 2026-12-04。"
@@ -522,6 +522,8 @@ def set_fm_props(text: str, props: dict, add_tag: str | None) -> str:
     if not m:
         return text
     meta = m.group(1)
+    # 旧底稿页 -> 新底稿页（frontmatter sources 升级）
+    meta = meta.replace("2026-12-05-全市场财务评分底稿", "2026-12-06-全市场财务评分底稿")
     lines = meta.splitlines()
     # 更新 updated
     out = []
@@ -773,7 +775,7 @@ def write_overview(data, companies, l1, l2, market, by_l2):
         "status: active",
         "---",
         "",
-        f"# {OVERVIEW_PAGE}（FY2026 三季报口径）",
+        f"# {OVERVIEW_PAGE}（2026Q3口径）",
         "",
         "> 覆盖全部 A 股上市公司，把 **FCF / EBIT / OCF / ROE** 四项合成（2026 三季报口径，EBITDA 因 D&A 未入库以 EBIT 替代） 0–100 综合评分，"
         "按申万一级、二级行业与沪深300 / 中证500 / 中证1000 / 中证2000 四个指数库分别成页。",
@@ -1077,7 +1079,7 @@ def update_index(l1, l2, companies):
     lines = [
         IDX_START,
         "",
-        f"## 行业财务评分库（{TODAY}，FY2026 三季报口径）",
+        f"## 行业财务评分库（{TODAY}，2026Q3口径）",
         "",
         f"- [[{TREE_PAGE}]] — **行业层级导航**：根类目 → 31 个一级类目 → 124 个二级类目",
         f"- [[{OVERVIEW_PAGE}]] — 全市场 {len(companies)} 家：口径、31 个一级与 124 个二级行业排行、四大指数速览（{TODAY}）",
@@ -1126,7 +1128,7 @@ def update_log(l1, l2, companies, n_merged, n_created):
 - 新增：wiki/syntheses/ 31 篇一级行业页 + 4 篇指数库页 + 总览页 + concepts/财务质量综合评分 + sources/{SOURCE_PAGE}
 - 新增：wiki/_data/2026-12-06_全市场财务评分_2026Q3.csv / .json（{len(companies)} 家，可评分 {len(scored)}）
 - 更新：wiki/index.md, wiki/log.md
-- 备注：FY2026 三季报口径；FCF/EBIT/OCF/ROE 分位加权评分；中证2000 成分近似重建
+- 备注：2026Q3口径；FCF/EBIT/OCF/ROE 分位加权评分；中证2000 成分近似重建
 """
     log.write_text(text.rstrip() + "\n" + entry, encoding="utf-8")
 

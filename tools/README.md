@@ -17,6 +17,7 @@
 | `industry_brief.py` | 行业汇总快照（引擎④ 输入）：营收/净利/增速/毛利/ROE/PE/PB + 成分股 TOP | **是**（VPS ro-sql） | `python tools/industry_brief.py --industry 白酒Ⅱ` |
 | `industry_score.py` | 全市场 FY2025 财务质量评分底稿：FCF/EBITDA/OCF/ROE + 全市场分位加权评分，写 `wiki/_data/*.csv|json` | **是**（VPS ro-sql） | `python tools/industry_score.py [--dry]` |
 | `render_score_pages.py` | 把评分底稿渲染成 124 篇二级 + 31 篇一级行业页、4 个指数库页、总览/方法/来源页与 `.base` 视图 | 否（读底稿写 wiki） | `python tools/render_score_pages.py` |
+| `futu_probe.py` | 富途 OpenAPI 连通性自检（需本机启动 OpenD 并 `pip install futu-api`）：快照/历史K线/额度 | 是（连 OpenD） | `python tools/futu_probe.py --code HK.00700` |
 | `event_tag.py` | 公司事件时间线（公告+调研，按规则分类） | 否（扫本库 raw/daily） | `python tools/event_tag.py --code 600519 --name 贵州茅台 --days 60` |
 
 ## 2. 其他组件
