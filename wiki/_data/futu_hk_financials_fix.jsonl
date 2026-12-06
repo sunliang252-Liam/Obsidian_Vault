@@ -1077,3 +1077,16 @@
 {"code": "HK.02410", "name": "", "fy": 2025, "period": "2025/FY", "currency": "CNY", "standards": "HKAS", "revenue": null, "net_profit": -299768000.0, "operating_profit": -291056000.0, "equity": 286670000.0, "ocf": -215768000.0, "capex": 5587000.0, "fcf": -221355000.0, "da": 25020000.0, "ebitda": -266036000.0}
 {"code": "HK.02627", "name": "", "fy": 2024, "period": "2024/FY", "currency": "CNY", "standards": "IAS", "revenue": 259612000.0, "net_profit": -258716000.0, "operating_profit": -241003000.0, "equity": 146587000.0, "ocf": -199509000.0, "capex": 200167000.0, "fcf": -399676000.0, "da": 59202000.0, "ebitda": -181801000.0}
 {"code": "HK.02171", "name": "", "fy": 2025, "period": "2025/FY", "currency": "CNY", "standards": "IAS", "revenue": 125662000.0, "net_profit": -97861000.0, "operating_profit": -104212000.0, "equity": 783318000.0, "ocf": -236900000.0, "capex": 6128000.0, "fcf": -243028000.0, "da": 29496000.0, "ebitda": -74716000.0}
+{"code": "HK.09941", "name": "", "fy": 2025, "period": "2025/FY", "currency": "CNY", "standards": "IAS", "revenue": 99210000.0, "net_profit": -610598000.0, "operating_profit": -602266000.0, "equity": -1754773000.0, "ocf": -333586000.0, "capex": 75208000.0, "fcf": -408794000.0, "da": 67282000.0, "ebitda": -534984000.0}
+{"code": "HK.02591", "name": "", "fy": 2025, "period": "2025/FY", "currency": "CNY", "standards": "HKAS", "revenue": 131509000.0, "net_profit": -341363000.0, "operating_profit": -339646000.0, "equity": 1053397000.0, "ocf": -295535000.0, "capex": 22035000.0, "fcf": -317570000.0, "da": 9978000.0, "ebitda": -329668000.0}
+{"code": "HK.06955", "name": "", "fy": 2025, "period": "2025/FY", "currency": "CNY", "standards": "IAS", "revenue": 784822000.0, "net_profit": 7144000.0, "operating_profit": 45802000.0, "equity": 2739887000.0, "ocf": 64889000.0, "capex": 274047000.0, "fcf": -209158000.0, "da": 87817000.0, "ebitda": 133619000.0}
+{"code": "HK.02509", "error": "call_failed: call failed after retries: financials HK.02509 --statement-type 3 --count 10 --format json"}
+{"code": "HK.01952", "error": "call_failed: call failed after retries: financials HK.01952 --statement-type 3 --count 10 --format json"}
+{"code": "HK.03378", "error": "call_failed: call failed after retries: financials HK.03378 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02552", "error": "call_failed: call failed after retries: financials HK.02552 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02480", "error": "call_failed: call failed after retries: financials HK.02480 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02565", "error": "call_failed: call failed after retries: financials HK.02565 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02257", "error": "call_failed: call failed after retries: financials HK.02257 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02493", "error": "call_failed: call failed after retries: financials HK.02493 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02137", "error": "call_failed: call failed after retries: financials HK.02137 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02898", "error": "call_failed: call failed after retries: financials HK.02898 --statement-type 1 --count 10 --format json"}
