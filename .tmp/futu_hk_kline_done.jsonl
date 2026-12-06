@@ -1600,3 +1600,45 @@
 {"code": "HK.01433", "d": 1, "w": 1, "err": null}
 {"code": "HK.08291", "d": 1, "w": 1, "err": null}
 {"code": "HK.01412", "d": 1, "w": 1, "err": null}
+{"code": "HK.01884", "d": 1, "w": 1, "err": null}
+{"code": "HK.08448", "d": 1, "w": 1, "err": null}
+{"code": "HK.08450", "d": 1, "w": 1, "err": null}
+{"code": "HK.02372", "d": 1, "w": 1, "err": null}
+{"code": "HK.00252", "d": 1, "w": 1, "err": null}
+{"code": "HK.08416", "d": 1, "w": 1, "err": null}
+{"code": "HK.00055", "d": 1, "w": 1, "err": null}
+{"code": "HK.01332", "d": 1, "w": 1, "err": null}
+{"code": "HK.01239", "d": 1, "w": 1, "err": null}
+{"code": "HK.03626", "d": 1, "w": 1, "err": null}
+{"code": "HK.02439", "d": 1, "w": 1, "err": null}
+{"code": "HK.01540", "d": 1, "w": 1, "err": null}
+{"code": "HK.08659", "d": 0, "w": 0, "err": "call failed after retries: kline HK.08659 --ktype 2 --num 370 --format json"}
+{"code": "HK.00403", "d": 0, "w": 0, "err": "call failed after retries: kline HK.00403 --ktype 2 --num 370 --format json"}
+{"code": "HK.02649", "d": 0, "w": 0, "err": "call failed after retries: kline HK.02649 --ktype 2 --num 370 --format json"}
+{"code": "HK.01172", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01172 --ktype 3 --num 370 --format json"}
+{"code": "HK.08525", "d": 0, "w": 0, "err": "call failed after retries: kline HK.08525 --ktype 3 --num 370 --format json"}
+{"code": "HK.01841", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01841 --ktype 3 --num 370 --format json"}
+{"code": "HK.01820", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01820 --ktype 2 --num 370 --format json"}
+{"code": "HK.01127", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01127 --ktype 2 --num 370 --format json"}
+{"code": "HK.01631", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01631 --ktype 2 --num 370 --format json"}
+{"code": "HK.01626", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01626 --ktype 2 --num 370 --format json"}
+{"code": "HK.00450", "d": 0, "w": 0, "err": "call failed after retries: kline HK.00450 --ktype 2 --num 370 --format json"}
+{"code": "HK.01202", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01202 --ktype 2 --num 370 --format json"}
+{"code": "HK.06166", "d": 0, "w": 0, "err": "call failed after retries: kline HK.06166 --ktype 2 --num 370 --format json"}
+{"code": "HK.01617", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01617 --ktype 2 --num 370 --format json"}
+{"code": "HK.01085", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01085 --ktype 2 --num 370 --format json"}
+{"code": "HK.08286", "d": 0, "w": 0, "err": "call failed after retries: kline HK.08286 --ktype 2 --num 370 --format json"}
+{"code": "HK.00947", "d": 0, "w": 0, "err": "call failed after retries: kline HK.00947 --ktype 2 --num 370 --format json"}
+{"code": "HK.01729", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01729 --ktype 2 --num 370 --format json"}
+{"code": "HK.00552", "d": 0, "w": 0, "err": "call failed after retries: kline HK.00552 --ktype 2 --num 370 --format json"}
+{"code": "HK.03308", "d": 0, "w": 0, "err": "call failed after retries: kline HK.03308 --ktype 2 --num 370 --format json"}
+{"code": "HK.09963", "d": 0, "w": 0, "err": "call failed after retries: kline HK.09963 --ktype 2 --num 370 --format json"}
+{"code": "HK.01473", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01473 --ktype 2 --num 370 --format json"}
+{"code": "HK.02342", "d": 0, "w": 0, "err": "call failed after retries: kline HK.02342 --ktype 2 --num 370 --format json"}
+{"code": "HK.00763", "d": 0, "w": 0, "err": "call failed after retries: kline HK.00763 --ktype 2 --num 370 --format json"}
+{"code": "HK.01720", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01720 --ktype 2 --num 370 --format json"}
+{"code": "HK.06869", "d": 0, "w": 0, "err": "call failed after retries: kline HK.06869 --ktype 2 --num 370 --format json"}
+{"code": "HK.01300", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01300 --ktype 2 --num 370 --format json"}
+{"code": "HK.09856", "d": 0, "w": 0, "err": "call failed after retries: kline HK.09856 --ktype 2 --num 370 --format json"}
+{"code": "HK.02203", "d": 0, "w": 0, "err": "call failed after retries: kline HK.02203 --ktype 2 --num 370 --format json"}
+{"code": "HK.01087", "d": 0, "w": 0, "err": "call failed after retries: kline HK.01087 --ktype 2 --num 370 --format json"}
