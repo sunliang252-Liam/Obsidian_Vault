@@ -1222,3 +1222,15 @@
 {"code": "HK.00367", "error": "call_failed: call failed after retries: financials HK.00367 --statement-type 1 --count 10 --format json"}
 {"code": "HK.00075", "error": "call_failed: call failed after retries: financials HK.00075 --statement-type 1 --count 10 --format json"}
 {"code": "HK.00095", "error": "call_failed: call failed after retries: financials HK.00095 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01124", "error": "call_failed: call failed after retries: financials HK.01124 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01113", "error": "call_failed: call failed after retries: financials HK.01113 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01560", "error": "call_failed: call failed after retries: financials HK.01560 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00899", "error": "call_failed: call failed after retries: financials HK.00899 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00106", "error": "call_failed: call failed after retries: financials HK.00106 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02608", "error": "call_failed: call failed after retries: financials HK.02608 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02288", "error": "call_failed: call failed after retries: financials HK.02288 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00627", "error": "call_failed: call failed after retries: financials HK.00627 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00938", "error": "call_failed: call failed after retries: financials HK.00938 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01271", "error": "call_failed: call failed after retries: financials HK.01271 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02330", "error": "call_failed: call failed after retries: financials HK.02330 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02699", "error": "call_failed: call failed after retries: financials HK.02699 --statement-type 1 --count 10 --format json"}
