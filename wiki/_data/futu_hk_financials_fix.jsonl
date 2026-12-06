@@ -1234,3 +1234,13 @@
 {"code": "HK.01271", "error": "call_failed: call failed after retries: financials HK.01271 --statement-type 1 --count 10 --format json"}
 {"code": "HK.02330", "error": "call_failed: call failed after retries: financials HK.02330 --statement-type 1 --count 10 --format json"}
 {"code": "HK.02699", "error": "call_failed: call failed after retries: financials HK.02699 --statement-type 1 --count 10 --format json"}
+{"code": "HK.03688", "error": "call_failed: call failed after retries: financials HK.03688 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00124", "error": "call_failed: call failed after retries: financials HK.00124 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00131", "error": "call_failed: call failed after retries: financials HK.00131 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01996", "error": "call_failed: call failed after retries: financials HK.01996 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01918", "error": "call_failed: call failed after retries: financials HK.01918 --statement-type 1 --count 10 --format json"}
+{"code": "HK.02892", "error": "call_failed: call failed after retries: financials HK.02892 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00337", "error": "call_failed: call failed after retries: financials HK.00337 --statement-type 1 --count 10 --format json"}
+{"code": "HK.03900", "error": "call_failed: call failed after retries: financials HK.03900 --statement-type 1 --count 10 --format json"}
+{"code": "HK.01628", "error": "call_failed: call failed after retries: financials HK.01628 --statement-type 1 --count 10 --format json"}
+{"code": "HK.00021", "error": "call_failed: call failed after retries: financials HK.00021 --statement-type 1 --count 10 --format json"}
