@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/companies/白色家电/000521_SZ_长虹美菱.md",
+                "file": "raw/companies/白色家电/00_白色家电_产业信息层级.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "000521_SZ_长虹美菱"
+              "title": "00_白色家电_产业信息层级"
             }
           }
         ]
@@ -219,6 +219,7 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
+    "raw/companies/白色家电/000521_SZ_长虹美菱.md",
     "raw/companies/白色家电/000333_SZ_美的集团.md",
     "raw/companies/白酒Ⅱ/000596_SZ_古井贡酒.md",
     "raw/companies/白酒Ⅱ/000568_SZ_泸州老窖.md",
@@ -254,7 +255,6 @@
     "wiki/syntheses/行业/有色金属/工业金属.md",
     "wiki/syntheses/行业/非银金融/保险Ⅱ.md",
     "wiki/syntheses/中证500成分股财务评分.md",
-    "wiki/syntheses/白酒Ⅱ.md",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",
