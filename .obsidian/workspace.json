@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/syntheses/行业/计算机/IT服务Ⅱ.md",
+                "file": "raw/companies/非金属材料Ⅱ/603688_SH_石英股份.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IT服务Ⅱ"
+              "title": "603688_SH_石英股份"
             }
           }
         ]
@@ -219,8 +219,9 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
-    "wiki/syntheses/行业/计算机/软件开发.md",
+    "wiki/syntheses/行业/基础化工/非金属材料Ⅱ.md",
     "wiki/syntheses/行业/计算机/IT服务Ⅱ.md",
+    "wiki/syntheses/行业/计算机/软件开发.md",
     "raw/companies/多元金融/600901_SH_江苏金租.md",
     "wiki/syntheses/行业/非银金融/多元金融.md",
     "raw/companies/多元金融/300773_SZ_拉卡拉.md",
@@ -254,7 +255,6 @@
     "raw/companies/摩托车及其他/603766_SH_隆鑫通用.md",
     "wiki/syntheses/行业/汽车/汽车服务.md",
     "wiki/syntheses/行业/汽车/商用车.md",
-    "wiki/syntheses/行业/汽车/汽车零部件.md",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",
