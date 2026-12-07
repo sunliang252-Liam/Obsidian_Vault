@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/companies/白色家电/00_白色家电_产业信息层级.md",
+                "file": "wiki/syntheses/行业/计算机/IT服务Ⅱ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_白色家电_产业信息层级"
+              "title": "IT服务Ⅱ"
             }
           }
         ]
@@ -219,6 +219,16 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
+    "wiki/syntheses/行业/计算机/软件开发.md",
+    "wiki/syntheses/行业/计算机/IT服务Ⅱ.md",
+    "raw/companies/多元金融/600901_SH_江苏金租.md",
+    "wiki/syntheses/行业/非银金融/多元金融.md",
+    "raw/companies/多元金融/300773_SZ_拉卡拉.md",
+    "wiki/syntheses/行业/纺织服饰/饰品.md",
+    "raw/companies/游戏Ⅱ/002517_SZ_恺英网络.md",
+    "wiki/syntheses/行业/传媒/游戏Ⅱ.md",
+    "raw/companies/游戏Ⅱ/603444_SH_吉比特.md",
+    "raw/companies/白色家电/00_白色家电_产业信息层级.md",
     "raw/companies/白色家电/000521_SZ_长虹美菱.md",
     "raw/companies/白色家电/000333_SZ_美的集团.md",
     "raw/companies/白酒Ⅱ/000596_SZ_古井贡酒.md",
@@ -230,7 +240,6 @@
     "wiki/_data/company_3y_progress.json",
     "tools/__pycache__/run_company_3y_all.cpython-312.pyc",
     "tools/run_company_3y_all.py",
-    "raw/companies/白色家电/00_白色家电_产业信息层级.md",
     "tools/__pycache__/futu_hk_pull.cpython-312.pyc",
     "tools/company_3y_section.py~RF35efb08.TMP",
     "wiki/_data/annual_report_links.json",
@@ -246,15 +255,6 @@
     "wiki/syntheses/行业/汽车/汽车服务.md",
     "wiki/syntheses/行业/汽车/商用车.md",
     "wiki/syntheses/行业/汽车/汽车零部件.md",
-    "wiki/syntheses/行业/银行/农商行Ⅱ.md",
-    "wiki/concepts/富途数据源与两条接口.md",
-    "wiki/syntheses/行业/银行/国有大型银行Ⅱ.md",
-    "wiki/syntheses/行业/银行/城商行Ⅱ.md",
-    "wiki/syntheses/行业/银行/股份制银行Ⅱ.md",
-    "raw/companies/工业金属/000630_SZ_铜陵有色.md",
-    "wiki/syntheses/行业/有色金属/工业金属.md",
-    "wiki/syntheses/行业/非银金融/保险Ⅱ.md",
-    "wiki/syntheses/中证500成分股财务评分.md",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",
