@@ -1,0 +1,45 @@
+﻿{
+  "annual_dividends": [
+    {
+      "annual_dividend_per_share": 4.689628,
+      "annual_dividend_yield": 2.1852,
+      "currency": "HKD",
+      "year": "2025"
+    },
+    {
+      "annual_dividend_per_share": 4.164923,
+      "annual_dividend_yield": 3.0093,
+      "currency": "HKD",
+      "year": "2024"
+    },
+    {
+      "annual_dividend_per_share": 4.152789,
+      "annual_dividend_yield": 2.9536,
+      "currency": "HKD",
+      "year": "2023"
+    },
+    {
+      "annual_dividend_per_share": 2.313666,
+      "annual_dividend_yield": 2.0206,
+      "currency": "HKD",
+      "year": "2022"
+    },
+    {
+      "annual_dividend_per_share": 1.91841,
+      "annual_dividend_yield": 1.218,
+      "currency": "HKD",
+      "year": "2021"
+    }
+  ],
+  "distribution_frequency": 4,
+  "dividend_count": 27,
+  "dividend_yield_ttm": 2.76,
+  "payout_ratio_lfy": 39.95,
+  "recent_dividend": {
+    "ex_date": "12/02/2026",
+    "ex_date_timestamp": 1796140800,
+    "payable_date": "12/14/2026",
+    "pub_date": "11/19/2026",
+    "statement": "Cash Dividend: 0.11700 USD Per Share"
+  }
+}

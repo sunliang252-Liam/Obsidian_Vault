@@ -1,0 +1,1938 @@
+﻿{
+  "data": {
+    "report_list": [
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1664467200000,
+        "financial_type": 3,
+        "fiscal_year": 2022,
+        "item_list": [
+          {
+            "data": 24426760000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 5.473801677251573,
+            "value_type": "amount",
+            "yoy": 10.076320542402602
+          },
+          {
+            "data": 24426760000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 5.473801677251573,
+            "value_type": "amount",
+            "yoy": 10.076320542402602
+          },
+          {
+            "data": 10682868000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": 4.5537268241513384,
+            "value_type": "amount",
+            "yoy": 2.917991853742314
+          },
+          {
+            "data": 10682868000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": 4.5537268241513384,
+            "value_type": "amount",
+            "yoy": 2.917991853742314
+          },
+          {
+            "data": 13743892000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 6.200220670091259,
+            "value_type": "amount",
+            "yoy": 16.367470769047365
+          },
+          {
+            "data": 9002116000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": 12.59456971467738,
+            "value_type": "amount",
+            "yoy": 12.028413683418652
+          },
+          {
+            "data": 3768618000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": 14.176153276345508,
+            "value_type": "amount",
+            "yoy": 20.24830649355622
+          },
+          {
+            "data": 1264342000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 13.622675251964719,
+            "value_type": "amount",
+            "yoy": 10.878403502248538
+          },
+          {
+            "data": 3969156000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 10.81765642013569,
+            "value_type": "amount",
+            "yoy": 5.527885890792901
+          },
+          {
+            "data": 4741776000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": -4.1354895173816715,
+            "value_type": "amount",
+            "yoy": 25.60320597329468
+          },
+          {
+            "data": 556148000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": 9.912626904431107,
+            "value_type": "amount",
+            "yoy": 59.10399084537262
+          },
+          {
+            "data": 556148000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": 9.912626904431107,
+            "value_type": "amount",
+            "yoy": 59.10399084537262
+          },
+          {
+            "data": 8207673000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": 43.20810093223324,
+            "value_type": "amount",
+            "yoy": 98.68066233399047
+          },
+          {
+            "data": 2909749000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": 943.0366814950766,
+            "value_type": "amount",
+            "yoy": 45831.318074191004
+          },
+          {
+            "data": 1586673000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 25.994425563002256,
+            "value_type": "amount",
+            "yoy": 96.45600558659218
+          },
+          {
+            "data": 1586673000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 25.994425563002256,
+            "value_type": "amount",
+            "yoy": 96.45600558659218
+          },
+          {
+            "data": 6621000000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": 29.904146396734443,
+            "value_type": "amount",
+            "yoy": 99.22128878511423
+          },
+          {
+            "data": 6621000000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": 48.05552182695281,
+            "value_type": "amount",
+            "yoy": 99.22128878511423
+          },
+          {
+            "data": -78364000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": 59.73921219064842,
+            "value_type": "amount",
+            "yoy": -155.31914893617022
+          },
+          {
+            "data": 6699364000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": 26.60671616010353,
+            "value_type": "amount",
+            "yoy": 110.55383429788716
+          },
+          {
+            "data": 6699364000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": 26.60671616010353,
+            "value_type": "amount",
+            "yoy": 110.55383429788716
+          },
+          {
+            "data": 2.05,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": 26.54320987654319,
+            "value_type": "amount",
+            "yoy": 113.54166666666666
+          },
+          {
+            "data": 2.03,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": 26.874999999999982,
+            "value_type": "amount",
+            "yoy": 113.68421052631578
+          }
+        ],
+        "period_text": "2022/Q3",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1656518400000,
+        "financial_type": 2,
+        "fiscal_year": 2022,
+        "item_list": [
+          {
+            "data": 23159078000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": -1.6843549893058376,
+            "value_type": "amount",
+            "yoy": 12.83625360733496
+          },
+          {
+            "data": 23159078000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": -1.6843549893058376,
+            "value_type": "amount",
+            "yoy": 12.83625360733496
+          },
+          {
+            "data": 10217587000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": -4.681913636905132,
+            "value_type": "amount",
+            "yoy": 9.455925926044953
+          },
+          {
+            "data": 10217587000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": -4.681913636905132,
+            "value_type": "amount",
+            "yoy": 9.455925926044953
+          },
+          {
+            "data": 12941491000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 0.818860209721137,
+            "value_type": "amount",
+            "yoy": 15.656277330031223
+          },
+          {
+            "data": 7995160000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": 9.08431045633031,
+            "value_type": "amount",
+            "yoy": 7.5848998767272615
+          },
+          {
+            "data": 3300705000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": 13.212740641449857,
+            "value_type": "amount",
+            "yoy": 9.532538650920358
+          },
+          {
+            "data": 1112755000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 9.548037004476411,
+            "value_type": "amount",
+            "yoy": 10.044868238488977
+          },
+          {
+            "data": 3581700000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 5.403577665282945,
+            "value_type": "amount",
+            "yoy": 5.132029238662358
+          },
+          {
+            "data": 4946331000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": -10.181660235200804,
+            "value_type": "amount",
+            "yoy": 31.616989855313488
+          },
+          {
+            "data": 505991000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": 10.419558139331885,
+            "value_type": "amount",
+            "yoy": 31.01549169227901
+          },
+          {
+            "data": 505991000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": 10.419558139331885,
+            "value_type": "amount",
+            "yoy": 31.01549169227901
+          },
+          {
+            "data": 5731291000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": 3.5457795990663827,
+            "value_type": "amount",
+            "yoy": 24.87582774242242
+          },
+          {
+            "data": 278969000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": 164.83851324340154,
+            "value_type": "amount",
+            "yoy": -37.34694335893635
+          },
+          {
+            "data": 1259320000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 3.284667641566149,
+            "value_type": "amount",
+            "yoy": 13.123277531646707
+          },
+          {
+            "data": 1259320000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 3.284667641566149,
+            "value_type": "amount",
+            "yoy": 13.123277531646707
+          },
+          {
+            "data": 5096835000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": 18.09820286577567,
+            "value_type": "amount",
+            "yoy": 46.61396217427174
+          },
+          {
+            "data": 4471971000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": 3.6195478895953435,
+            "value_type": "amount",
+            "yoy": 28.63931970300003
+          },
+          {
+            "data": 624864000,
+            "display_name": "Net Income from Discontinuous Operations",
+            "field_id": 47,
+            "value_type": "amount"
+          },
+          {
+            "data": 624864000,
+            "display_name": "Special Items of Net Income",
+            "field_id": 48,
+            "value_type": "amount"
+          },
+          {
+            "data": -194641000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": -148.7011742458122,
+            "value_type": "amount",
+            "yoy": -197.66172197583728
+          },
+          {
+            "data": 5291476000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": 20.42440378668933,
+            "value_type": "amount",
+            "yoy": 49.402697081728434
+          },
+          {
+            "data": 5291476000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": 20.42440378668933,
+            "value_type": "amount",
+            "yoy": 49.402697081728434
+          },
+          {
+            "data": 1.62,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": 20.895522388059703,
+            "value_type": "amount",
+            "yoy": 52.83018867924529
+          },
+          {
+            "data": 1.6,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": 20.30075187969925,
+            "value_type": "amount",
+            "yoy": 52.38095238095239
+          }
+        ],
+        "period_text": "2022/Q2",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1648656000000,
+        "financial_type": 1,
+        "fiscal_year": 2022,
+        "item_list": [
+          {
+            "data": 23555842000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": -3.3549585380718825,
+            "value_type": "amount",
+            "yoy": 14.810156214701891
+          },
+          {
+            "data": 23555842000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": -3.3549585380718825,
+            "value_type": "amount",
+            "yoy": 14.810156214701891
+          },
+          {
+            "data": 10719463000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": -6.427512387845966,
+            "value_type": "amount",
+            "yoy": 13.258824593441732
+          },
+          {
+            "data": 10719463000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": -6.427512387845966,
+            "value_type": "amount",
+            "yoy": 13.258824593441732
+          },
+          {
+            "data": 12836379000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": -0.630146975718738,
+            "value_type": "amount",
+            "yoy": 16.13858916409013
+          },
+          {
+            "data": 7329340000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": -11.796844425467759,
+            "value_type": "amount",
+            "yoy": 8.149176671612269
+          },
+          {
+            "data": 2915489000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": -11.652705185889106,
+            "value_type": "amount",
+            "yoy": 5.378536456303977
+          },
+          {
+            "data": 1015769000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": -12.575094072000798,
+            "value_type": "amount",
+            "yoy": 6.9012222767140186
+          },
+          {
+            "data": 3398082000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": -11.685462291278123,
+            "value_type": "amount",
+            "yoy": 11.04157292245675
+          },
+          {
+            "data": 5507039000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": 19.506037974309965,
+            "value_type": "amount",
+            "yoy": 28.80233156998335
+          },
+          {
+            "data": 458244000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": 16.00262259226538,
+            "value_type": "amount",
+            "yoy": 17.822321869343426
+          },
+          {
+            "data": 458244000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": 16.00262259226538,
+            "value_type": "amount",
+            "yoy": 17.822321869343426
+          },
+          {
+            "data": 5535031000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": -16.093851873961697,
+            "value_type": "amount",
+            "yoy": -4.355473549209395
+          },
+          {
+            "data": -430252000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": -127.00050706120379,
+            "value_type": "amount",
+            "yoy": -138.32693143675664
+          },
+          {
+            "data": 1219271000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 30.545030166437364,
+            "value_type": "amount",
+            "yoy": -4.251347564959541
+          },
+          {
+            "data": 1219271000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 30.545030166437364,
+            "value_type": "amount",
+            "yoy": -4.251347564959541
+          },
+          {
+            "data": 4315760000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": -23.786287408780392,
+            "value_type": "amount",
+            "yoy": -4.3848497832587965
+          },
+          {
+            "data": 4315760000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": -23.786287408780392,
+            "value_type": "amount",
+            "yoy": -4.3848497832587965
+          },
+          {
+            "data": -78263000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": -148.88062074667684,
+            "value_type": "amount",
+            "yoy": -205.01435740546924
+          },
+          {
+            "data": 4394023000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": -22.832733361268417,
+            "value_type": "amount",
+            "yoy": -1.0166130828590685
+          },
+          {
+            "data": 4394023000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": -22.832733361268417,
+            "value_type": "amount",
+            "yoy": -1.0166130828590685
+          },
+          {
+            "data": 1.34,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": -22.988505747126432,
+            "value_type": "amount",
+            "yoy": 0.7518796992481209
+          },
+          {
+            "data": 1.33,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": -22.222222222222214,
+            "value_type": "amount",
+            "yoy": 1.5267175572519096
+          }
+        ],
+        "period_text": "2022/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1640880000000,
+        "financial_type": 7,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 87606026000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 18.921454429345037
+          },
+          {
+            "data": 87606026000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 18.921454429345037
+          },
+          {
+            "data": 40635225000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 17.159324641284986
+          },
+          {
+            "data": 40635225000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "value_type": "amount",
+            "yoy": 17.159324641284986
+          },
+          {
+            "data": 46970801000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "value_type": "amount",
+            "yoy": 20.489230262664094
+          },
+          {
+            "data": 30553731000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "value_type": "amount",
+            "yoy": 24.9897105734969
+          },
+          {
+            "data": 12214191000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "value_type": "amount",
+            "yoy": 14.110920358288112
+          },
+          {
+            "data": 4263549000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "value_type": "amount",
+            "yoy": 26.44625599118816
+          },
+          {
+            "data": 14075991000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "value_type": "amount",
+            "yoy": 35.745707892717235
+          },
+          {
+            "data": 16417070000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 12.922084644085785
+          },
+          {
+            "data": 1519714000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": -4.935763265520594
+          },
+          {
+            "data": 1519714000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "value_type": "amount",
+            "yoy": -4.935763265520594
+          },
+          {
+            "data": 21104459000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "value_type": "amount",
+            "yoy": 37.290812358298325
+          },
+          {
+            "data": 3167675000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "value_type": "amount",
+            "yoy": 514.1081837898186
+          },
+          {
+            "data": 4128269000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "value_type": "amount",
+            "yoy": 35.71577681863893
+          },
+          {
+            "data": 4128269000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "value_type": "amount",
+            "yoy": 35.71577681863893
+          },
+          {
+            "data": 16976190000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "value_type": "amount",
+            "yoy": 37.67937107443613
+          },
+          {
+            "data": 16976190000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "value_type": "amount",
+            "yoy": 37.67937107443613
+          },
+          {
+            "data": 119348000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "value_type": "amount",
+            "yoy": -55.380756016315175
+          },
+          {
+            "data": 16856842000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "value_type": "amount",
+            "yoy": 39.74289784903182
+          },
+          {
+            "data": 16856842000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "value_type": "amount",
+            "yoy": 39.74289784903182
+          },
+          {
+            "data": 5.07,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": 38.904109589041106
+          },
+          {
+            "data": 5.01,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": 39.16666666666666
+          }
+        ],
+        "period_text": "2021/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1640880000000,
+        "financial_type": 4,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 24373565000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 9.83660353239992,
+            "value_type": "amount",
+            "yoy": 23.337152835443927
+          },
+          {
+            "data": 24373565000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 9.83660353239992,
+            "value_type": "amount",
+            "yoy": 23.337152835443927
+          },
+          {
+            "data": 11455785000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": 10.364219356470883,
+            "value_type": "amount",
+            "yoy": 16.491895038181912
+          },
+          {
+            "data": 11455785000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": 10.364219356470883,
+            "value_type": "amount",
+            "yoy": 16.491895038181912
+          },
+          {
+            "data": 12917780000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 9.372904454646811,
+            "value_type": "amount",
+            "yoy": 30.117744563175467
+          },
+          {
+            "data": 8309612000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": 3.410426024803483,
+            "value_type": "amount",
+            "yoy": 20.153485531962826
+          },
+          {
+            "data": 3300032000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": 5.296758486676898,
+            "value_type": "amount",
+            "yoy": 7.2658239121806965
+          },
+          {
+            "data": 1161876000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 1.8924910724934578,
+            "value_type": "amount",
+            "yoy": 43.449273787711924
+          },
+          {
+            "data": 3847704000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 2.2988435459698255,
+            "value_type": "amount",
+            "yoy": 27.013087843833187
+          },
+          {
+            "data": 4608168000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": 22.064111519301083,
+            "value_type": "amount",
+            "yoy": 52.99713041235008
+          },
+          {
+            "data": 395029000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": 13.01072807895866,
+            "value_type": "amount",
+            "yoy": -3.6516984104916816
+          },
+          {
+            "data": 395029000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": 13.01072807895866,
+            "value_type": "amount",
+            "yoy": -3.6516984104916816
+          },
+          {
+            "data": 6596693000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": 59.68415584465884,
+            "value_type": "amount",
+            "yoy": 343.47635220531686
+          },
+          {
+            "data": 1593496000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": 25053.84372533544,
+            "value_type": "amount",
+            "yoy": 182.37522461327228
+          },
+          {
+            "data": 933985000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 15.642581916874677,
+            "value_type": "amount",
+            "yoy": 68.99781240217783
+          },
+          {
+            "data": 933985000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 15.642581916874677,
+            "value_type": "amount",
+            "yoy": 68.99781240217783
+          },
+          {
+            "data": 5662708000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": 70.3869484630383,
+            "value_type": "amount",
+            "yoy": 505.74411527167894
+          },
+          {
+            "data": 5662708000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": 70.3869484630383,
+            "value_type": "amount",
+            "yoy": 505.74411527167894
+          },
+          {
+            "data": -31446000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": -122.19853449858108,
+            "value_type": "amount",
+            "yoy": 23.05282991166467
+          },
+          {
+            "data": 5694154000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": 78.96116075834233,
+            "value_type": "amount",
+            "yoy": 483.59560603544935
+          },
+          {
+            "data": 5694154000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": 78.96116075834233,
+            "value_type": "amount",
+            "yoy": 483.59560603544935
+          },
+          {
+            "data": 1.74,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": 81.25,
+            "value_type": "amount",
+            "yoy": 500.00000000000006
+          },
+          {
+            "data": 1.71,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": 80,
+            "value_type": "amount",
+            "yoy": 489.65517241379314
+          }
+        ],
+        "period_text": "2021/Q4",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1632931200000,
+        "financial_type": 3,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 22190749000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 8.118336226542121,
+            "value_type": "amount",
+            "yoy": 18.93281685682591
+          },
+          {
+            "data": 22190749000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 8.118336226542121,
+            "value_type": "amount",
+            "yoy": 18.93281685682591
+          },
+          {
+            "data": 10379981000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": 11.195572051381019,
+            "value_type": "amount",
+            "yoy": 18.32572441295571
+          },
+          {
+            "data": 10379981000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": 11.195572051381019,
+            "value_type": "amount",
+            "yoy": 18.32572441295571
+          },
+          {
+            "data": 11810768000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 5.551165571931257,
+            "value_type": "amount",
+            "yoy": 19.471531158243156
+          },
+          {
+            "data": 8035565000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": 8.12859980012081,
+            "value_type": "amount",
+            "yoy": 14.537108055134158
+          },
+          {
+            "data": 3134030000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": 4.001497288653161,
+            "value_type": "amount",
+            "yoy": -8.969127352249798
+          },
+          {
+            "data": 1140296000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 12.768509755405303,
+            "value_type": "amount",
+            "yoy": 45.48024725222151
+          },
+          {
+            "data": 3761239000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 10.40195675841002,
+            "value_type": "amount",
+            "yoy": 34.857304509670136
+          },
+          {
+            "data": 3775203000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": 0.4544287377349077,
+            "value_type": "amount",
+            "yoy": 31.533024685766208
+          },
+          {
+            "data": 349550000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": -9.491542100479794,
+            "value_type": "amount",
+            "yoy": -21.785846941469725
+          },
+          {
+            "data": 349550000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": -9.491542100479794,
+            "value_type": "amount",
+            "yoy": -21.785846941469725
+          },
+          {
+            "data": 4131088000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": -9.990081907062763,
+            "value_type": "amount",
+            "yoy": 31.72410780420813
+          },
+          {
+            "data": 6335000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": -98.57723577235772,
+            "value_type": "amount",
+            "yoy": 103.50187669635109
+          },
+          {
+            "data": 807648000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": -27.449902445860147,
+            "value_type": "amount",
+            "yoy": 135.67201634082286
+          },
+          {
+            "data": 807648000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": -27.449902445860147,
+            "value_type": "amount",
+            "yoy": 135.67201634082286
+          },
+          {
+            "data": 3323440000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": -4.398963975003769,
+            "value_type": "amount",
+            "yoy": 18.97187258700389
+          },
+          {
+            "data": 3323440000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": -4.398963975003769,
+            "value_type": "amount",
+            "yoy": 18.97187258700389
+          },
+          {
+            "data": 141658000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": 316.6355711882551,
+            "value_type": "amount",
+            "yoy": 169.17806546761537
+          },
+          {
+            "data": 3181782000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": -10.163664670104135,
+            "value_type": "amount",
+            "yoy": 6.121658039383105
+          },
+          {
+            "data": 3181782000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": -10.163664670104135,
+            "value_type": "amount",
+            "yoy": 6.121658039383105
+          },
+          {
+            "data": 0.96,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": -9.433962264150951,
+            "value_type": "amount",
+            "yoy": 7.865168539325836
+          },
+          {
+            "data": 0.95,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": -9.523809523809533,
+            "value_type": "amount",
+            "yoy": 9.19540229885057
+          }
+        ],
+        "period_text": "2021/Q3",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1624982400000,
+        "financial_type": 2,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 20524501000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 0.035531145046955946,
+            "value_type": "amount",
+            "yoy": 12.86620819600715
+          },
+          {
+            "data": 20524501000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 0.035531145046955946,
+            "value_type": "amount",
+            "yoy": 12.86620819600715
+          },
+          {
+            "data": 9334887000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": -1.37021515605777,
+            "value_type": "amount",
+            "yoy": 11.227182512849666
+          },
+          {
+            "data": 9334887000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": -1.37021515605777,
+            "value_type": "amount",
+            "yoy": 11.227182512849666
+          },
+          {
+            "data": 11189614000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 1.2392967869483478,
+            "value_type": "amount",
+            "yoy": 14.270976570578037
+          },
+          {
+            "data": 7431489000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": 9.656451576014101,
+            "value_type": "amount",
+            "yoy": 32.1782180859342
+          },
+          {
+            "data": 3013447000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": 8.919167435939512,
+            "value_type": "amount",
+            "yoy": 29.81179005572937
+          },
+          {
+            "data": 1011183000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 6.418583994426402,
+            "value_type": "amount",
+            "yoy": 13.28233003443787
+          },
+          {
+            "data": 3406859000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 11.328385272935757,
+            "value_type": "amount",
+            "yoy": 41.46287888665311
+          },
+          {
+            "data": 3758125000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": -12.102445192154317,
+            "value_type": "amount",
+            "yoy": -9.87385637373047
+          },
+          {
+            "data": 386207000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": -0.6996153529702156,
+            "value_type": "amount",
+            "yoy": -2.6006319999798246
+          },
+          {
+            "data": 386207000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": -0.6996153529702156,
+            "value_type": "amount",
+            "yoy": -2.6006319999798246
+          },
+          {
+            "data": 4589592000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": -20.692521244716254,
+            "value_type": "amount",
+            "yoy": -19.702505452054723
+          },
+          {
+            "data": 445260000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": -60.336153018393276,
+            "value_type": "amount",
+            "yoy": -61.26038181049378
+          },
+          {
+            "data": 1113228000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": -12.578843544252903,
+            "value_type": "amount",
+            "yoy": 4.5819691767148445
+          },
+          {
+            "data": 1113228000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": -12.578843544252903,
+            "value_type": "amount",
+            "yoy": 4.5819691767148445
+          },
+          {
+            "data": 3476364000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": -22.9815684681096,
+            "value_type": "amount",
+            "yoy": -25.26005744655235
+          },
+          {
+            "data": 3476364000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": -22.9815684681096,
+            "value_type": "amount",
+            "yoy": -25.26005744655235
+          },
+          {
+            "data": -65390000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": -187.74119099374715,
+            "value_type": "amount",
+            "yoy": -157.62553536492942
+          },
+          {
+            "data": 3541754000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": -20.21552765032601,
+            "value_type": "amount",
+            "yoy": -21.9500789588625
+          },
+          {
+            "data": 3541754000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": -20.21552765032601,
+            "value_type": "amount",
+            "yoy": -21.9500789588625
+          },
+          {
+            "data": 1.06,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": -20.30075187969925,
+            "value_type": "amount",
+            "yoy": -24.285714285714278
+          },
+          {
+            "data": 1.05,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": -19.84732824427481,
+            "value_type": "amount",
+            "yoy": -23.91304347826086
+          }
+        ],
+        "period_text": "2021/Q2",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1617120000000,
+        "financial_type": 1,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 20517211000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 3.8229076815004834,
+            "value_type": "amount",
+            "yoy": 20.248327796489196
+          },
+          {
+            "data": 20517211000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 3.8229076815004834,
+            "value_type": "amount",
+            "yoy": 20.248327796489196
+          },
+          {
+            "data": 9464572000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": -3.7564053440846306,
+            "value_type": "amount",
+            "yoy": 23.160521266483144
+          },
+          {
+            "data": 9464572000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": -3.7564053440846306,
+            "value_type": "amount",
+            "yoy": 23.160521266483144
+          },
+          {
+            "data": 11052639000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 11.33062013372198,
+            "value_type": "amount",
+            "yoy": 17.861852397121574
+          },
+          {
+            "data": 6777065000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": -2.0064978453059363,
+            "value_type": "amount",
+            "yoy": 38.55758784123338
+          },
+          {
+            "data": 2766682000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": -10.070440458456186,
+            "value_type": "amount",
+            "yoy": 48.50115749748667
+          },
+          {
+            "data": 950194000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 17.314273861790024,
+            "value_type": "amount",
+            "yoy": 7.31392740735052
+          },
+          {
+            "data": 3060189000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 1.0171401635188237,
+            "value_type": "amount",
+            "yoy": 42.822692844231604
+          },
+          {
+            "data": 4275574000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": 41.954579968797425,
+            "value_type": "amount",
+            "yoy": -4.700668766611062
+          },
+          {
+            "data": 388928000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": -5.139743561601069,
+            "value_type": "amount",
+            "yoy": 12.67266153703532
+          },
+          {
+            "data": 388928000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": -5.139743561601069,
+            "value_type": "amount",
+            "yoy": 12.67266153703532
+          },
+          {
+            "data": 5787086000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": 289.04884450109444,
+            "value_type": "amount",
+            "yoy": 14.990007324120757
+          },
+          {
+            "data": 1122584000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": 158.03159163704564,
+            "value_type": "amount",
+            "yoy": 458.4050459126317
+          },
+          {
+            "data": 1273408000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 130.41394272438257,
+            "value_type": "amount",
+            "yoy": 17.686613994212745
+          },
+          {
+            "data": 1273408000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 130.41394272438257,
+            "value_type": "amount",
+            "yoy": 17.686613994212745
+          },
+          {
+            "data": 4513678000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": 382.8315157220258,
+            "value_type": "amount",
+            "yoy": 14.251441470561955
+          },
+          {
+            "data": 4513678000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": 382.8315157220258,
+            "value_type": "amount",
+            "yoy": 14.251441470561955
+          },
+          {
+            "data": 74526000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": 282.36229720801623,
+            "value_type": "amount",
+            "yoy": -81.35204317810468
+          },
+          {
+            "data": 4439152000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": 354.97006258058303,
+            "value_type": "amount",
+            "yoy": 25.01110952783521
+          },
+          {
+            "data": 4439152000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": 354.97006258058303,
+            "value_type": "amount",
+            "yoy": 25.01110952783521
+          },
+          {
+            "data": 1.33,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": 358.62068965517244,
+            "value_type": "amount",
+            "yoy": 20.909090909090907
+          },
+          {
+            "data": 1.31,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": 351.72413793103453,
+            "value_type": "amount",
+            "yoy": 21.296296296296294
+          }
+        ],
+        "period_text": "2021/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1609344000000,
+        "financial_type": 7,
+        "fiscal_year": 2020,
+        "item_list": [
+          {
+            "data": 73667133000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 24.351298409239053
+          },
+          {
+            "data": 73667133000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 24.351298409239053
+          },
+          {
+            "data": 34683731000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 25.276042685350582
+          },
+          {
+            "data": 34683731000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "value_type": "amount",
+            "yoy": 25.276042685350582
+          },
+          {
+            "data": 38983402000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "value_type": "amount",
+            "yoy": 23.539950499599115
+          },
+          {
+            "data": 24444997000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "value_type": "amount",
+            "yoy": 37.60472835686199
+          },
+          {
+            "data": 10703788000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "value_type": "amount",
+            "yoy": 72.05544911717764
+          },
+          {
+            "data": 3371827000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "value_type": "amount",
+            "yoy": 7.71584686186427
+          },
+          {
+            "data": 10369382000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "value_type": "amount",
+            "yoy": 23.250991534279844
+          },
+          {
+            "data": 14538405000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 5.422180577262089
+          },
+          {
+            "data": 1598618000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": 94.53256004692288
+          },
+          {
+            "data": 1598618000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "value_type": "amount",
+            "yoy": 94.53256004692288
+          },
+          {
+            "data": 15372084000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "value_type": "amount",
+            "yoy": -6.172425354474575
+          },
+          {
+            "data": -764939000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "value_type": "amount",
+            "yoy": -143.19473400086284
+          },
+          {
+            "data": 3041849000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "value_type": "amount",
+            "yoy": 4.361404811292726
+          },
+          {
+            "data": 3041849000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "value_type": "amount",
+            "yoy": 4.361404811292726
+          },
+          {
+            "data": 12330235000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "value_type": "amount",
+            "yoy": -42.465762181604454
+          },
+          {
+            "data": 12330235000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "value_type": "amount",
+            "yoy": -8.452039620726925
+          },
+          {
+            "data": 267481000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "value_type": "amount",
+            "yoy": 38.154537472238005
+          },
+          {
+            "data": 12062754000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "value_type": "amount",
+            "yoy": -43.20073025489422
+          },
+          {
+            "data": 12062754000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "value_type": "amount",
+            "yoy": -43.20073025489422
+          },
+          {
+            "data": 3.65,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -44.613050075872536
+          },
+          {
+            "data": 3.6,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": -44.8698315467075
+          }
+        ],
+        "period_text": "2020/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1609344000000,
+        "financial_type": 4,
+        "fiscal_year": 2020,
+        "item_list": [
+          {
+            "data": 19761738000,
+            "display_name": "Total Revenue",
+            "field_id": 1,
+            "qoq": 5.9143684751955465,
+            "value_type": "amount",
+            "yoy": 25.59252724088587
+          },
+          {
+            "data": 19761738000,
+            "display_name": "Operating Revenue",
+            "field_id": 2,
+            "qoq": 5.9143684751955465,
+            "value_type": "amount",
+            "yoy": 25.59252724088587
+          },
+          {
+            "data": 9833976000,
+            "display_name": "Cost of Revenue",
+            "field_id": 5,
+            "qoq": 12.101586126180823,
+            "value_type": "amount",
+            "yoy": 30.694904135572173
+          },
+          {
+            "data": 9833976000,
+            "display_name": "Cost of Goods Sold",
+            "field_id": 8,
+            "qoq": 12.101586126180823,
+            "value_type": "amount",
+            "yoy": 30.694904135572173
+          },
+          {
+            "data": 9927762000,
+            "display_name": "Gross Profit",
+            "field_id": 10,
+            "qoq": 0.42403060619109567,
+            "value_type": "amount",
+            "yoy": 20.916497897551746
+          },
+          {
+            "data": 6915831000,
+            "display_name": "Operating Expense",
+            "field_id": 13,
+            "qoq": -1.423324615251507,
+            "value_type": "amount",
+            "yoy": 32.13318341569569
+          },
+          {
+            "data": 3076499000,
+            "display_name": "Selling Expenses",
+            "field_id": 15,
+            "qoq": -10.640169790994072,
+            "value_type": "amount",
+            "yoy": 42.844294792832756
+          },
+          {
+            "data": 809956000,
+            "display_name": "Administrative Expenses",
+            "field_id": 16,
+            "qoq": 3.3350982055714677,
+            "value_type": "amount",
+            "yoy": -0.3442616092938331
+          },
+          {
+            "data": 3029376000,
+            "display_name": "Research and Development Expenses",
+            "field_id": 17,
+            "qoq": 8.61673020679794,
+            "value_type": "amount",
+            "yoy": 33.60053063125362
+          },
+          {
+            "data": 3011931000,
+            "display_name": "Operating Profit",
+            "field_id": 34,
+            "qoq": 4.939626974979757,
+            "value_type": "amount",
+            "yoy": 1.1922956360998682
+          },
+          {
+            "data": 410001000,
+            "display_name": "Net Financing Income",
+            "field_id": 58,
+            "qoq": -8.259530916462674,
+            "value_type": "amount",
+            "yoy": 46.66673821124252
+          },
+          {
+            "data": 410001000,
+            "display_name": "- Financing Income",
+            "field_id": 35,
+            "qoq": -8.259530916462674,
+            "value_type": "amount",
+            "yoy": 46.66673821124252
+          },
+          {
+            "data": 1487496000,
+            "display_name": "Pretax Profit",
+            "field_id": 40,
+            "qoq": -52.569617625592,
+            "value_type": "amount",
+            "yoy": -62.51552617380898
+          },
+          {
+            "data": -1934436000,
+            "display_name": "Special Items of Pretax Income",
+            "field_id": 41,
+            "qoq": -969.3222334621316,
+            "value_type": "amount",
+            "yoy": -371.5722087293454
+          },
+          {
+            "data": 552661000,
+            "display_name": "Income Tax Expense",
+            "field_id": 59,
+            "qoq": 61.2667055733878,
+            "value_type": "amount",
+            "yoy": -36.93453029627001
+          },
+          {
+            "data": 552661000,
+            "display_name": "- Taxation",
+            "field_id": 43,
+            "qoq": 61.2667055733878,
+            "value_type": "amount",
+            "yoy": -36.93453029627001
+          },
+          {
+            "data": 934835000,
+            "display_name": "Net Profit",
+            "field_id": 45,
+            "qoq": -66.53495459226832,
+            "value_type": "amount",
+            "yoy": -69.76571570875527
+          },
+          {
+            "data": 934835000,
+            "display_name": "Profit from Continuing Operations",
+            "field_id": 46,
+            "qoq": -66.53495459226832,
+            "value_type": "amount",
+            "yoy": -69.76571570875527
+          },
+          {
+            "data": -40867000,
+            "display_name": "Minority Interests",
+            "field_id": 50,
+            "qoq": 80.04277907731976,
+            "value_type": "amount",
+            "yoy": -206.87535958993672
+          },
+          {
+            "data": 975702000,
+            "display_name": "Net Income to Parent Company",
+            "field_id": 51,
+            "qoq": -67.45750840493089,
+            "value_type": "amount",
+            "yoy": -68.04886610874824
+          },
+          {
+            "data": 975702000,
+            "display_name": "Net Income to Common Stockholders",
+            "field_id": 52,
+            "qoq": -67.45750840493089,
+            "value_type": "amount",
+            "yoy": -68.04886610874824
+          },
+          {
+            "data": 0.29,
+            "display_name": "Basic EPS",
+            "field_id": 54,
+            "qoq": -67.41573033707866,
+            "value_type": "amount",
+            "yoy": -69.4736842105263
+          },
+          {
+            "data": 0.29,
+            "display_name": "Diluted EPS",
+            "field_id": 55,
+            "qoq": -66.66666666666667,
+            "value_type": "amount",
+            "yoy": -68.81720430107528
+          }
+        ],
+        "period_text": "2020/Q4",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      }
+    ]
+  },
+  "pagination": {
+    "has_more": true,
+    "next_key": "1609344001|2020_4"
+  }
+}

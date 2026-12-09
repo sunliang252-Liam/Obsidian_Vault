@@ -20,6 +20,10 @@
 | `futu_probe.py` | 富途 OpenAPI 连通性自检（需本机启动 OpenD 并 `pip install futu-api`）：快照/历史K线/额度 | 是（连 OpenD） | `python tools/futu_probe.py --code HK.00700` |
 | `futu_hk_pull.py` | 纯富途单源拉取港股 103 个行业板块成分股的三张财报（最新 FY），落 JSONL，支持断点续跑 | 是（futu-cli OAuth） | `python tools/futu_hk_pull.py [--limit N] [--workers 3]` |
 | `futu_hk_snapshot.py` | 批量拉港股最新行情快照（每批≤400 只，价格/PE/PB/股息率/市值/52周/Beta/买卖盘），落 CSV | 是（futu-cli OAuth） | `python tools/futu_hk_snapshot.py` |
+| `futu_hk_repair.py` | 修复首轮静默失败：正确解析 stderr 的 `RATE_LIMIT/retry after`，补抓财报与日K/周K，落独立文件断点续跑 | 是（futu-cli OAuth） | `python tools/futu_hk_repair.py --what financials --workers 2 --interval 1.6` |
+| `futu_hk_merge.py` | 把多轮抓取的 JSONL/CSV 合并成可直接导入 VPS 的三份 CSV（财报/日K/周K，按主键去重） | 否 | `python tools/futu_hk_merge.py` |
+| `vps_tunnel.py` | 本机代理被墙时的 VPS 本地端口转发（自动探测可用代理口，22022→SSH / 28080→ro-sql / 25432→PG） | 是（经本地代理） | `python tools/vps_tunnel.py` 然后 `ssh -p 22022 root@127.0.0.1` |
+| `ssh_proxy.py` | 给 `ssh -o ProxyCommand` 用的 CONNECT 代理封装（备用方案） | 是（经本地代理） | `ssh -o ProxyCommand="python tools/ssh_proxy.py %h %p" root@<vps>` |
 | `event_tag.py` | 公司事件时间线（公告+调研，按规则分类） | 否（扫本库 raw/daily） | `python tools/event_tag.py --code 600519 --name 贵州茅台 --days 60` |
 | `industry_score.py` | 全市场财务评分底稿（支持 `--years` 多年年报，逐年独立评分） | **是**（VPS ro-sql） | `python tools/industry_score.py --years 2023,2024,2025` |
 | `company_3y_section.py` | 把 2023–2025 三年财务数据追加到 raw 公司档案页（幂等标记块） | 否 | `python tools/company_3y_section.py --industry 白酒Ⅱ` |
@@ -32,6 +36,7 @@
 | `sql/industry_overview.sql` | 引擎④ 的行业汇总 SQL（`industry_profile` 最新报告期） |
 | `config/event_rules.yaml` | 公告事件关键词规则（业绩/资本运作/分红送转/股东行为/经营事项/风险/调研） |
 | `config/seat_aliases.yaml` | 席位归并表（人工维护，每条必须带依据；未收录留空本身就是信号） |
+| `import_hk_to_vps.sh` | 在 VPS 上执行的港股入库脚本：TRUNCATE + `\copy` 三张表 + 授权 reader + 校验（幂等） |
 
 **仍然待建**：暂无。新增需求先在本表登记，再按 §4 的约定实现。
 

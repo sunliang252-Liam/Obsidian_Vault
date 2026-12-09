@@ -187,3 +187,10 @@ status: active
 - 金融业（银行/非银 121 家）：FCF/OCF/EBITDA 留空并注明口径不适用，仅展示 ROE 与综合评分
 - 工具：`tools/company_3y_section.py`（单批）与 `tools/run_company_3y_all.py`（全量、断点续跑）；进度 `wiki/_data/company_3y_progress.json`；链接缓存 `wiki/_data/annual_report_links.json`
 - 回归：wiki_lint 178 页 7 类 0 项
+
+## [2026-12-09] ingest | 网易·财务与分红（HK.09999）
+- 新增：wiki/syntheses/网易-财务与分红.md（FY2020–FY2025 三表 + 四率 + 27 条分红 + 估值）
+- 数据源：富途 futu-cli 单源（financials 三页、corporate-actions dividends、dividend-statistics、snapshot，2026-12-09 实测）；本机 fintech_db 的 hk_financials_futu / hk_quote_snapshot 交叉校验
+- 结论摘要：ROE 21.1%、净利率 30.0%、FCF/营收 43.2%、CapEx/营收 1.8%、派息率 39.95%、TTM 股息率 2.76%、PE 14.28 / PB 2.64
+- 口径提醒：财报 CNY、股价 HKD、分红 USD/股；已标注「分红 USD 与港股每股对应关系待核实」「无分部数据」「2026 全年未出」三项缺口
+- 更新：wiki/index.md、wiki/log.md

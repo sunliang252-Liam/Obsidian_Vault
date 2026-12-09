@@ -1,0 +1,2376 @@
+﻿{
+  "data": {
+    "report_list": [
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1735574400000,
+        "financial_type": 7,
+        "fiscal_year": 2024,
+        "item_list": [
+          {
+            "data": 195991550000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 5.414319317547532
+          },
+          {
+            "data": 153324656000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 7.4510325816860075
+          },
+          {
+            "data": 51383310000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 139.78508091548508
+          },
+          {
+            "data": 75441355000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": -25.19896727249854
+          },
+          {
+            "data": 10756143000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": 142.4708023363992
+          },
+          {
+            "data": 5669027000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": -11.730630384168453
+          },
+          {
+            "data": 6416868000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 5.599731428538515
+          },
+          {
+            "data": 571548000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": -17.80710811735843
+          },
+          {
+            "data": 3086405000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": 11.133455710523455
+          },
+          {
+            "data": 42666894000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": -1.3080446414335658
+          },
+          {
+            "data": 8520101000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 5.511511763898747
+          },
+          {
+            "data": 4172465000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 2.388186132363944
+          },
+          {
+            "data": 20206356000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount",
+            "yoy": -7.2387525296459145
+          },
+          {
+            "data": 3025000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": 188.0952380952381
+          },
+          {
+            "data": 5208000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": 846.9090909090909
+          },
+          {
+            "data": 1113435000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": -28.629987539164457
+          },
+          {
+            "data": 5083258000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount",
+            "yoy": -14.410384323835943
+          },
+          {
+            "data": 53497412000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": -7.509366599207477
+          },
+          {
+            "data": 49667657000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": -7.753778596098947
+          },
+          {
+            "data": 720549000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -18.21385763709172
+          },
+          {
+            "data": 2759185000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": 7.297239702061105
+          },
+          {
+            "data": 11805051000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": -38.643705877127964
+          },
+          {
+            "data": 14400641000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 11.370430255091122
+          },
+          {
+            "data": 3829755000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": -4.218123540514699
+          },
+          {
+            "data": 816041000,
+            "display_name": "Long-Term Accounts Payable",
+            "field_id": 89,
+            "value_type": "amount"
+          },
+          {
+            "data": 427997000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount"
+          },
+          {
+            "data": 2173117000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": -5.488010932008526
+          },
+          {
+            "data": 412600000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount",
+            "yoy": -25.768536726223353
+          },
+          {
+            "data": 142409866000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 11.28524917283826
+          },
+          {
+            "data": 138685606000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 11.586064361862293
+          },
+          {
+            "data": 2631000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount",
+            "yoy": -2.915129151291513
+          },
+          {
+            "data": 9860962000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount",
+            "yoy": -56.376402360735405
+          },
+          {
+            "data": 130333397000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount",
+            "yoy": 16.14657695604501
+          },
+          {
+            "data": 1954872000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount",
+            "yoy": 26.823128863330858
+          },
+          {
+            "data": 3724260000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": 1.1327489188186652
+          }
+        ],
+        "period_text": "2024/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1711814400000,
+        "financial_type": 1,
+        "fiscal_year": 2024,
+        "item_list": [
+          {
+            "data": 195064872000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 9.438561325838451
+          },
+          {
+            "data": 151792243000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 11.984710841733378
+          },
+          {
+            "data": 43026904000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 214.04715848983176
+          },
+          {
+            "data": 89473549000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": -9.038914337565087
+          },
+          {
+            "data": 2095218000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -74.99581715788707
+          },
+          {
+            "data": 7767599000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 27.51342711175878
+          },
+          {
+            "data": 5769626000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 14.227174367106777
+          },
+          {
+            "data": 603981000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": -31.076237328869123
+          },
+          {
+            "data": 3055366000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -0.9121797909059628
+          },
+          {
+            "data": 43272629000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 1.3549326380812061
+          },
+          {
+            "data": 8056689000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 21.739949682303433
+          },
+          {
+            "data": 4048518000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": -1.7923751827512422
+          },
+          {
+            "data": 1050000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -61.564366873608996
+          },
+          {
+            "data": 3250000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": 1020.6896551724138
+          },
+          {
+            "data": 1476100000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 16.29326923455693
+          },
+          {
+            "data": 28638072000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount",
+            "yoy": 2.453093966186915
+          },
+          {
+            "data": 64426380000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": -1.741072767149739
+          },
+          {
+            "data": 60049373000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 3.2119605296841556
+          },
+          {
+            "data": 871430000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": 4.850334128246531
+          },
+          {
+            "data": 3844879000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": 8.381157378057495
+          },
+          {
+            "data": 24843410000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": -9.306692630694426
+          },
+          {
+            "data": 12878519000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 18.81405325954206
+          },
+          {
+            "data": 4377007000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": -40.749826865775084
+          },
+          {
+            "data": 427997000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": -88.52577416045209
+          },
+          {
+            "data": 2700293000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 8.347945343991475
+          },
+          {
+            "data": 1248717000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount",
+            "yoy": 7.184444518835347
+          },
+          {
+            "data": 130520032000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 15.980055487361456
+          },
+          {
+            "data": 127275764000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 17.15137251754372
+          },
+          {
+            "data": 127275764000,
+            "display_name": "Special Items of Shareholders' Rights and Interests",
+            "field_id": 123,
+            "value_type": "amount",
+            "yoy": 17.15137251754372
+          },
+          {
+            "data": 3244268000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": -16.69558371569144
+          }
+        ],
+        "period_text": "2024/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1703952000000,
+        "financial_type": 7,
+        "fiscal_year": 2023,
+        "item_list": [
+          {
+            "data": 185924978000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 7.619771906255338
+          },
+          {
+            "data": 142692585000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 8.426380273628455
+          },
+          {
+            "data": 21428902000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": -13.902117401261602
+          },
+          {
+            "data": 100856034000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 18.727239151525257
+          },
+          {
+            "data": 4436057000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -41.80444313956534
+          },
+          {
+            "data": 6422417000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 28.374601628824404
+          },
+          {
+            "data": 6076595000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 11.532273280908264
+          },
+          {
+            "data": 695374000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": -30.01722964948935
+          },
+          {
+            "data": 2777206000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": 2.895494904698126
+          },
+          {
+            "data": 43232393000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 5.040618559997372
+          },
+          {
+            "data": 8075044000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 27.31983356274429
+          },
+          {
+            "data": 4075143000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": -1.1311653472891603
+          },
+          {
+            "data": 21783187000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount",
+            "yoy": 17.465306698673526
+          },
+          {
+            "data": 1050000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -64.69211524493583
+          },
+          {
+            "data": 550000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": 103.70370370370371
+          },
+          {
+            "data": 1560088000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 5.3551856476513535
+          },
+          {
+            "data": 5939106000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount",
+            "yoy": -12.743035838773634
+          },
+          {
+            "data": 57840897000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": -9.464461008455409
+          },
+          {
+            "data": 53842484000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": -5.255012476322104
+          },
+          {
+            "data": 881016000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -41.54389005408253
+          },
+          {
+            "data": 2571534000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": -8.587051419503636
+          },
+          {
+            "data": 19240163000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": -19.415306036630376
+          },
+          {
+            "data": 12930399000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 13.613160443982665
+          },
+          {
+            "data": 3998413000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": -43.35448749606512
+          },
+          {
+            "data": 427997000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": -88.28998042114779
+          },
+          {
+            "data": 2299303000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 8.145495080240062
+          },
+          {
+            "data": 715284000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount",
+            "yoy": 18.241659420697133
+          },
+          {
+            "data": 555829000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount",
+            "yoy": -17.366050190294956
+          },
+          {
+            "data": 127968322000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 17.686045159956535
+          },
+          {
+            "data": 124285776000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 18.671071423650673
+          },
+          {
+            "data": 2710000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount"
+          },
+          {
+            "data": 22604651000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount",
+            "yoy": -1.0920646038716502
+          },
+          {
+            "data": 112214583000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount",
+            "yoy": 23.211620573996008
+          },
+          {
+            "data": 1541416000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount",
+            "yoy": 20.548759410197814
+          },
+          {
+            "data": 3682546000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": -8.067881878003048
+          }
+        ],
+        "period_text": "2023/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1680192000000,
+        "financial_type": 1,
+        "fiscal_year": 2023,
+        "item_list": [
+          {
+            "data": 178241444000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 11.926882598021933
+          },
+          {
+            "data": 135547292000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 13.834891515406564
+          },
+          {
+            "data": 13700778000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 39.066012613078605
+          },
+          {
+            "data": 98364645000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 20.98567699808416
+          },
+          {
+            "data": 8379470000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -26.150266920215827
+          },
+          {
+            "data": 6091593000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 15.428706452691154
+          },
+          {
+            "data": 5051010000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": -28.83819675135952
+          },
+          {
+            "data": 876303000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 1.7404842844404815
+          },
+          {
+            "data": 3083493000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -7.558818776799684
+          },
+          {
+            "data": 42694152000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 6.27171914615829
+          },
+          {
+            "data": 6617950000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 13.279008751545659
+          },
+          {
+            "data": 4122407000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": -0.6635032489610698
+          },
+          {
+            "data": 2731840000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -38.93746758936395
+          },
+          {
+            "data": 290000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": -73.12326227988879
+          },
+          {
+            "data": 1269291000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 12.59996611243044
+          },
+          {
+            "data": 27952374000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount"
+          },
+          {
+            "data": 65567966000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 14.08327711203936
+          },
+          {
+            "data": 58180634000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 12.395098970263088
+          },
+          {
+            "data": 831118000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -10.107812047087734
+          },
+          {
+            "data": 3547553000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": -23.127697126568165
+          },
+          {
+            "data": 27392771000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 20.781975138008878
+          },
+          {
+            "data": 10839222000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 19.200669155250882
+          },
+          {
+            "data": 7387332000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 29.389209491455127
+          },
+          {
+            "data": 3730073000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": 17.515925774235217
+          },
+          {
+            "data": 2492242000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 67.21899938674429
+          },
+          {
+            "data": 1165017000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount",
+            "yoy": 11.497470527772514
+          },
+          {
+            "data": 112536618000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 10.734328220744802
+          },
+          {
+            "data": 108642145000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 11.232162546132562
+          },
+          {
+            "data": 108642145000,
+            "display_name": "Special Items of Shareholders' Rights and Interests",
+            "field_id": 123,
+            "value_type": "amount",
+            "yoy": 11.232162546132562
+          },
+          {
+            "data": 3894473000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": -1.5567513022429644
+          }
+        ],
+        "period_text": "2023/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1672416000000,
+        "financial_type": 7,
+        "fiscal_year": 2022,
+        "item_list": [
+          {
+            "data": 172760985000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 12.442445169520663
+          },
+          {
+            "data": 131603199000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 16.33920040526076
+          },
+          {
+            "data": 24889000000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 71.67009572320123
+          },
+          {
+            "data": 84947679000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 20.059167396110226
+          },
+          {
+            "data": 7622673000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -37.933939597842226
+          },
+          {
+            "data": 5002872000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": -9.170608214832711
+          },
+          {
+            "data": 5448284000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": -12.629747603256456
+          },
+          {
+            "data": 993636000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 2.995958467265036
+          },
+          {
+            "data": 2699055000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -6.172956670101244
+          },
+          {
+            "data": 41157786000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 1.5648039775272082
+          },
+          {
+            "data": 6342330000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 16.7187291239484
+          },
+          {
+            "data": 4121767000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 0.33292844119773424
+          },
+          {
+            "data": 18544358000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount",
+            "yoy": -1.3855110757822615
+          },
+          {
+            "data": 2973840000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -48.936783977581804
+          },
+          {
+            "data": 270000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount",
+            "yoy": -79.69924812030075
+          },
+          {
+            "data": 1480789000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 14.086400596631314
+          },
+          {
+            "data": 6806455000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount"
+          },
+          {
+            "data": 63887505000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 17.830041389856387
+          },
+          {
+            "data": 56828847000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 12.52941556425667
+          },
+          {
+            "data": 1507141000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": 53.000074107236216
+          },
+          {
+            "data": 2813096000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": -37.99724490583088
+          },
+          {
+            "data": 23875704000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 23.373903677560403
+          },
+          {
+            "data": 11381075000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 21.58090022686904
+          },
+          {
+            "data": 7058658000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 89.8140812892171
+          },
+          {
+            "data": 3654964000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": 186.63236977900465
+          },
+          {
+            "data": 2126120000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 57.97318322517561
+          },
+          {
+            "data": 604934000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount",
+            "yoy": 65.47194739332734
+          },
+          {
+            "data": 672640000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount",
+            "yoy": -8.125229639119988
+          },
+          {
+            "data": 108737040000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 9.52712707440648
+          },
+          {
+            "data": 104731317000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 9.864078873716958
+          },
+          {
+            "data": 2710000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount",
+            "yoy": -3.006442376521117
+          },
+          {
+            "data": 22854234000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount",
+            "yoy": -39.72394037241172
+          },
+          {
+            "data": 91074675000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount",
+            "yoy": 17.52408800756441
+          },
+          {
+            "data": 1278666000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount",
+            "yoy": 2.6937857644814778
+          },
+          {
+            "data": 4005723000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": 1.3963850170026615
+          }
+        ],
+        "period_text": "2022/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1648656000000,
+        "financial_type": 1,
+        "fiscal_year": 2022,
+        "item_list": [
+          {
+            "data": 159248109000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 5.809971963778527
+          },
+          {
+            "data": 119073590000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 3.0685339556348827
+          },
+          {
+            "data": 9851996000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 12.069243623300675
+          },
+          {
+            "data": 81302719000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 7.525511789771457
+          },
+          {
+            "data": 11346649000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -24.88686839251933
+          },
+          {
+            "data": 5277364000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 4.364083512403183
+          },
+          {
+            "data": 7097923000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 3.5988512050101638
+          },
+          {
+            "data": 861312000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": -1.5308070634341753
+          },
+          {
+            "data": 3335627000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": 3.0705862177115213
+          },
+          {
+            "data": 40174519000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 14.86533975572889
+          },
+          {
+            "data": 5842168000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 25.597317170542794
+          },
+          {
+            "data": 4149942000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": -0.15652788149881822
+          },
+          {
+            "data": 4473840000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -33.62255192878338
+          },
+          {
+            "data": 1079000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount"
+          },
+          {
+            "data": 1127257000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 8.13348707106597
+          },
+          {
+            "data": 24580233000,
+            "display_name": "Special Items of Non-Current Assets",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": 33.69797142175838
+          },
+          {
+            "data": 57473775000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 9.71848757262502
+          },
+          {
+            "data": 51764387000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 2.204623166805646
+          },
+          {
+            "data": 924572000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -13.66926090021616
+          },
+          {
+            "data": 4614865000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": -20.997291574401416
+          },
+          {
+            "data": 22679519000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 3.9057192286055398
+          },
+          {
+            "data": 9093256000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 15.198677602526217
+          },
+          {
+            "data": 5709388000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 229.042717319703
+          },
+          {
+            "data": 3174100000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount"
+          },
+          {
+            "data": 1490406000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 49.45578817956282
+          },
+          {
+            "data": 1044882000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount"
+          },
+          {
+            "data": 101627580000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 16.574608424790508
+          },
+          {
+            "data": 97671521000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 13.960465890012186
+          },
+          {
+            "data": 97671521000,
+            "display_name": "Special Items of Shareholders' Rights and Interests",
+            "field_id": 123,
+            "value_type": "amount",
+            "yoy": 13.960465890012186
+          },
+          {
+            "data": 3956059000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": 168.81810812224927
+          }
+        ],
+        "period_text": "2022/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1640880000000,
+        "financial_type": 7,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 153643924000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 8.295595894689578
+          },
+          {
+            "data": 113120254000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 4.905091199015853
+          },
+          {
+            "data": 14498157000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 59.01951022565105
+          },
+          {
+            "data": 70754846000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": -0.4565054477794929
+          },
+          {
+            "data": 12281548000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -7.469871602752831
+          },
+          {
+            "data": 5507988000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 20.355166510249767
+          },
+          {
+            "data": 6235857000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 2.621786762637901
+          },
+          {
+            "data": 964733000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 63.09720240470121
+          },
+          {
+            "data": 2876628000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -5.727167916481232
+          },
+          {
+            "data": 40523670000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 19.034833599409275
+          },
+          {
+            "data": 5433858000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 19.426946667243964
+          },
+          {
+            "data": 4108090000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": -1.6793366229028037
+          },
+          {
+            "data": 18804902000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount",
+            "yoy": 60.57113927716909
+          },
+          {
+            "data": 5823840000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": -12.159276018099547
+          },
+          {
+            "data": 1330000,
+            "display_name": "Secured Deposits - Non-Current Assets",
+            "field_id": 55,
+            "value_type": "amount"
+          },
+          {
+            "data": 1297954000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 19.433471450431973
+          },
+          {
+            "data": 4009544000,
+            "display_name": "Special Items of Non-Current Assets",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": -21.598937847870953
+          },
+          {
+            "data": 54220048000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 12.76893922707963
+          },
+          {
+            "data": 50501326000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 8.0392690396188
+          },
+          {
+            "data": 985059000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -13.165751802914812
+          },
+          {
+            "data": 4537050000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": 5.935671115044124
+          },
+          {
+            "data": 19352313000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": -0.7812631378617744
+          },
+          {
+            "data": 9360907000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 27.573254841590085
+          },
+          {
+            "data": 3718722000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 178.1045299502605
+          },
+          {
+            "data": 1275140000,
+            "display_name": "Long-Term Bank Loan",
+            "field_id": 91,
+            "value_type": "amount"
+          },
+          {
+            "data": 1345874000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 88.64598094581316
+          },
+          {
+            "data": 365581000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount",
+            "yoy": 145.61022802090753
+          },
+          {
+            "data": 732127000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount",
+            "yoy": 54.17029914799887
+          },
+          {
+            "data": 99278638000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 19.615981646936106
+          },
+          {
+            "data": 95328080000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 16.07426847446311
+          },
+          {
+            "data": 2794000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount"
+          },
+          {
+            "data": 37915939000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount",
+            "yoy": 36.24403244177001
+          },
+          {
+            "data": 77494475000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount",
+            "yoy": 20.778097376810376
+          },
+          {
+            "data": 1245125000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount",
+            "yoy": 1.3575666206465393
+          },
+          {
+            "data": 3950558000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": 353.5626620252903
+          }
+        ],
+        "period_text": "2021/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1617120000000,
+        "financial_type": 1,
+        "fiscal_year": 2021,
+        "item_list": [
+          {
+            "data": 150503876000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 26.84284293321265
+          },
+          {
+            "data": 115528557000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 28.050429200961105
+          },
+          {
+            "data": 8790990000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 57.18273716409549
+          },
+          {
+            "data": 75612492000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 49.68297395162618
+          },
+          {
+            "data": 15106079000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -22.02656471776768
+          },
+          {
+            "data": 5056686000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 10.905832535172623
+          },
+          {
+            "data": 6851353000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 13.050776505460595
+          },
+          {
+            "data": 874702000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 55.608529896800846
+          },
+          {
+            "data": 3236255000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -7.722893953845123
+          },
+          {
+            "data": 34975319000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 23.010991085679652
+          },
+          {
+            "data": 4651507000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 1.7839238754113256
+          },
+          {
+            "data": 4156448000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 12.70283849845891
+          },
+          {
+            "data": 6740000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": 75.06493506493507
+          },
+          {
+            "data": 1042468000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 11.541144698717318
+          },
+          {
+            "data": 18384896000,
+            "display_name": "Special Items of Non-Current Assets",
+            "field_id": 58,
+            "value_type": "amount"
+          },
+          {
+            "data": 52382945000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 17.81968155971713
+          },
+          {
+            "data": 50647794000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 16.680056468695796
+          },
+          {
+            "data": 1070965000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -10.5297629838422
+          },
+          {
+            "data": 5841401000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": 33.04316078463884
+          },
+          {
+            "data": 21827017000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 11.223104139792357
+          },
+          {
+            "data": 11686081000,
+            "display_name": "Deferred Income-Current Liabilities",
+            "field_id": 83,
+            "value_type": "amount",
+            "yoy": 17.079127448954065
+          },
+          {
+            "data": 7893542000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 36.456030914771745
+          },
+          {
+            "data": 1735151000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 64.8045218045427
+          },
+          {
+            "data": 737929000,
+            "display_name": "Long-Term Accounts Payable",
+            "field_id": 89,
+            "value_type": "amount",
+            "yoy": 411.0877936613475
+          },
+          {
+            "data": 997222000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 59.40809938968442
+          },
+          {
+            "data": 87178144000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 36.62542741411989
+          },
+          {
+            "data": 85706495000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 36.917138627570566
+          },
+          {
+            "data": 85706495000,
+            "display_name": "Special Items of Shareholders' Rights and Interests",
+            "field_id": 123,
+            "value_type": "amount"
+          },
+          {
+            "data": 1471649000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": 21.544127242123764
+          }
+        ],
+        "period_text": "2021/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1609344000000,
+        "financial_type": 7,
+        "fiscal_year": 2020,
+        "item_list": [
+          {
+            "data": 141874582000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 26.53322443164475
+          },
+          {
+            "data": 107831043000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 26.70351659194878
+          },
+          {
+            "data": 9117219000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 180.8432364364785
+          },
+          {
+            "data": 71079327000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount",
+            "yoy": 32.89066003328841
+          },
+          {
+            "data": 13273026000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount",
+            "yoy": -13.319551650128538
+          },
+          {
+            "data": 4576445000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount",
+            "yoy": 9.763781378332109
+          },
+          {
+            "data": 6076543000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount",
+            "yoy": 26.136821727471663
+          },
+          {
+            "data": 591508000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": -9.076683518892272
+          },
+          {
+            "data": 3051386000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount",
+            "yoy": -3.141488226402493
+          },
+          {
+            "data": 34043539000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount",
+            "yoy": 25.996841745949634
+          },
+          {
+            "data": 4549943000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": -1.5528661240683106
+          },
+          {
+            "data": 4178257000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 12.70718246947342
+          },
+          {
+            "data": 11711259000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount",
+            "yoy": 26.01060182907698
+          },
+          {
+            "data": 6630000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount",
+            "yoy": 180.9322033898305
+          },
+          {
+            "data": 1086759000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount",
+            "yoy": 20.229471271285448
+          },
+          {
+            "data": 5114145000,
+            "display_name": "Special Items of Non-Current Assets",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": 213167.09758131776
+          },
+          {
+            "data": 48080658000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount",
+            "yoy": 23.022186983182113
+          },
+          {
+            "data": 46743491000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 22.22753212462627
+          },
+          {
+            "data": 1134413000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount",
+            "yoy": -6.424961416411573
+          },
+          {
+            "data": 4282835000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount",
+            "yoy": 35.682476200794994
+          },
+          {
+            "data": 19504696000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 15.90464734666625
+          },
+          {
+            "data": 10398872000,
+            "display_name": "Deferred Income-Current Liabilities",
+            "field_id": 83,
+            "value_type": "amount",
+            "yoy": 20.885812476234353
+          },
+          {
+            "data": 7337672000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount",
+            "yoy": 33.7958961589489
+          },
+          {
+            "data": 1337167000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 59.20493199809978
+          },
+          {
+            "data": 713439000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 86.74946993691594
+          },
+          {
+            "data": 148846000,
+            "display_name": "Other Non-Current Liabilities",
+            "field_id": 106,
+            "value_type": "amount"
+          },
+          {
+            "data": 474882000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount",
+            "yoy": 69.05129756861628
+          },
+          {
+            "data": 82997804000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount",
+            "yoy": 32.59948599564599
+          },
+          {
+            "data": 82126798000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount",
+            "yoy": 33.64012148398097
+          },
+          {
+            "data": 2794000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount",
+            "yoy": 5.833333333333333
+          },
+          {
+            "data": 27829431000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount",
+            "yoy": 611.0852614537405
+          },
+          {
+            "data": 64162689000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount",
+            "yoy": 13.776463090518718
+          },
+          {
+            "data": 1228448000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount",
+            "yoy": 1.0895254145792326
+          },
+          {
+            "data": 871006000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount",
+            "yoy": -23.539357208319142
+          }
+        ],
+        "period_text": "2020/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1585584000000,
+        "financial_type": 1,
+        "fiscal_year": 2020,
+        "item_list": [
+          {
+            "data": 118653818000,
+            "display_name": "Total Assets",
+            "field_id": 1,
+            "value_type": "amount"
+          },
+          {
+            "data": 90221140000,
+            "display_name": "Total Current Assets",
+            "field_id": 2,
+            "value_type": "amount"
+          },
+          {
+            "data": 5592847000,
+            "display_name": "Cash and Equivalents",
+            "field_id": 3,
+            "value_type": "amount"
+          },
+          {
+            "data": 50515092000,
+            "display_name": "Fixed Deposit - Current Assets",
+            "field_id": 5,
+            "value_type": "amount"
+          },
+          {
+            "data": 19373366000,
+            "display_name": "Short-Term Investments",
+            "field_id": 6,
+            "value_type": "amount"
+          },
+          {
+            "data": 4559441000,
+            "display_name": "Accounts Receivable",
+            "field_id": 7,
+            "value_type": "amount"
+          },
+          {
+            "data": 6060421000,
+            "display_name": "Advance Deposits and Other Receivables",
+            "field_id": 14,
+            "value_type": "amount"
+          },
+          {
+            "data": 562117000,
+            "display_name": "Inventory",
+            "field_id": 19,
+            "value_type": "amount"
+          },
+          {
+            "data": 3507105000,
+            "display_name": "Secured Deposit",
+            "field_id": 22,
+            "value_type": "amount"
+          },
+          {
+            "data": 28432678000,
+            "display_name": "Total Non-Current Assets",
+            "field_id": 29,
+            "value_type": "amount"
+          },
+          {
+            "data": 4569982000,
+            "display_name": "Property, Plant and Equipment",
+            "field_id": 31,
+            "value_type": "amount"
+          },
+          {
+            "data": 3687971000,
+            "display_name": "Land Use Rights",
+            "field_id": 34,
+            "value_type": "amount"
+          },
+          {
+            "data": 9217017000,
+            "display_name": "Long-Term Investment",
+            "field_id": 39,
+            "value_type": "amount"
+          },
+          {
+            "data": 3850000000,
+            "display_name": "Fixed Deposit - Non-Current Assets",
+            "field_id": 54,
+            "value_type": "amount"
+          },
+          {
+            "data": 934604000,
+            "display_name": "Deferred Tax Assets",
+            "field_id": 56,
+            "value_type": "amount"
+          },
+          {
+            "data": 5670163000,
+            "display_name": "Other Illiquid Assets",
+            "field_id": 57,
+            "value_type": "amount"
+          },
+          {
+            "data": 44460267000,
+            "display_name": "Total Liabilities",
+            "field_id": 60,
+            "value_type": "amount"
+          },
+          {
+            "data": 43407413000,
+            "display_name": "Total Current Liabilities",
+            "field_id": 61,
+            "value_type": "amount"
+          },
+          {
+            "data": 1197007000,
+            "display_name": "Accounts Payable",
+            "field_id": 62,
+            "value_type": "amount"
+          },
+          {
+            "data": 4390606000,
+            "display_name": "Tax Payable",
+            "field_id": 63,
+            "value_type": "amount"
+          },
+          {
+            "data": 19624535000,
+            "display_name": "Short-Term Debt",
+            "field_id": 69,
+            "value_type": "amount"
+          },
+          {
+            "data": 9981353000,
+            "display_name": "Deferred Income-Current Liabilities",
+            "field_id": 83,
+            "value_type": "amount"
+          },
+          {
+            "data": 5784678000,
+            "display_name": "Special Items of Current Liabilities",
+            "field_id": 85,
+            "value_type": "amount"
+          },
+          {
+            "data": 1052854000,
+            "display_name": "Total Non-Current Liabilities",
+            "field_id": 88,
+            "value_type": "amount"
+          },
+          {
+            "data": 144384000,
+            "display_name": "Long-Term Accounts Payable",
+            "field_id": 89,
+            "value_type": "amount"
+          },
+          {
+            "data": 625578000,
+            "display_name": "Deferred Tax Liability",
+            "field_id": 101,
+            "value_type": "amount"
+          },
+          {
+            "data": 282892000,
+            "display_name": "Special Items of Non-Current Liabilities",
+            "field_id": 107,
+            "value_type": "amount"
+          },
+          {
+            "data": 63808140000,
+            "display_name": "Total Equity",
+            "field_id": 109,
+            "value_type": "amount"
+          },
+          {
+            "data": 62597346000,
+            "display_name": "Stockholders' Equity",
+            "field_id": 110,
+            "value_type": "amount"
+          },
+          {
+            "data": 2654000,
+            "display_name": "Share Capital",
+            "field_id": 111,
+            "value_type": "amount"
+          },
+          {
+            "data": 4687742000,
+            "display_name": "Capital Reserve",
+            "field_id": 113,
+            "value_type": "amount"
+          },
+          {
+            "data": 59018101000,
+            "display_name": "Retained Profit",
+            "field_id": 114,
+            "value_type": "amount"
+          },
+          {
+            "data": 1215208000,
+            "display_name": "-Legal Reserve",
+            "field_id": 118,
+            "value_type": "amount"
+          },
+          {
+            "data": 1210794000,
+            "display_name": "Minority Interests",
+            "field_id": 125,
+            "value_type": "amount"
+          }
+        ],
+        "period_text": "2020/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      }
+    ]
+  },
+  "pagination": {
+    "has_more": true,
+    "next_key": "1585584001|2020_1"
+  }
+}

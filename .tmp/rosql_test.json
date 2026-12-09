@@ -1,0 +1,18 @@
+{
+  "db": "fintech_db",
+  "host": "0.0.0.0",
+  "port": 18080,
+  "max_rows": 1000,
+  "statement_timeout_ms": 15000,
+  "per_min": 30,
+  "per_day": 2000,
+  "pg_role": "reader",
+  "run_as_user": "postgres",
+  "audit_log": "/var/log/ro-sql/audit.jsonl",
+  "tokens": {
+    "cfab1ef3b43152fd25ca588db71f8770ebf5773d19658aa044cb383278efd963": {
+      "person": "dsh-ingest",
+      "created": "2026-12-08 17:13:37"
+    }
+  }
+}

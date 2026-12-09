@@ -1,0 +1,3260 @@
+﻿{
+  "data": {
+    "report_list": [
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1790697600000,
+        "financial_type": 3,
+        "fiscal_year": 2026,
+        "item_list": [
+          {
+            "data": 10541844000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": 5.704592903448926,
+            "value_type": "amount",
+            "yoy": -18.582935960384166
+          },
+          {
+            "data": 9983711000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": -20.714235796208087,
+            "value_type": "amount",
+            "yoy": -6.268107448173936
+          },
+          {
+            "data": 8535231000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": 19.098019133308032,
+            "value_type": "amount",
+            "yoy": -2.92715332113217
+          },
+          {
+            "data": 394720000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": -10.176383980484209,
+            "value_type": "amount",
+            "yoy": -36.11621824585027
+          },
+          {
+            "data": 394720000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": -10.176383980484209,
+            "value_type": "amount",
+            "yoy": -36.11621824585027
+          },
+          {
+            "data": 277907000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": -78.34309778636032,
+            "value_type": "amount",
+            "yoy": -84.52832625647815
+          },
+          {
+            "data": 277907000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": -78.34309778636032,
+            "value_type": "amount",
+            "yoy": -84.52832625647815
+          },
+          {
+            "data": -530688000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": -130.36167077066722,
+            "value_type": "amount",
+            "yoy": 37.92374987864035
+          },
+          {
+            "data": -530688000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": -130.36167077066722,
+            "value_type": "amount",
+            "yoy": 37.92374987864035
+          },
+          {
+            "data": -12142000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": -43.981975572157005,
+            "value_type": "amount",
+            "yoy": 67.7657428055644
+          },
+          {
+            "data": 755000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": 105.39941357362511,
+            "value_type": "amount",
+            "yoy": 86.88118811881188
+          },
+          {
+            "data": -12897000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": -332.3783783783784,
+            "value_type": "amount",
+            "yoy": 66.124711073755
+          },
+          {
+            "data": 323799000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": -33.64529839215381,
+            "value_type": "amount",
+            "yoy": -12.144595573571667
+          },
+          {
+            "data": 994884000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": -32.56843238231311,
+            "value_type": "amount",
+            "yoy": 3273.271242663945
+          },
+          {
+            "data": 9434401000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": -20.743189614153184,
+            "value_type": "amount",
+            "yoy": -22.336431457199346
+          },
+          {
+            "data": 210162000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": -71.08241762777911,
+            "value_type": "amount",
+            "yoy": 207.87330038034523
+          },
+          {
+            "data": 15112000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": -55.6156015037594,
+            "value_type": "amount",
+            "yoy": 133.1534377605195
+          },
+          {
+            "data": -556934000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": -146.9328645670499,
+            "value_type": "amount",
+            "yoy": -268.8948057934448
+          },
+          {
+            "data": -775783000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": -4513.362274024738,
+            "value_type": "amount",
+            "yoy": 12.786236156844318
+          },
+          {
+            "data": 8876268000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": -38.880106095864306,
+            "value_type": "amount",
+            "yoy": -9.896370758539817
+          },
+          {
+            "data": 741871000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": 136.39045011335978,
+            "value_type": "amount",
+            "yoy": 43.397448164019536
+          },
+          {
+            "data": 923705000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": 136.78423061361673,
+            "value_type": "amount",
+            "yoy": -64.18948571464017
+          },
+          {
+            "data": -16555670000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": 52.231777788280304,
+            "value_type": "amount",
+            "yoy": 32.75687327525111
+          },
+          {
+            "data": 1475000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": -89.8548730999381,
+            "value_type": "amount",
+            "yoy": 16.97065820777161
+          },
+          {
+            "data": -175278000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": -833.0742613787596,
+            "value_type": "amount",
+            "yoy": 38.20515080470306
+          },
+          {
+            "data": -13999000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": 77.25736751470254,
+            "value_type": "amount",
+            "yoy": 92.67002822240723
+          },
+          {
+            "data": 8279096000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": 132.13197526907678,
+            "value_type": "amount",
+            "yoy": 177.7714925674592
+          },
+          {
+            "data": -19882651000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": -21.63372318840234,
+            "value_type": "amount",
+            "yoy": -169.95512255048052
+          },
+          {
+            "data": 162141000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": 100.80429624686057,
+            "value_type": "amount",
+            "yoy": 100.8658332525658
+          },
+          {
+            "data": -4926454000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": -197.96133633565523,
+            "value_type": "amount",
+            "yoy": -375.510842308264
+          },
+          {
+            "data": -2695093000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": 15.316953463637034,
+            "value_type": "amount",
+            "yoy": 57.8338947463941
+          },
+          {
+            "data": 950662000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": -45.58410559635496,
+            "value_type": "amount",
+            "yoy": -52.90105804692346
+          },
+          {
+            "data": -1590280000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 72.95260480933668
+          },
+          {
+            "data": 25282000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": 101.4080004633559,
+            "value_type": "amount",
+            "yoy": -28.2311863059585
+          },
+          {
+            "data": -2086044000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": 33.54162465317966,
+            "value_type": "amount",
+            "yoy": 19.26261930379992
+          },
+          {
+            "data": 5287000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": 8.473533032416906,
+            "value_type": "amount",
+            "yoy": -70.744798583444
+          },
+          {
+            "data": -22198000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": 88.17701980793916,
+            "value_type": "amount",
+            "yoy": 81.16866590882098
+          },
+          {
+            "data": 18534683000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": -32.022229312912145,
+            "value_type": "amount",
+            "yoy": -53.645848273851655
+          },
+          {
+            "data": -8708919000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": 68.74935992826173,
+            "value_type": "amount",
+            "yoy": 51.789253138336235
+          },
+          {
+            "data": 27265800000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": -50.71393822617645,
+            "value_type": "amount",
+            "yoy": -53.125043516872275
+          }
+        ],
+        "period_text": "2026/Q3",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1782748800000,
+        "financial_type": 2,
+        "fiscal_year": 2026,
+        "item_list": [
+          {
+            "data": 9972929000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": -27.380197772224435,
+            "value_type": "amount",
+            "yoy": -8.183992009473881
+          },
+          {
+            "data": 12592060000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": -6.884440088423865,
+            "value_type": "amount",
+            "yoy": 35.23715524328771
+          },
+          {
+            "data": 7166560000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": -33.92198350594398,
+            "value_type": "amount",
+            "yoy": -21.14664027423773
+          },
+          {
+            "data": 439439000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": 2.056746318363707,
+            "value_type": "amount",
+            "yoy": 2.570332868843467
+          },
+          {
+            "data": 439439000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": 2.056746318363707,
+            "value_type": "amount",
+            "yoy": 2.570332868843467
+          },
+          {
+            "data": 1283226000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": 264.9779572797861,
+            "value_type": "amount",
+            "yoy": 307.83684314236496
+          },
+          {
+            "data": 1283226000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": 264.9779572797861,
+            "value_type": "amount",
+            "yoy": 307.83684314236496
+          },
+          {
+            "data": 1747888000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": 48.7694666000509,
+            "value_type": "amount",
+            "yoy": 734.6494317562906
+          },
+          {
+            "data": 1747888000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": 48.7694666000509,
+            "value_type": "amount",
+            "yoy": 734.6494317562906
+          },
+          {
+            "data": -8433000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": 99.21334468898057,
+            "value_type": "amount",
+            "yoy": 95.09703601204666
+          },
+          {
+            "data": -13983000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": -2374.8672566371683,
+            "value_type": "amount",
+            "yoy": 54.776843467011645
+          },
+          {
+            "data": 5550000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": 100.51799350781471,
+            "value_type": "amount",
+            "yoy": 103.93399396078765
+          },
+          {
+            "data": 487982000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": -24.219572570200423,
+            "value_type": "amount",
+            "yoy": 394.5648368364501
+          },
+          {
+            "data": 1475398000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": 28.470085864527178,
+            "value_type": "amount",
+            "yoy": 1492.7691593527004
+          },
+          {
+            "data": 11903584000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": 11.631050984369137,
+            "value_type": "amount",
+            "yoy": -14.33634034992928
+          },
+          {
+            "data": 726762000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": 161.13218212421046,
+            "value_type": "amount",
+            "yoy": -23.763158308813118
+          },
+          {
+            "data": 34048000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": -76.20668208722633,
+            "value_type": "amount",
+            "yoy": 146.04565617223844
+          },
+          {
+            "data": 1186661000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": 155.44735482146646,
+            "value_type": "amount",
+            "yoy": -24.46576245811649
+          },
+          {
+            "data": -16816000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": -114.47758110062676,
+            "value_type": "amount",
+            "yoy": -102.88199847810736
+          },
+          {
+            "data": 14522715000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": 38.92945023495925,
+            "value_type": "amount",
+            "yoy": 17.640900079498067
+          },
+          {
+            "data": -2038642000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": -207.56166228043332,
+            "value_type": "amount",
+            "yoy": -166.70809501132956
+          },
+          {
+            "data": -2511144000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": -281.3827201513964,
+            "value_type": "amount",
+            "yoy": -249.3916259344751
+          },
+          {
+            "data": -34658334000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": -346.39089906109155,
+            "value_type": "amount",
+            "yoy": -990.286420912513
+          },
+          {
+            "data": 14539000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": 769.0376569037657,
+            "value_type": "amount",
+            "yoy": -32.37359877203591
+          },
+          {
+            "data": -18785000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": 93.98202134884734,
+            "value_type": "amount",
+            "yoy": 90.10492936231182
+          },
+          {
+            "data": -61554000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": 78.77587330485244,
+            "value_type": "amount",
+            "yoy": 80.3560885785498
+          },
+          {
+            "data": 3566547000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": -42.61785588446817,
+            "value_type": "amount",
+            "yoy": -45.38471303578437
+          },
+          {
+            "data": -16346331000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": -79.8395932842615,
+            "value_type": "amount",
+            "yoy": -91.37225505028835
+          },
+          {
+            "data": -20159363000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": -276.6701376668429,
+            "value_type": "amount",
+            "yoy": -457.6317677874649
+          },
+          {
+            "data": -1653387000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": 89.46914024286899,
+            "value_type": "amount",
+            "yoy": -320.7279513951467
+          },
+          {
+            "data": -3182565000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": -77.03163642310504,
+            "value_type": "amount",
+            "yoy": -63.08760943813431
+          },
+          {
+            "data": 1747030000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": -76.12336804246277,
+            "value_type": "amount",
+            "yoy": -46.22156825926485
+          },
+          {
+            "data": -1795596000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": -36.65082956431606,
+            "value_type": "amount",
+            "yoy": -405.00080154571765
+          },
+          {
+            "data": -3138873000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": 39.12571368728085,
+            "value_type": "amount",
+            "yoy": -1.8412963536161124
+          },
+          {
+            "data": 4874000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": 120.81304979075925,
+            "value_type": "amount",
+            "yoy": -88.50471698113208
+          },
+          {
+            "data": -187753000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": 44.91284485768523,
+            "value_type": "amount",
+            "yoy": -491.36665721755014
+          },
+          {
+            "data": 27265800000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": -50.71393822617645,
+            "value_type": "amount",
+            "yoy": -53.125043516872275
+          },
+          {
+            "data": -27867970000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": -768.1026205579147,
+            "value_type": "amount",
+            "yoy": -317.6613795128779
+          },
+          {
+            "data": 55321523000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": 7.438914589210598,
+            "value_type": "amount",
+            "yoy": 21.865699721710197
+          }
+        ],
+        "period_text": "2026/Q2",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1774886400000,
+        "financial_type": 1,
+        "fiscal_year": 2026,
+        "item_list": [
+          {
+            "data": 13733071000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": -7.355027017881474,
+            "value_type": "amount",
+            "yoy": 13.434093917955186
+          },
+          {
+            "data": 13523046000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": 29.809448671207118,
+            "value_type": "amount",
+            "yoy": 16.194770402475218
+          },
+          {
+            "data": 10845604000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": 70.2621561508233,
+            "value_type": "amount",
+            "yoy": 2.833407495052277
+          },
+          {
+            "data": 430583000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": -40.22727304276848,
+            "value_type": "amount",
+            "yoy": -10.437202684909966
+          },
+          {
+            "data": 430583000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": -40.22727304276848,
+            "value_type": "amount",
+            "yoy": -10.437202684909966
+          },
+          {
+            "data": 351590000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": -59.8308643921789,
+            "value_type": "amount",
+            "yoy": 232.18382116740045
+          },
+          {
+            "data": 351590000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": -59.8308643921789,
+            "value_type": "amount",
+            "yoy": 232.18382116740045
+          },
+          {
+            "data": 1174897000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": -0.34344236292417124,
+            "value_type": "amount",
+            "yoy": 250.86456182522318
+          },
+          {
+            "data": 1174897000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": -0.34344236292417124,
+            "value_type": "amount",
+            "yoy": 250.86456182522318
+          },
+          {
+            "data": -1072007000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": -265.248159290769,
+            "value_type": "amount",
+            "yoy": -3453.3752502502502
+          },
+          {
+            "data": -565000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": 97.18387080695808,
+            "value_type": "amount",
+            "yoy": -102.78421130439068
+          },
+          {
+            "data": -1071442000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": -291.84092920515803,
+            "value_type": "amount",
+            "yoy": -9277.233404710922
+          },
+          {
+            "data": 643942000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": 25.166336552834085,
+            "value_type": "amount",
+            "yoy": 2363.177872280603
+          },
+          {
+            "data": 1148437000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": 9.155186605253803,
+            "value_type": "amount",
+            "yoy": -10.288451924158533
+          },
+          {
+            "data": 10663327000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": -42.723145939612934,
+            "value_type": "amount",
+            "yoy": 29.209754449620647
+          },
+          {
+            "data": -1188837000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": -299.95206547351745,
+            "value_type": "amount",
+            "yoy": -9.171778577725537
+          },
+          {
+            "data": 143099000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": 375.82159171951196,
+            "value_type": "amount",
+            "yoy": 166.11682442861658
+          },
+          {
+            "data": -2140158000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": -183.95298352367809,
+            "value_type": "amount",
+            "yoy": 15.1929356968189
+          },
+          {
+            "data": 116152000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": -83.45226884506945,
+            "value_type": "amount",
+            "yoy": 139.34981604320106
+          },
+          {
+            "data": 10453302000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": -26.444497422078314,
+            "value_type": "amount",
+            "yoy": 34.286453132581336
+          },
+          {
+            "data": 1895324000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": 534.4402981653479,
+            "value_type": "amount",
+            "yoy": 5.523062730113695
+          },
+          {
+            "data": 1384445000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": 32.08449927539066,
+            "value_type": "amount",
+            "yoy": -45.1964968699999
+          },
+          {
+            "data": -7764122000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": -2104.5289663309486,
+            "value_type": "amount",
+            "yoy": 39.53647853960306
+          },
+          {
+            "data": 1673000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": -92.32216613125287,
+            "value_type": "amount",
+            "yoy": 25.224550898203592
+          },
+          {
+            "data": -312148000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": -126.49291094051576,
+            "value_type": "amount",
+            "yoy": 31.25568468367282
+          },
+          {
+            "data": -290019000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": -57.631015403345906,
+            "value_type": "amount",
+            "yoy": 2.929333837621456
+          },
+          {
+            "data": 6215430000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": -25.295222710604218,
+            "value_type": "amount",
+            "yoy": 123.09279623435363
+          },
+          {
+            "data": -9089395000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": -62.310625,
+            "value_type": "amount",
+            "yoy": -196.9453107287046
+          },
+          {
+            "data": 11410736000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": 183966.19400580085,
+            "value_type": "amount",
+            "yoy": 301.05872350922635
+          },
+          {
+            "data": -15700399000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": -3743.4833804168484,
+            "value_type": "amount",
+            "yoy": -155.7387289684674
+          },
+          {
+            "data": -1797738000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": 49.05195332614818,
+            "value_type": "amount",
+            "yoy": 78.30955925309338
+          },
+          {
+            "data": 7316903000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": 20059.5343711255,
+            "value_type": "amount",
+            "yoy": 1383.7525221288288
+          },
+          {
+            "data": -2620900000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "qoq": -168.81025641025641,
+            "value_type": "amount",
+            "yoy": 10.722467083401886
+          },
+          {
+            "data": -1314003000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": -8433.595272113262,
+            "value_type": "amount",
+            "yoy": -332.8058866736276
+          },
+          {
+            "data": -5156320000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": -100.2231207628509,
+            "value_type": "amount",
+            "yoy": 7.667822478230942
+          },
+          {
+            "data": -23418000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": -2959.3406593406594,
+            "value_type": "amount",
+            "yoy": -155.07914481266317
+          },
+          {
+            "data": -340829000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": -93.76844139969869,
+            "value_type": "amount",
+            "yoy": -498.6598046792665
+          },
+          {
+            "data": 55321523000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": 7.438914589210598,
+            "value_type": "amount",
+            "yoy": 21.865699721710197
+          },
+          {
+            "data": 4171211000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": -64.29396317730502,
+            "value_type": "amount",
+            "yoy": 146.23116986984107
+          },
+          {
+            "data": 51491141000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": 28.7763142464588,
+            "value_type": "amount",
+            "yoy": -5.477349642146351
+          }
+        ],
+        "period_text": "2026/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1767110400000,
+        "financial_type": 7,
+        "fiscal_year": 2025,
+        "item_list": [
+          {
+            "data": 50739800000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 27.882751066725042
+          },
+          {
+            "data": 42018314000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 16.635919664217194
+          },
+          {
+            "data": 34797784000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 15.009865533337518
+          },
+          {
+            "data": 2247427000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "value_type": "amount",
+            "yoy": -7.050226354008902
+          },
+          {
+            "data": 2247427000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "value_type": "amount",
+            "yoy": -7.050226354008902
+          },
+          {
+            "data": 3091989000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "value_type": "amount",
+            "yoy": 127.25838826778072
+          },
+          {
+            "data": 3091989000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 127.25838826778072
+          },
+          {
+            "data": -730137000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "value_type": "amount",
+            "yoy": 40.00221867963909
+          },
+          {
+            "data": -730137000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "value_type": "amount",
+            "yoy": 40.00221867963909
+          },
+          {
+            "data": -471199000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "value_type": "amount",
+            "yoy": -70.00176784896075
+          },
+          {
+            "data": -30286000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "value_type": "amount",
+            "yoy": -536.5279529213956
+          },
+          {
+            "data": -440913000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "value_type": "amount",
+            "yoy": -61.8534221683828
+          },
+          {
+            "data": 688913000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": 195.7938545140038
+          },
+          {
+            "data": 2393537000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "value_type": "amount",
+            "yoy": -43.06071011843237
+          },
+          {
+            "data": 52913396000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 28.685288477556913
+          },
+          {
+            "data": 264073000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "value_type": "amount",
+            "yoy": -63.137602512650496
+          },
+          {
+            "data": -117634000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "value_type": "amount",
+            "yoy": -195.03473905315883
+          },
+          {
+            "data": 1926449000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "value_type": "amount",
+            "yoy": 36.52379184052975
+          },
+          {
+            "data": 100708000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "value_type": "amount",
+            "yoy": 112.43938289751603
+          },
+          {
+            "data": 44191910000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": 17.9494266781958
+          },
+          {
+            "data": 1112836000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 492.60229620636034
+          },
+          {
+            "data": 5435054000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "value_type": "amount",
+            "yoy": 168.76989174145336
+          },
+          {
+            "data": -33181344000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": -285.2009348752054
+          },
+          {
+            "data": 45886000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "value_type": "amount",
+            "yoy": 215.73659946329045
+          },
+          {
+            "data": -1065376000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "value_type": "amount",
+            "yoy": 16.46730437509801
+          },
+          {
+            "data": -987089000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "value_type": "amount",
+            "yoy": -6.025963814786012
+          },
+          {
+            "data": -4276863000,
+            "display_name": "Acquisition of Subsidiaries",
+            "field_id": 75,
+            "value_type": "amount",
+            "yoy": -625.3481426456298
+          },
+          {
+            "data": 20616870000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "value_type": "amount",
+            "yoy": 263.2056300839111
+          },
+          {
+            "data": -21908860000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "value_type": "amount",
+            "yoy": -150.43285072682457
+          },
+          {
+            "data": -18771211000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "value_type": "amount",
+            "yoy": -176.3528883365695
+          },
+          {
+            "data": -6834701000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "value_type": "amount",
+            "yoy": -738.7288805332757
+          },
+          {
+            "data": -20159784000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "value_type": "amount",
+            "yoy": 26.25108365609195
+          },
+          {
+            "data": 5796436000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "value_type": "amount",
+            "yoy": -20.19327305781064
+          },
+          {
+            "data": -11595012000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": 21.332932863307988
+          },
+          {
+            "data": -639335000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": 92.75960732108246
+          },
+          {
+            "data": -13825681000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "value_type": "amount",
+            "yoy": -23.826802198016754
+          },
+          {
+            "data": 103808000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "value_type": "amount",
+            "yoy": -23.673955560784083
+          },
+          {
+            "data": -382454000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "value_type": "amount",
+            "yoy": -3657.049851190476
+          },
+          {
+            "data": 51491141000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "value_type": "amount",
+            "yoy": -5.477349642146351
+          },
+          {
+            "data": -2601328000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": -108.59729614922416
+          },
+          {
+            "data": 54474923000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "value_type": "amount",
+            "yoy": 125.04107341046418
+          }
+        ],
+        "period_text": "2025/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1767110400000,
+        "financial_type": 4,
+        "fiscal_year": 2025,
+        "item_list": [
+          {
+            "data": 14823331000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": 14.483964030147156,
+            "value_type": "amount",
+            "yoy": 13.918714744624276
+          },
+          {
+            "data": 10417613000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": -2.194426264691918,
+            "value_type": "amount",
+            "yoy": 4.822138356477133
+          },
+          {
+            "data": 6369944000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": -27.553384640090695,
+            "value_type": "amount",
+            "yoy": -28.579688669735113
+          },
+          {
+            "data": 720367000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": 16.588387238780847,
+            "value_type": "amount",
+            "yoy": 3.286271214873675
+          },
+          {
+            "data": 720367000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": 16.588387238780847,
+            "value_type": "amount",
+            "yoy": 3.286271214873675
+          },
+          {
+            "data": 875274000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": -51.27163488437734,
+            "value_type": "amount",
+            "yoy": 101.29015343856938
+          },
+          {
+            "data": 875274000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": -51.27163488437734,
+            "value_type": "amount",
+            "yoy": 101.29015343856938
+          },
+          {
+            "data": 1178946000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": 237.90503417370746,
+            "value_type": "amount",
+            "yoy": 1103.2025636838669
+          },
+          {
+            "data": 1178946000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": 237.90503417370746,
+            "value_type": "amount",
+            "yoy": 1103.2025636838669
+          },
+          {
+            "data": -293501000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": -679.1786131464373,
+            "value_type": "amount",
+            "yoy": -8502.02227432591
+          },
+          {
+            "data": -20063000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": -5066.089108910891,
+            "value_type": "amount",
+            "yoy": -450.576289791438
+          },
+          {
+            "data": -273438000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": -618.2128598445051,
+            "value_type": "amount",
+            "yoy": -117961.20689655172
+          },
+          {
+            "data": 514469000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": 39.589319484804335,
+            "value_type": "amount",
+            "yoy": 133.3424282527515
+          },
+          {
+            "data": 1052114000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": 3455.8114314876243,
+            "value_type": "amount",
+            "yoy": -21.222594685497317
+          },
+          {
+            "data": 18617166000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": 53.25568074896306,
+            "value_type": "amount",
+            "yoy": 15.340817708737324
+          },
+          {
+            "data": 594561000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": 405.18008654009026,
+            "value_type": "amount",
+            "yoy": 14.813362942937143
+          },
+          {
+            "data": -51881000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": -13.819051379930674,
+            "value_type": "amount",
+            "yoy": -223.1304141450101
+          },
+          {
+            "data": 2549234000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": 673.0761299400762,
+            "value_type": "amount",
+            "yoy": -15.054273304198746
+          },
+          {
+            "data": 701921000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": 178.91017504966166,
+            "value_type": "amount",
+            "yoy": 262.4080278392211
+          },
+          {
+            "data": 14211448000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": 44.26142175701442,
+            "value_type": "amount",
+            "yoy": 8.756850658233322
+          },
+          {
+            "data": -436268000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": -184.32694891109165,
+            "value_type": "amount",
+            "yoy": -382.09840220884445
+          },
+          {
+            "data": 1048151000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": -59.364920230252956,
+            "value_type": "amount",
+            "yoy": 600.0100178412983
+          },
+          {
+            "data": 387329000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": 101.57318991204646,
+            "value_type": "amount",
+            "yoy": -98.12236229954762
+          },
+          {
+            "data": 21790000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": 1627.9936558287075,
+            "value_type": "amount",
+            "yoy": 134.42711135018828
+          },
+          {
+            "data": -137818000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": 51.41179996121913,
+            "value_type": "amount",
+            "yoy": 55.825015545768665
+          },
+          {
+            "data": -183986000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": 3.6636768717634554,
+            "value_type": "amount",
+            "yoy": -52.82879380664025
+          },
+          {
+            "data": -1617947000,
+            "display_name": "Acquisition of Subsidiaries",
+            "field_id": 75,
+            "value_type": "amount",
+            "yoy": -702.2108624297175
+          },
+          {
+            "data": 8319990000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": 179.14352490251773,
+            "value_type": "amount",
+            "yoy": 159.27695299353053
+          },
+          {
+            "data": -5600000000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": 23.96644258943685,
+            "value_type": "amount",
+            "yoy": -22.80701754385965
+          },
+          {
+            "data": -6206000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": 99.96685994803644,
+            "value_type": "amount",
+            "yoy": -100.0328726239849
+          },
+          {
+            "data": -408494000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": 60.57137120982516,
+            "value_type": "amount",
+            "yoy": -110.96499845924075
+          },
+          {
+            "data": -3528571000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": 44.79370612412209,
+            "value_type": "amount",
+            "yoy": -43.26418138662808
+          },
+          {
+            "data": 36295000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": -98.20182557187843,
+            "value_type": "amount",
+            "yoy": -96.58590225493184
+          },
+          {
+            "data": -975000000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "qoq": 83.41725336991175,
+            "value_type": "amount"
+          },
+          {
+            "data": -15398000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": -143.7107900190195,
+            "value_type": "amount",
+            "yoy": 99.03466443649367
+          },
+          {
+            "data": -2575287000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": 0.3271614016890244,
+            "value_type": "amount",
+            "yoy": -29.89475914142828
+          },
+          {
+            "data": 819000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": -95.46812749003983,
+            "value_type": "amount",
+            "yoy": -98.41322121904909
+          },
+          {
+            "data": -175895000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": -49.21783538913114,
+            "value_type": "amount",
+            "yoy": -254.57589285714286
+          },
+          {
+            "data": 51491141000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": 28.7763142464588,
+            "value_type": "amount",
+            "yoy": -5.477349642146351
+          },
+          {
+            "data": 11682089000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": 164.66959166739602,
+            "value_type": "amount",
+            "yoy": -62.53068013738646
+          },
+          {
+            "data": 39984947000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": -31.258475797329673,
+            "value_type": "amount",
+            "yoy": 72.47242055151047
+          }
+        ],
+        "period_text": "2025/Q4",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1759161600000,
+        "financial_type": 3,
+        "fiscal_year": 2025,
+        "item_list": [
+          {
+            "data": 12947954000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": 19.20564639786011,
+            "value_type": "amount",
+            "yoy": 22.4321958861577
+          },
+          {
+            "data": 10651349000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": 14.39416094455056,
+            "value_type": "amount",
+            "yoy": 12.605373122715008
+          },
+          {
+            "data": 8792604000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": -3.2553461998258233,
+            "value_type": "amount",
+            "yoy": 31.106915474354643
+          },
+          {
+            "data": 617872000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": 44.218735047044184,
+            "value_type": "amount",
+            "yoy": 18.692118401665876
+          },
+          {
+            "data": 617872000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": 44.218735047044184,
+            "value_type": "amount",
+            "yoy": 18.692118401665876
+          },
+          {
+            "data": 1796231000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": 470.88087413632,
+            "value_type": "amount",
+            "yoy": 217.5292121126412
+          },
+          {
+            "data": 1796231000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": 470.88087413632,
+            "value_type": "amount",
+            "yoy": 217.5292121126412
+          },
+          {
+            "data": -854897000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": -210.40884499473512,
+            "value_type": "amount",
+            "yoy": 10.307770591043335
+          },
+          {
+            "data": -854897000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": -210.40884499473512,
+            "value_type": "amount",
+            "yoy": 10.307770591043335
+          },
+          {
+            "data": -37668000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": 78.09974534587612,
+            "value_type": "amount",
+            "yoy": 68.86067159367094
+          },
+          {
+            "data": 404000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": 101.30659767141009,
+            "value_type": "amount",
+            "yoy": 113.83561643835617
+          },
+          {
+            "data": -38072000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": 73.0135102567374,
+            "value_type": "amount",
+            "yoy": 67.74816596919845
+          },
+          {
+            "data": 368559000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": 322.4764882712994,
+            "value_type": "amount",
+            "yoy": -64.92065818678829
+          },
+          {
+            "data": -31352000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": -133.846120629163,
+            "value_type": "amount",
+            "yoy": -101.85539165499847
+          },
+          {
+            "data": 12147782000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": -12.578979343426704,
+            "value_type": "amount",
+            "yoy": 27.333332424891324
+          },
+          {
+            "data": -194823000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": -120.43680078045097,
+            "value_type": "amount",
+            "yoy": -232.75119584622303
+          },
+          {
+            "data": -45582000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": 38.35605322947095,
+            "value_type": "amount",
+            "yoy": -16.02901870943108
+          },
+          {
+            "data": 329752000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": -79.01037794457628,
+            "value_type": "amount",
+            "yoy": 260.58962470475024
+          },
+          {
+            "data": -889519000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": -252.4495958758081,
+            "value_type": "amount",
+            "yoy": 27.93857694893834
+          },
+          {
+            "data": 9851177000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": -20.200780011006927,
+            "value_type": "amount",
+            "yoy": 16.948224955858805
+          },
+          {
+            "data": 517353000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": 167.68340546226182,
+            "value_type": "amount",
+            "yoy": 130.94569560074103
+          },
+          {
+            "data": 2579424000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": 458.8918617707338,
+            "value_type": "amount",
+            "yoy": 33.78338848376088
+          },
+          {
+            "data": -24620613000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": -732.4423276791691,
+            "value_type": "amount",
+            "yoy": -3315.4452800193103
+          },
+          {
+            "data": 1261000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": -94.13461091213544,
+            "value_type": "amount",
+            "yoy": 17.630597014925375
+          },
+          {
+            "data": -283645000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": -49.411089221563195,
+            "value_type": "amount",
+            "yoy": 25.262173271500842
+          },
+          {
+            "data": -190983000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": 39.05102617209565,
+            "value_type": "amount",
+            "yoy": 14.067231503687339
+          },
+          {
+            "data": 2980542000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": -54.35833128263915,
+            "value_type": "amount",
+            "yoy": 93.37367923194005
+          },
+          {
+            "data": -7365169000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": 13.773372119010855,
+            "value_type": "amount",
+            "yoy": -88.79791422183463
+          },
+          {
+            "data": -18726585000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": -432.21395428874536,
+            "value_type": "amount",
+            "yoy": -2500.54262413184
+          },
+          {
+            "data": -1036034000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": -238.31103207882936,
+            "value_type": "amount",
+            "yoy": -170.98632119296957
+          },
+          {
+            "data": -6391610000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": -227.53216206452143,
+            "value_type": "amount",
+            "yoy": 24.43605844740437
+          },
+          {
+            "data": 2018436000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": -37.86693837596235,
+            "value_type": "amount",
+            "yoy": 226.86746266046325
+          },
+          {
+            "data": -5879605000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "qoq": -225.78862212076044,
+            "value_type": "amount",
+            "yoy": -89.63286803503928
+          },
+          {
+            "data": 35227000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": 109.90738631409904,
+            "value_type": "amount",
+            "yoy": 100.88195118336233
+          },
+          {
+            "data": -2583740000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": 16.170093202021206,
+            "value_type": "amount",
+            "yoy": -30.95967009439777
+          },
+          {
+            "data": 18072000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": -57.37735849056604,
+            "value_type": "amount",
+            "yoy": 315.2966404574696
+          },
+          {
+            "data": -117878000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": -271.2809852278812,
+            "value_type": "amount",
+            "yoy": -73.00399201596807
+          },
+          {
+            "data": 39984947000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": -31.258475797329673,
+            "value_type": "amount",
+            "yoy": 72.47242055151047
+          },
+          {
+            "data": -18064269000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": -241.09006542032716,
+            "value_type": "amount",
+            "yoy": -1393.811156806374
+          },
+          {
+            "data": 58167094000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": 28.134100919247846,
+            "value_type": "amount",
+            "yoy": 166.14620442916498
+          }
+        ],
+        "period_text": "2025/Q3",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1751212800000,
+        "financial_type": 2,
+        "fiscal_year": 2025,
+        "item_list": [
+          {
+            "data": 10861863000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": -10.281859922958056,
+            "value_type": "amount",
+            "yoy": 66.29121814523093
+          },
+          {
+            "data": 9311095000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": -19.99579490296528,
+            "value_type": "amount",
+            "yoy": 32.41369022139639
+          },
+          {
+            "data": 9088465000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": -13.82703767816709,
+            "value_type": "amount",
+            "yoy": 33.09419681586083
+          },
+          {
+            "data": 428427000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": -10.885658362471165,
+            "value_type": "amount",
+            "yoy": -32.206305175826834
+          },
+          {
+            "data": 428427000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": -10.885658362471165,
+            "value_type": "amount",
+            "yoy": -32.206305175826834
+          },
+          {
+            "data": 314642000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": 197.27518376447912,
+            "value_type": "amount",
+            "yoy": 43.004790430047905
+          },
+          {
+            "data": 314642000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": 197.27518376447912,
+            "value_type": "amount",
+            "yoy": 43.004790430047905
+          },
+          {
+            "data": -275410000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": 64.63553062754887,
+            "value_type": "amount",
+            "yoy": -183.9805324699429
+          },
+          {
+            "data": -275410000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": 64.63553062754887,
+            "value_type": "amount",
+            "yoy": -183.9805324699429
+          },
+          {
+            "data": -171998000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": -638.0317817817818,
+            "value_type": "amount",
+            "yoy": -21.604920814479637
+          },
+          {
+            "data": -30920000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": -252.36781156063668,
+            "value_type": "amount",
+            "yoy": -9384.662576687117
+          },
+          {
+            "data": -141078000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": -1308.3768736616703,
+            "value_type": "amount",
+            "yoy": 0.025511288745269783
+          },
+          {
+            "data": -165662000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": -482.23034477910943,
+            "value_type": "amount",
+            "yoy": 20.853657953953686
+          },
+          {
+            "data": 92631000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": -92.76401717306803,
+            "value_type": "amount",
+            "yoy": 146.080489503532
+          },
+          {
+            "data": 13895722000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": 68.37735797844252,
+            "value_type": "amount",
+            "yoy": 58.538898369923736
+          },
+          {
+            "data": 953295000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": 187.54178298560095,
+            "value_type": "amount",
+            "yoy": -32.41333788970831
+          },
+          {
+            "data": -73944000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": -237.51139047477358,
+            "value_type": "amount",
+            "yoy": -350.2165674066053
+          },
+          {
+            "data": 1571024000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": 162.25425103653131,
+            "value_type": "amount",
+            "yoy": 499.28895127942997
+          },
+          {
+            "data": 583484000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": 297.6719132184648,
+            "value_type": "amount",
+            "yoy": 9.913799599137995
+          },
+          {
+            "data": 12344954000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": 58.58721834927112,
+            "value_type": "amount",
+            "yoy": 33.24496354827318
+          },
+          {
+            "data": -764372000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": -142.5567736730725,
+            "value_type": "amount",
+            "yoy": 47.74239420250222
+          },
+          {
+            "data": -718719000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": -128.45062026016964,
+            "value_type": "amount",
+            "yoy": 43.42238672968471
+          },
+          {
+            "data": 3892942000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": 130.31649710824746,
+            "value_type": "amount",
+            "yoy": 126.21306237973577
+          },
+          {
+            "data": 21499000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": 1509.2065868263473,
+            "value_type": "amount",
+            "yoy": 3157.4242424242425
+          },
+          {
+            "data": -189842000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": 58.19111989094217,
+            "value_type": "amount",
+            "yoy": -12.412363808621507
+          },
+          {
+            "data": -313349000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": -4.8793222903159945,
+            "value_type": "amount",
+            "yoy": 21.571184357737657
+          },
+          {
+            "data": 6530309000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": 134.39486810797735,
+            "value_type": "amount",
+            "yoy": 676.8175540564492
+          },
+          {
+            "data": -8541641000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": -179.05050235775244,
+            "value_type": "amount",
+            "yoy": -4315.425691393125
+          },
+          {
+            "data": 5636905000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": 199.3230343636708,
+            "value_type": "amount",
+            "yoy": 185.87911484365608
+          },
+          {
+            "data": 749061000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": 112.20121272458421,
+            "value_type": "amount",
+            "yoy": 108.95274340395504
+          },
+          {
+            "data": -1951445000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": 76.45502173100465,
+            "value_type": "amount",
+            "yoy": 87.7414997326799
+          },
+          {
+            "data": 3248570000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": 558.7587577438227,
+            "value_type": "amount",
+            "yoy": 419.73075677660074
+          },
+          {
+            "data": -1804730000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "qoq": 38.524231378315804,
+            "value_type": "amount",
+            "yoy": 83.10466926678367
+          },
+          {
+            "data": -355563000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": -17.11522689319205,
+            "value_type": "amount",
+            "yoy": 82.28412131358276
+          },
+          {
+            "data": -3082122000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": 44.80966354924638,
+            "value_type": "amount",
+            "yoy": -36.08810318266654
+          },
+          {
+            "data": 42400000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": -0.2751840440294471,
+            "value_type": "amount",
+            "yoy": -16.159139444752036
+          },
+          {
+            "data": -31749000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": 44.23347150987143,
+            "value_type": "amount",
+            "yoy": -485.5841632256497
+          },
+          {
+            "data": 58167094000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": 28.134100919247846,
+            "value_type": "amount",
+            "yoy": 166.14620442916498
+          },
+          {
+            "data": 12803360000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": 241.90466774870137,
+            "value_type": "amount",
+            "yoy": 152.82254574325293
+          },
+          {
+            "data": 45395483000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": -16.667191984833096,
+            "value_type": "amount",
+            "yoy": -1.4972967647972726
+          }
+        ],
+        "period_text": "2025/Q2",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1743350400000,
+        "financial_type": 1,
+        "fiscal_year": 2025,
+        "item_list": [
+          {
+            "data": 12106652000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": -6.959222883140438,
+            "value_type": "amount",
+            "yoy": 26.676131812673816
+          },
+          {
+            "data": 11638257000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": 17.104271917399743,
+            "value_type": "amount",
+            "yoy": 21.28246654619277
+          },
+          {
+            "data": 10546771000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": 18.25122298547823,
+            "value_type": "amount",
+            "yoy": 35.17411398602474
+          },
+          {
+            "data": 480761000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": -31.068453947038268,
+            "value_type": "amount",
+            "yoy": -15.347503094609657
+          },
+          {
+            "data": 480761000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": -31.068453947038268,
+            "value_type": "amount",
+            "yoy": -15.347503094609657
+          },
+          {
+            "data": 105842000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": -75.65910512565773,
+            "value_type": "amount",
+            "yoy": -24.40775048744081
+          },
+          {
+            "data": 105842000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": -75.65910512565773,
+            "value_type": "amount",
+            "yoy": -24.40775048744081
+          },
+          {
+            "data": -778776000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": -894.7991508817767,
+            "value_type": "amount",
+            "yoy": -194.10302986816316
+          },
+          {
+            "data": -778776000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": -894.7991508817767,
+            "value_type": "amount",
+            "yoy": -194.10302986816316
+          },
+          {
+            "data": 31968000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": 1036.9284876905042,
+            "value_type": "amount",
+            "yoy": 381.5323645970938
+          },
+          {
+            "data": 20293000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": 656.8880351262349,
+            "value_type": "amount",
+            "yoy": 851.829268292683
+          },
+          {
+            "data": 11675000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": 4932.327586206897,
+            "value_type": "amount",
+            "yoy": 186.5648402165048
+          },
+          {
+            "data": -28453000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": 98.1559780840526,
+            "value_type": "amount",
+            "yoy": -62.504997429893194
+          },
+          {
+            "data": 1280144000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": -4.148768337909465,
+            "value_type": "amount",
+            "yoy": -7.192497357458636
+          },
+          {
+            "data": 8252726000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": -48.87104916150197,
+            "value_type": "amount",
+            "yoy": 23.68383545622087
+          },
+          {
+            "data": -1088960000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": -310.28483151491747,
+            "value_type": "amount",
+            "yoy": 19.853449335436306
+          },
+          {
+            "data": 53773000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": 27.620742850361932,
+            "value_type": "amount",
+            "yoy": -41.15323163124603
+          },
+          {
+            "data": -2523561000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": -184.09024946559748,
+            "value_type": "amount",
+            "yoy": -29.843599742531538
+          },
+          {
+            "data": -295178000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": 31.702745976362575,
+            "value_type": "amount",
+            "yoy": -190.50653093763415
+          },
+          {
+            "data": 7784331000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": -40.42835578462827,
+            "value_type": "amount",
+            "yoy": 15.989096534913484
+          },
+          {
+            "data": 1796123000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": 1061.4040646358576,
+            "value_type": "amount",
+            "yoy": 41.22440089886792
+          },
+          {
+            "data": 2526198000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": 1305.0976501006555,
+            "value_type": "amount",
+            "yoy": 60.48665701873976
+          },
+          {
+            "data": -12841002000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": -162.2487587213571,
+            "value_type": "amount",
+            "yoy": -199.85313248038145
+          },
+          {
+            "data": 1336000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": -85.6266810112964,
+            "value_type": "amount",
+            "yoy": -61.89389617798061
+          },
+          {
+            "data": -454071000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": -45.543973690789855,
+            "value_type": "amount",
+            "yoy": -9.409953303230221
+          },
+          {
+            "data": -298771000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": -148.1754674508045,
+            "value_type": "amount",
+            "yoy": -58.229751987331916
+          },
+          {
+            "data": 2786029000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": -13.178608379143139,
+            "value_type": "amount",
+            "yoy": 3160.1912095113275
+          },
+          {
+            "data": -3060966000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": 32.873552631578946,
+            "value_type": "amount",
+            "yoy": -535.3135299831466
+          },
+          {
+            "data": -5675325000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": -130.061686225772,
+            "value_type": "amount",
+            "yoy": -149.39555488093262
+          },
+          {
+            "data": -6139234000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": -264.792362558369,
+            "value_type": "amount",
+            "yoy": -359.36509304510645
+          },
+          {
+            "data": -8288158000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": -236.50907720803482,
+            "value_type": "amount",
+            "yoy": -1574.1791870851496
+          },
+          {
+            "data": 493135000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": -53.613139784703485,
+            "value_type": "amount",
+            "yoy": -92.52658624868228
+          },
+          {
+            "data": -2935677000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": -206.75830721003135
+          },
+          {
+            "data": -303601000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": 80.96656433198567,
+            "value_type": "amount",
+            "yoy": 75.39261456661642
+          },
+          {
+            "data": -5584532000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": -181.67790194164718,
+            "value_type": "amount",
+            "yoy": -12.932536517576485
+          },
+          {
+            "data": 42517000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": -17.625062967411942,
+            "value_type": "amount",
+            "yoy": 0.7177713554744871
+          },
+          {
+            "data": -56932000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": -150.0316366704162,
+            "value_type": "amount",
+            "yoy": -31.97644767954008
+          },
+          {
+            "data": 45395483000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": -16.667191984833096,
+            "value_type": "amount",
+            "yoy": -1.4972967647972726
+          },
+          {
+            "data": -9022508000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": -128.93893705269576,
+            "value_type": "amount",
+            "yoy": -141.1573214122799
+          },
+          {
+            "data": 54474923000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": 134.97397230930807,
+            "value_type": "amount",
+            "yoy": 125.04107341046418
+          }
+        ],
+        "period_text": "2025/Q1",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "auditor_report": "Unqualified opinion",
+        "currency_code": "CNY",
+        "date_time": 1735574400000,
+        "financial_type": 7,
+        "fiscal_year": 2024,
+        "item_list": [
+          {
+            "data": 39676813000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "value_type": "amount",
+            "yoy": 12.29940895141769
+          },
+          {
+            "data": 36025192000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "value_type": "amount",
+            "yoy": 3.0604720439124242
+          },
+          {
+            "data": 30256347000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "value_type": "amount",
+            "yoy": 3.06270112810057
+          },
+          {
+            "data": 2417894000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "value_type": "amount",
+            "yoy": -20.86126876272396
+          },
+          {
+            "data": 2417894000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "value_type": "amount",
+            "yoy": -20.86126876272396
+          },
+          {
+            "data": 1360561000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "value_type": "amount",
+            "yoy": 156.56197848407993
+          },
+          {
+            "data": 1360561000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "value_type": "amount",
+            "yoy": 156.56197848407993
+          },
+          {
+            "data": -1216940000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "value_type": "amount",
+            "yoy": 14.508911322332048
+          },
+          {
+            "data": -1216940000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "value_type": "amount",
+            "yoy": 14.508911322332048
+          },
+          {
+            "data": -277173000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "value_type": "amount",
+            "yoy": -376.9962827837819
+          },
+          {
+            "data": -4758000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "value_type": "amount",
+            "yoy": -183.82663847780128
+          },
+          {
+            "data": -272415000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "value_type": "amount",
+            "yoy": -327.0898657970651
+          },
+          {
+            "data": -719162000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "value_type": "amount",
+            "yoy": -699.626464334848
+          },
+          {
+            "data": 4203665000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "value_type": "amount",
+            "yoy": 24.580832404978057
+          },
+          {
+            "data": 41118450000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "value_type": "amount",
+            "yoy": 18.19192988884768
+          },
+          {
+            "data": 716375000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "value_type": "amount",
+            "yoy": 148.7205976166608
+          },
+          {
+            "data": 123780000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "value_type": "amount",
+            "yoy": -58.290089094364546
+          },
+          {
+            "data": 1411072000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "value_type": "amount",
+            "yoy": 159.22764757861398
+          },
+          {
+            "data": -809590000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "value_type": "amount",
+            "yoy": -1024.6539357668235
+          },
+          {
+            "data": 37466829000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "value_type": "amount",
+            "yoy": 8.871920827984805
+          },
+          {
+            "data": 187788000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "value_type": "amount",
+            "yoy": 176.8800586258142
+          },
+          {
+            "data": 2022196000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "value_type": "amount",
+            "yoy": 74.04801434939291
+          },
+          {
+            "data": 17916402000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "value_type": "amount",
+            "yoy": 205.1220379276919
+          },
+          {
+            "data": 14533000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "value_type": "amount",
+            "yoy": 41.0696952048146
+          },
+          {
+            "data": -1275400000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "value_type": "amount",
+            "yoy": 44.5852671716588
+          },
+          {
+            "data": -930988000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "value_type": "amount",
+            "yoy": 52.84520314051956
+          },
+          {
+            "data": -589629000,
+            "display_name": "Acquisition of Subsidiaries",
+            "field_id": 75,
+            "value_type": "amount",
+            "yoy": 75.29965913027742
+          },
+          {
+            "data": 5676363000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "value_type": "amount",
+            "yoy": 2.626777367288885
+          },
+          {
+            "data": -8748397000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "value_type": "amount",
+            "yoy": -1867.8909566152372
+          },
+          {
+            "data": 24584808000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "value_type": "amount",
+            "yoy": 285.1875191751743
+          },
+          {
+            "data": -814888000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "value_type": "amount",
+            "yoy": 62.98680741183177
+          },
+          {
+            "data": -27335702000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "value_type": "amount",
+            "yoy": -27.337929088919235
+          },
+          {
+            "data": 7263092000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "value_type": "amount",
+            "yoy": 8590.475077153278
+          },
+          {
+            "data": -14739347000,
+            "display_name": "Refund",
+            "field_id": 88,
+            "value_type": "amount",
+            "yoy": -79.32230926755392
+          },
+          {
+            "data": -8830115000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "value_type": "amount",
+            "yoy": -68.6973448568231
+          },
+          {
+            "data": -11165338000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "value_type": "amount",
+            "yoy": -39.32459626726203
+          },
+          {
+            "data": 136006000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "value_type": "amount",
+            "yoy": 57.85466405134693
+          },
+          {
+            "data": 10752000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "value_type": "amount",
+            "yoy": 105.31075734600434
+          },
+          {
+            "data": 54474923000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "value_type": "amount",
+            "yoy": 125.04107341046418
+          },
+          {
+            "data": 30257513000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "value_type": "amount",
+            "yoy": 1051.73055570409
+          },
+          {
+            "data": 24206658000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "value_type": "amount",
+            "yoy": -12.257601721017858
+          }
+        ],
+        "period_text": "2024/FY",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      },
+      {
+        "accounting_standards": "UAS",
+        "currency_code": "CNY",
+        "date_time": 1735574400000,
+        "financial_type": 4,
+        "fiscal_year": 2024,
+        "item_list": [
+          {
+            "data": 13012200000,
+            "display_name": "Operating Cash Flow",
+            "field_id": 1,
+            "qoq": 23.039687915933374,
+            "value_type": "amount",
+            "yoy": 10.195567025474245
+          },
+          {
+            "data": 9938371000,
+            "display_name": "Operating Income before the Change of Operating Capital",
+            "field_id": 2,
+            "qoq": 5.067815793752536,
+            "value_type": "amount",
+            "yoy": 7.414780124057386
+          },
+          {
+            "data": 8918953000,
+            "display_name": "Profit before Tax",
+            "field_id": 3,
+            "qoq": 32.99091112152234,
+            "value_type": "amount",
+            "yoy": 33.59061532590051
+          },
+          {
+            "data": 697447000,
+            "display_name": "Depreciation and Amortization",
+            "field_id": 9,
+            "qoq": 33.978335161468166,
+            "value_type": "amount",
+            "yoy": 5.710305984491613
+          },
+          {
+            "data": 697447000,
+            "display_name": "-Depreciation",
+            "field_id": 10,
+            "qoq": 33.978335161468166,
+            "value_type": "amount",
+            "yoy": 5.710305984491613
+          },
+          {
+            "data": 434832000,
+            "display_name": "Impairment and Provisions:",
+            "field_id": 13,
+            "qoq": -23.132457706517705,
+            "value_type": "amount",
+            "yoy": 189.60225910435037
+          },
+          {
+            "data": 434832000,
+            "display_name": "-Other Impairments and Provisions",
+            "field_id": 19,
+            "qoq": -23.132457706517705,
+            "value_type": "amount",
+            "yoy": 189.60225910435037
+          },
+          {
+            "data": 97984000,
+            "display_name": "Revaluation Surplus:",
+            "field_id": 20,
+            "qoq": 110.2800728115869,
+            "value_type": "amount",
+            "yoy": 323.8815518895947
+          },
+          {
+            "data": 97984000,
+            "display_name": "-Other Fair Value Changes",
+            "field_id": 23,
+            "qoq": 110.2800728115869,
+            "value_type": "amount",
+            "yoy": 323.8815518895947
+          },
+          {
+            "data": -3412000,
+            "display_name": "Asset Sale Loss (Gain):",
+            "field_id": 24,
+            "qoq": 97.17937271630045,
+            "value_type": "amount",
+            "yoy": 90.26589067670889
+          },
+          {
+            "data": -3644000,
+            "display_name": "-Loss (Gain) On Sale of Property, Machinery and Equipment",
+            "field_id": 27,
+            "qoq": -24.794520547945204,
+            "value_type": "amount",
+            "yoy": -207.65140324963073
+          },
+          {
+            "data": 232000,
+            "display_name": "-Loss (Gain) from Selling Other Assets",
+            "field_id": 28,
+            "qoq": 100.19653355471596,
+            "value_type": "amount",
+            "yoy": 100.6035850872857
+          },
+          {
+            "data": -1542986000,
+            "display_name": "Unrealized Exchange Loss (Gain)",
+            "field_id": 31,
+            "qoq": -246.86097288900902,
+            "value_type": "amount",
+            "yoy": -284.11490401596075
+          },
+          {
+            "data": 1335553000,
+            "display_name": "Special Items",
+            "field_id": 32,
+            "qoq": -20.962812866542233,
+            "value_type": "amount",
+            "yoy": 32.64785601698779
+          },
+          {
+            "data": 16141004000,
+            "display_name": "Change of Operating Capital",
+            "field_id": 34,
+            "qoq": 69.19037796393619,
+            "value_type": "amount",
+            "yoy": 2.7306776028784694
+          },
+          {
+            "data": 517850000,
+            "display_name": "Accounts Receivable (Increase) Decrease",
+            "field_id": 35,
+            "qoq": 252.85981002739203,
+            "value_type": "amount",
+            "yoy": 875.4374729228277
+          },
+          {
+            "data": 42135000,
+            "display_name": "Inventory (Increase) Decrease",
+            "field_id": 36,
+            "qoq": 207.25467735777013,
+            "value_type": "amount",
+            "yoy": 68.17673824538996
+          },
+          {
+            "data": 3001015000,
+            "display_name": "Accounts Payable Increase (Decrease)",
+            "field_id": 38,
+            "qoq": 3181.6628029043827,
+            "value_type": "amount",
+            "yoy": -8.58774405671004
+          },
+          {
+            "data": -432196000,
+            "display_name": "Prepayments (Increase) Decrease",
+            "field_id": 40,
+            "qoq": 64.98707863803175,
+            "value_type": "amount",
+            "yoy": -179.65381049884536
+          },
+          {
+            "data": 13067175000,
+            "display_name": "Cash from Business Operations",
+            "field_id": 58,
+            "qoq": 55.126937769727846,
+            "value_type": "amount",
+            "yoy": -0.6752653710512447
+          },
+          {
+            "data": 154651000,
+            "display_name": "Other Taxes",
+            "field_id": 61,
+            "qoq": -30.963997946566078,
+            "value_type": "amount",
+            "yoy": 130.9195636700975
+          },
+          {
+            "data": -209626000,
+            "display_name": "Special items of business operations",
+            "field_id": 66,
+            "qoq": -110.87237949026482,
+            "value_type": "amount",
+            "yoy": 75.2671780943459
+          },
+          {
+            "data": 20628527000,
+            "display_name": "Net cash flow from investing",
+            "field_id": 69,
+            "qoq": 2961.6511366268946,
+            "value_type": "amount",
+            "yoy": 292.34640676757107
+          },
+          {
+            "data": 9295000,
+            "display_name": "Sale of Fixed Assets",
+            "field_id": 70,
+            "qoq": 767.070895522388,
+            "value_type": "amount",
+            "yoy": 2195.061728395062
+          },
+          {
+            "data": -311982000,
+            "display_name": "Purchase of Fixed Assets",
+            "field_id": 71,
+            "qoq": 17.795636593591905,
+            "value_type": "amount",
+            "yoy": 35.664130889804035
+          },
+          {
+            "data": -120387000,
+            "display_name": "Purchase of Intangible Assets",
+            "field_id": 73,
+            "qoq": 45.83188974429351,
+            "value_type": "amount",
+            "yoy": 1.1576639818714747
+          },
+          {
+            "data": -201686000,
+            "display_name": "Acquisition of Subsidiaries",
+            "field_id": 75,
+            "value_type": "amount"
+          },
+          {
+            "data": 3208920000,
+            "display_name": "Cash Received from Disposal of Investments",
+            "field_id": 76,
+            "qoq": 108.19054613588973,
+            "value_type": "amount",
+            "yoy": -35.449089606300035
+          },
+          {
+            "data": -4560000000,
+            "display_name": "Cash Paid to Acquire Investments",
+            "field_id": 77,
+            "qoq": -16.890527406983594,
+            "value_type": "amount",
+            "yoy": -398.3813535425515
+          },
+          {
+            "data": 18878931000,
+            "display_name": "Decrease in Deposits (Increase)",
+            "field_id": 82,
+            "qoq": 2320.0717089391333,
+            "value_type": "amount",
+            "yoy": 240.95826585233772
+          },
+          {
+            "data": 3725436000,
+            "display_name": "Other Items of Investing Activities",
+            "field_id": 83,
+            "qoq": 155.25706345530338,
+            "value_type": "amount",
+            "yoy": 576.847873251389
+          },
+          {
+            "data": -2462982000,
+            "display_name": "Financing Cash Flow",
+            "field_id": 86,
+            "qoq": 70.88172965917897,
+            "value_type": "amount",
+            "yoy": -147.92480012702208
+          },
+          {
+            "data": 1063092000,
+            "display_name": "New Borrowing",
+            "field_id": 87,
+            "qoq": 72.15813858583438,
+            "value_type": "amount",
+            "yoy": -87.76786826892574
+          },
+          {
+            "data": -1595093000,
+            "display_name": "Issuance Expenses and Redemption of Securities Expenses",
+            "field_id": 91,
+            "qoq": 60.06488889422995,
+            "value_type": "amount",
+            "yoy": -154.87558961510436
+          },
+          {
+            "data": -1982595000,
+            "display_name": "Dividends Paid - Financing",
+            "field_id": 94,
+            "qoq": -0.48998240179063807,
+            "value_type": "amount",
+            "yoy": 12.231527669317524
+          },
+          {
+            "data": 51614000,
+            "display_name": "Other Items of the Financing Business",
+            "field_id": 96,
+            "qoq": 714.8915892304027,
+            "value_type": "amount",
+            "yoy": 84.27648255917741
+          },
+          {
+            "data": 113792000,
+            "display_name": "Effects of Exchange Rate Changes",
+            "field_id": 98,
+            "qoq": 267.0071621462956,
+            "value_type": "amount",
+            "yoy": 165.2941311482935
+          },
+          {
+            "data": 54474923000,
+            "display_name": "Ending Cash Balance",
+            "field_id": 100,
+            "qoq": 134.97397230930807,
+            "value_type": "amount",
+            "yoy": 125.04107341046418
+          },
+          {
+            "data": 31177745000,
+            "display_name": "Net Change in Cash",
+            "field_id": 101,
+            "qoq": 2133.033305973474,
+            "value_type": "amount",
+            "yoy": 401.018903180977
+          },
+          {
+            "data": 23183386000,
+            "display_name": "Beginning Cash Balance",
+            "field_id": 102,
+            "qoq": 6.076645151230026,
+            "value_type": "amount",
+            "yoy": 27.675414331019613
+          }
+        ],
+        "period_text": "2024/Q4",
+        "structure": 5,
+        "structure_name": "NORMAL_HK"
+      }
+    ]
+  },
+  "pagination": {
+    "has_more": true,
+    "next_key": "1735574401|2024_4"
+  }
+}
