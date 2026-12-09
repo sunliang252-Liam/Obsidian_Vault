@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/syntheses/行业/建筑材料/玻璃玻纤.md",
+                "file": "wiki/comparisons/港股互联网四家-财务与分红对比.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "玻璃玻纤"
+              "title": "港股互联网四家-财务与分红对比"
             }
           }
         ]
@@ -55,12 +55,12 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "601021",
+                "query": "网易",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byModifiedTime"
               },
               "icon": "lucide-search",
               "title": "搜索"
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -219,6 +220,12 @@
   },
   "active": "860c2c26d1469899",
   "lastOpenFiles": [
+    "wiki/index.md",
+    "wiki/log.md",
+    "wiki/syntheses/网易-财务与分红.md",
+    "wiki/comparisons/港股互联网四家-财务与分红对比.md",
+    "tools/fetch_hk_peers.py",
+    "wiki/syntheses/行业/建筑材料/玻璃玻纤.md",
     "wiki/syntheses/行业/家用电器/黑色家电.md",
     "wiki/syntheses/行业/家用电器/厨卫电器.md",
     "wiki/syntheses/行业/家用电器/白色家电.md",
@@ -248,13 +255,7 @@
     "tools/__pycache__/futu_hk_pull.cpython-312.pyc",
     "tools/company_3y_section.py~RF35efb08.TMP",
     "wiki/_data/annual_report_links.json",
-    "tools/__pycache__/futu_hk_daily.cpython-312.pyc",
     "raw/companies/航空机场/600897_SH_厦门空港.md",
-    "wiki/syntheses/行业/交通运输/航空机场.md",
-    "05_Templates/持仓标的_Template.md",
-    "05_Templates/投研-盘后复盘_Template.md",
-    "05_Templates/投研-早盘推荐_Template.md",
-    "wiki/syntheses/行业/汽车/乘用车.md",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",

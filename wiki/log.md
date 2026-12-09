@@ -194,3 +194,10 @@ status: active
 - 结论摘要：ROE 21.1%、净利率 30.0%、FCF/营收 43.2%、CapEx/营收 1.8%、派息率 39.95%、TTM 股息率 2.76%、PE 14.28 / PB 2.64
 - 口径提醒：财报 CNY、股价 HKD、分红 USD/股；已标注「分红 USD 与港股每股对应关系待核实」「无分部数据」「2026 全年未出」三项缺口
 - 更新：wiki/index.md、wiki/log.md
+
+## [2026-12-09] ingest | 港股互联网四家财务与分红对比
+- 新增：wiki/comparisons/港股互联网四家-财务与分红对比.md（腾讯/阿里/美团/网易）
+- 数据源：富途 futu-cli 单源（financials 各 30 期含翻页、corporate-actions dividends/buybacks、dividend-statistics、snapshot，2026-12-09 实测）；本机 fintech_db 交叉核对
+- 并列事实：净利 2,248/1,036/−234/338 亿；FCF 1,902/−507/−271/487 亿；ROE 19.5/9.8/−15.5/21.1%；派息率 19.4/16.7/−/40.0%
+- 口径提醒：阿里 3 月年结与其余 12 月年结不可直接横比；回购仅最近 20 条非全年
+- 更新：wiki/index.md、wiki/log.md
