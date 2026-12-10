@@ -11,14 +11,12 @@
             "id": "611ea7f6cdfb3c74",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "wiki/entities/网易-财务与分红.md",
-                "mode": "source",
-                "source": false
+                "file": "00_Inbox/Archive/未命名/张晓燕的论文深入研究/张晓燕论文全文_translated.pdf"
               },
-              "icon": "lucide-file",
-              "title": "网易-财务与分红"
+              "icon": "lucide-file-text",
+              "title": "张晓燕论文全文_translated"
             }
           }
         ]
@@ -219,11 +217,12 @@
   },
   "active": "611ea7f6cdfb3c74",
   "lastOpenFiles": [
+    "00_Inbox/Archive/未命名/张晓燕的论文深入研究/张晓燕论文全文.pdf",
+    "wiki/entities/网易-财务与分红.md",
+    "wiki/entities/美的集团财务费用转正.md",
     "tools/fetch_hk_financial_items.py~RFed2e14.TMP",
     "tools/fetch_hk_financial_items.py",
     "wiki/entities/航发动力.md",
-    "wiki/entities/网易-财务与分红.md",
-    "wiki/entities/美的集团财务费用转正.md",
     "wiki/syntheses/中证1000成分股财务评分.md",
     "wiki/syntheses/中证500成分股财务评分.md",
     "wiki/concepts/港股数据源与口径.md",
@@ -254,7 +253,6 @@
     "wiki/_data/company_3y_progress.json",
     "tools/__pycache__/run_company_3y_all.cpython-312.pyc",
     "tools/run_company_3y_all.py",
-    "tools/__pycache__/futu_hk_pull.cpython-312.pyc",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",
