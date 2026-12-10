@@ -11,10 +11,14 @@
             "id": "611ea7f6cdfb3c74",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "wiki/syntheses/中证1000成分股财务评分.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "中证1000成分股财务评分"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "网易",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -72,8 +76,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -214,12 +217,22 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "a3b6d95b2ea68fae",
+  "active": "611ea7f6cdfb3c74",
   "lastOpenFiles": [
+    "wiki/syntheses/中证500成分股财务评分.md",
+    "wiki/concepts/港股数据源与口径.md",
+    "wiki/concepts/财务质量综合评分.md",
+    "wiki/sources/2026-11-29-橡胶·产业信息层级.md",
+    "raw/companies/半导体/002077_SZ_大港股份.md",
+    "wiki/行业财务评分排行.base",
     "wiki/comparisons/港股互联网四家-财务与分红对比.md",
+    "wiki/syntheses/中证1000成分股财务评分.md",
+    "wiki/syntheses/中证2000成分股财务评分.md",
+    "wiki/entities/网易-财务与分红.md",
+    "wiki/syntheses/行业/电力设备/电池.md",
+    "wiki/entities/航发动力增资黎明黎阳分析.md",
     "wiki/index.md",
     "wiki/log.md",
-    "wiki/syntheses/网易-财务与分红.md",
     "tools/fetch_hk_peers.py",
     "wiki/syntheses/行业/建筑材料/玻璃玻纤.md",
     "wiki/syntheses/行业/家用电器/黑色家电.md",
@@ -234,24 +247,14 @@
     "raw/companies/多元金融/300773_SZ_拉卡拉.md",
     "wiki/syntheses/行业/纺织服饰/饰品.md",
     "raw/companies/游戏Ⅱ/002517_SZ_恺英网络.md",
-    "wiki/syntheses/行业/传媒/游戏Ⅱ.md",
-    "raw/companies/游戏Ⅱ/603444_SH_吉比特.md",
-    "raw/companies/白色家电/00_白色家电_产业信息层级.md",
-    "raw/companies/白色家电/000521_SZ_长虹美菱.md",
-    "raw/companies/白色家电/000333_SZ_美的集团.md",
-    "raw/companies/白酒Ⅱ/000596_SZ_古井贡酒.md",
-    "raw/companies/白酒Ⅱ/000568_SZ_泸州老窖.md",
     "wiki/_data/futu_hk_financials_fix.jsonl",
     "tools/__pycache__/futu_hk_repair.cpython-312.pyc",
     "tools/futu_hk_repair.py",
-    "raw/companies/白色家电/000016_SZ_ST康佳A.md",
     "wiki/_data/company_3y_progress.json",
     "tools/__pycache__/run_company_3y_all.cpython-312.pyc",
     "tools/run_company_3y_all.py",
     "tools/__pycache__/futu_hk_pull.cpython-312.pyc",
     "tools/company_3y_section.py~RF35efb08.TMP",
-    "wiki/_data/annual_report_links.json",
-    "raw/companies/航空机场/600897_SH_厦门空港.md",
     "07_行业研究/申万行业结构图.canvas",
     "未命名.canvas",
     "00_Inbox/Archive/未命名.canvas",
