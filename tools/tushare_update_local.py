@@ -121,7 +121,7 @@ def missing_dates(tok: str) -> list[str]:
     latest = query_scalar("select max(trade_date)::text from stock_daily_hist").replace("-", "")
     if not latest:
         raise SystemExit("读不到 stock_daily_hist 最新日期")
-    today = date.today().isoformat()
+    today = date.today().strftime("%Y%m%d")
     rows = api(tok, "trade_cal", {"exchange": "SSE", "start_date": latest, "end_date": today},
                "cal_date,is_open")
     return sorted(r[0] for r in rows if str(r[1]) == "1" and r[0] != latest)

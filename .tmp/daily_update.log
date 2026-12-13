@@ -1,0 +1,64 @@
+================ 周五 2026/12/11 10:32:55.12 ================ 
+[1/4] A-share quotes 
+待补交易日: ['20261211']
+  stock_daily_hist 20261211: Tushare 无数据，跳过
+  adj_factor 20261211: 写入 5590 行
+  stk_limit 20261211: 写入 5660 行
+  stk_daily_basic 20261211: Tushare 无数据，跳过
+
+== 补完后最新日期 ==
+  stock_daily_hist: 20261210
+  adj_factor: 20261211
+  stk_limit: 20261211
+  stk_daily_basic: 2026-12-10 00:00:00
+[2/4] LHB data 
+待补交易日: ['20261211']
+  stock_top_list 20261211: Tushare 无数据（当日可能无龙虎榜）
+  stock_top_inst 20261211: Tushare 无数据（当日可能无龙虎榜）
+
+== 补完后最新日期 ==
+  stock_top_list: 20261210
+  stock_top_inst: 20261210
+[3/4] HK quotes 
+宇宙: 2497 只
+  批次 1/7: 累计 400
+  批次 2/7: 累计 800
+  批次 3/7: 累计 1200
+  批次 4/7: 累计 1600
+  批次 5/7: 累计 2000
+  批次 6/7: 累计 2400
+  批次 7/7: 累计 2497
+拿到快照: 2497 条
+当日日期: 2026-12-11（2493 只）
+CSV: hk_daily_today.csv, hk_quote_snapshot_today.csv
+  load_daily.sql OK
+  load_snap.sql OK
+校验: [2493] 根 | 快照: [2497]
+[4/4] LHB report + mail 
+已生成: D:\Workspace\Obsidian_Vault\raw\daily\2026-12-10_龙虎榜日报.md（上榜 61 只，机构净买入 3.29 亿）
+{"ok": true, "sent_to": ["8407020@qq.com"], "subject": "龙虎榜日报 2026-12-10｜上榜 61 只 · 机构净买入 3.29 亿", "attachment": "2026-12-10_龙虎榜日报.md"}
+---- done ---- 
+================ 周日 2026/12/13 20:33:30.10 ================ 
+[1/4] A-share quotes 
+没有需要补的交易日
+[2/4] LHB data 
+没有需要补的交易日
+[3/4] HK quotes 
+宇宙: 2497 只
+  批次 1/7: 累计 400
+  批次 2/7: 累计 800
+  批次 3/7: 累计 1200
+  批次 4/7: 累计 1600
+  批次 5/7: 累计 2000
+  批次 6/7: 累计 2400
+  批次 7/7: 累计 2497
+拿到快照: 2497 条
+当日日期: 2026-12-11（2493 只）
+CSV: hk_daily_today.csv, hk_quote_snapshot_today.csv
+  load_daily.sql OK
+  load_snap.sql OK
+校验: [2493] 根 | 快照: [2497]
+[4/4] LHB report + mail 
+已生成: D:\Workspace\Obsidian_Vault\raw\daily\2026-12-11_龙虎榜日报.md（上榜 65 只，机构净买入 -1.84 亿）
+{"ok": true, "sent_to": ["8407020@qq.com"], "subject": "龙虎榜日报 2026-12-11｜上榜 65 只 · 机构净买入 -1.84 亿", "attachment": "2026-12-11_龙虎榜日报.md"}
+---- done ---- 

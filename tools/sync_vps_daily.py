@@ -40,6 +40,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -79,17 +80,36 @@ def load_vps():
     return cfg
 
 
-def ssh(cfg, remote_cmd, timeout=90):
-    args = [
-        "ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15",
-        "-o", "StrictHostKeyChecking=no", "-p", str(cfg.get("port", "22")),
-        f"{cfg['user']}@{cfg['host']}", remote_cmd,
-    ]
-    r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8",
-                       errors="replace", timeout=timeout)
-    if r.returncode != 0:
-        raise RuntimeError(f"ssh 失败: {(r.stderr or '').strip()[:300]}")
-    return r.stdout
+def ssh(cfg, remote_cmd, timeout=90, retries=3):
+    """走 IPv6 入口（vps.txt 的 host 已是 v6 字面量），失败重试以扛住家宽抖动。
+
+    2026-12-12 起 IPv4 67.216.201.237:22 一律被 RST，这里强制 AddressFamily=inet6，
+    任何一次失败都不会静默返回空串，重试 3 次仍失败就抛错（不写空页）。
+    """
+    last = ""
+    for attempt in range(1, retries + 1):
+        args = [
+            "ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=15",
+            "-o", "AddressFamily=inet6", "-o", "ServerAliveInterval=15",
+            "-o", "ServerAliveCountMax=3",
+            "-o", "StrictHostKeyChecking=no", "-p", str(cfg.get("port", "22")),
+            f"{cfg['user']}@{cfg['host']}", remote_cmd,
+        ]
+        try:
+            r = subprocess.run(args, capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", timeout=timeout)
+        except subprocess.TimeoutExpired:
+            last = f"超时 {timeout}s"
+            r = None
+        if r is not None and r.returncode == 0:
+            return r.stdout
+        if r is not None:
+            last = (r.stderr or "").strip()[:300] or f"exit {r.returncode}"
+        if attempt < retries:
+            log(f"ssh 第 {attempt}/{retries} 次失败（{last}），{attempt * 5}s 后重试；"
+                f"确认隧道：python tools/vps_probe.py")
+            time.sleep(attempt * 5)
+    raise RuntimeError(f"ssh 走 IPv6 失败（{retries} 次）: {last}")
 
 
 def list_remote(cfg):

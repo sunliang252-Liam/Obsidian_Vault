@@ -1,0 +1,20 @@
+{
+ "exe": "F:/360Downloads/Software/v2rayN/v2rayN-windows-64/v2rayN-windows-64/v2rayN.exe",
+ "was": {
+  "enable": 1,
+  "server": "127.0.0.1:10808"
+ },
+ "step1_proxy_off": true,
+ "step2_killed": true,
+ "hook": {
+  "exit": 0,
+  "out": "新增 REALITY 档案 VPS-US-v6-REALITY -> [2607:8700:5500:750d::2]:8444 (sni=www.apple.com)\n活动档案 -> 5689048871535112784"
+ },
+ "step4_port_up": true,
+ "step5_proxy_on": true,
+ "verify": {
+  "egress": "67.216.201.237",
+  "google": "200",
+  "waditu": "200"
+ }
+}
