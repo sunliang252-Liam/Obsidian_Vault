@@ -27604,7 +27604,7 @@
     },
     "旅游及景区": {
       "count": 26,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000430_SZ_ST张家界.md",
@@ -27613,7 +27613,7 @@
           "market": "SZ",
           "quality_pct": 2.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000524_SZ_岭南控股.md",
@@ -27622,7 +27622,7 @@
           "market": "SZ",
           "quality_pct": 93.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000558_SZ_天府文旅.md",
@@ -27631,7 +27631,7 @@
           "market": "SZ",
           "quality_pct": 95.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000610_SZ__ST西旅.md",
@@ -27640,7 +27640,7 @@
           "market": "SZ",
           "quality_pct": 25.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000796_SZ_凯撒旅业.md",
@@ -27649,7 +27649,7 @@
           "market": "SZ",
           "quality_pct": 2.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000888_SZ_峨眉山Ａ.md",
@@ -27658,7 +27658,7 @@
           "market": "SZ",
           "quality_pct": 89.2,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000978_SZ_桂林旅游.md",
@@ -27667,7 +27667,7 @@
           "market": "SZ",
           "quality_pct": 77.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002033_SZ_丽江股份.md",
@@ -27676,7 +27676,7 @@
           "market": "SZ",
           "quality_pct": 66.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002059_SZ_云南旅游.md",
@@ -27685,7 +27685,7 @@
           "market": "SZ",
           "quality_pct": 6.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002159_SZ_三特索道.md",
@@ -27694,7 +27694,7 @@
           "market": "SZ",
           "quality_pct": 48.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002627_SZ_三峡旅游.md",
@@ -27703,7 +27703,7 @@
           "market": "SZ",
           "quality_pct": 79.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002707_SZ_众信旅游.md",
@@ -27712,7 +27712,7 @@
           "market": "SZ",
           "quality_pct": 32.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_旅游及景区_产业信息层级.md",
@@ -27730,7 +27730,7 @@
           "market": "SZ",
           "quality_pct": 73.8,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300859_SZ_西域旅游.md",
@@ -27739,7 +27739,7 @@
           "market": "SZ",
           "quality_pct": 89.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600054_SH_黄山旅游.md",
@@ -27748,7 +27748,7 @@
           "market": "SH",
           "quality_pct": 81.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600138_SH_中青旅.md",
@@ -27757,7 +27757,7 @@
           "market": "SH",
           "quality_pct": 91.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600250_SH_南京商旅.md",
@@ -27766,7 +27766,7 @@
           "market": "SH",
           "quality_pct": 48.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600576_SH_祥源文旅.md",
@@ -27775,7 +27775,7 @@
           "market": "SH",
           "quality_pct": 99.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600593_SH_大连圣亚.md",
@@ -27784,7 +27784,7 @@
           "market": "SH",
           "quality_pct": 55.2,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600706_SH_曲江文旅.md",
@@ -27793,7 +27793,7 @@
           "market": "SH",
           "quality_pct": 4.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600749_SH_西藏旅游.md",
@@ -27802,7 +27802,7 @@
           "market": "SH",
           "quality_pct": 51.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603099_SH_长白山.md",
@@ -27811,7 +27811,7 @@
           "market": "SH",
           "quality_pct": 68.2,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603136_SH_天目湖.md",
@@ -27820,7 +27820,7 @@
           "market": "SH",
           "quality_pct": 67.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603199_SH_九华旅游.md",
@@ -27829,7 +27829,7 @@
           "market": "SH",
           "quality_pct": 70.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603402_SH_陕西旅游.md",
@@ -27838,7 +27838,7 @@
           "market": "SH",
           "quality_pct": 21.6,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -51067,7 +51067,7 @@
           "market": "SZ",
           "quality_pct": 2.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000895_SZ_双汇发展.md",
@@ -51148,7 +51148,7 @@
           "market": "SZ",
           "quality_pct": 0.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002840_SZ_华统股份.md",
@@ -51157,7 +51157,7 @@
           "market": "SZ",
           "quality_pct": 6.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_食品加工_产业信息层级.md",
@@ -51202,7 +51202,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600530_SH_交大昂立.md",
@@ -51256,7 +51256,7 @@
           "market": "SH",
           "quality_pct": 10.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605089_SH_味知香.md",
