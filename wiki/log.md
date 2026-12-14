@@ -487,3 +487,6 @@ status: active
 
 ## [2026-12-14] 小家电 22/22 全量分析入库与全球对标
 - 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/小家电/` 全部 22 家上市公司（累计 `3030/5563`），生成对比表 `wiki/comparisons/小家电-核心专利与全球对标.md`。
+
+## [2026-12-14] 休闲食品 22/22 全量分析入库与全球对标
+- 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/休闲食品/` 全部 22 家上市公司（累计 `3052/5563`），生成对比表 `wiki/comparisons/休闲食品-核心专利与全球对标.md`。

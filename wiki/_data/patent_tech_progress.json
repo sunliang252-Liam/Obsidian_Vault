@@ -5014,7 +5014,7 @@
     },
     "休闲食品": {
       "count": 23,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000716_SZ_黑芝麻.md",
@@ -5023,7 +5023,7 @@
           "market": "SZ",
           "quality_pct": 9.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "001219_SZ_青岛食品.md",
@@ -5032,7 +5032,7 @@
           "market": "SZ",
           "quality_pct": 51.6,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002557_SZ_洽洽食品.md",
@@ -5041,7 +5041,7 @@
           "market": "SZ",
           "quality_pct": 33.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002582_SZ_好想你.md",
@@ -5050,7 +5050,7 @@
           "market": "SZ",
           "quality_pct": 31.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002695_SZ_煌上煌.md",
@@ -5059,7 +5059,7 @@
           "market": "SZ",
           "quality_pct": 85.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002719_SZ_ST麦趣.md",
@@ -5068,7 +5068,7 @@
           "market": "SZ",
           "quality_pct": 1.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002820_SZ_桂发祥.md",
@@ -5077,7 +5077,7 @@
           "market": "SZ",
           "quality_pct": 12.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002847_SZ_盐津铺子.md",
@@ -5086,7 +5086,7 @@
           "market": "SZ",
           "quality_pct": 89.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002956_SZ_西麦食品.md",
@@ -5095,7 +5095,7 @@
           "market": "SZ",
           "quality_pct": 75.5,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002991_SZ_甘源食品.md",
@@ -5104,7 +5104,7 @@
           "market": "SZ",
           "quality_pct": 59.0,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "003000_SZ_劲仔食品.md",
@@ -5113,7 +5113,7 @@
           "market": "SZ",
           "quality_pct": 81.2,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_休闲食品_产业信息层级.md",
@@ -5131,7 +5131,7 @@
           "market": "SZ",
           "quality_pct": 51.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300973_SZ_立高食品.md",
@@ -5140,7 +5140,7 @@
           "market": "SZ",
           "quality_pct": 75.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603043_SH_广州酒家.md",
@@ -5149,7 +5149,7 @@
           "market": "SH",
           "quality_pct": 69.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603057_SH_紫燕食品.md",
@@ -5158,7 +5158,7 @@
           "market": "SH",
           "quality_pct": 46.7,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603517_SH_ST绝味.md",
@@ -5167,7 +5167,7 @@
           "market": "SH",
           "quality_pct": 9.1,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603697_SH_有友食品.md",
@@ -5176,7 +5176,7 @@
           "market": "SH",
           "quality_pct": 83.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603719_SH_良品铺子.md",
@@ -5185,7 +5185,7 @@
           "market": "SH",
           "quality_pct": 6.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603777_SH_来伊份.md",
@@ -5194,7 +5194,7 @@
           "market": "SH",
           "quality_pct": 13.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603866_SH_桃李面包.md",
@@ -5203,7 +5203,7 @@
           "market": "SH",
           "quality_pct": 81.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603886_SH_元祖股份.md",
@@ -5212,7 +5212,7 @@
           "market": "SH",
           "quality_pct": 84.9,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605339_SH_南侨食品.md",
@@ -5221,7 +5221,7 @@
           "market": "SH",
           "quality_pct": 46.4,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
