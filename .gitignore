@@ -14,6 +14,8 @@ desktop.ini
 # 采集缓存与临时备份（不进库）
 .cache_cninfo/
 .backup_*/
+.tmp/
+.jin10_monitor.lock
 .trash/
 *.bak-*
 .tools/

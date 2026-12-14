@@ -469,3 +469,21 @@ status: active
 
 ## [2026-12-14] ingest | 旅游及景区 25/25 全量完成
 - **完成行业**: `旅游及景区`（25/25 家全部入库 `fintech_db`、`raw/companies/旅游及景区/*.md` 与 `wiki/comparisons/旅游及景区-核心专利与全球对标.md`），数据库累计 **2,894** 家。
+
+## [2026-12-14] ingest | 造纸 24/24 全量完成
+- **完成行业**: `造纸`（24/24 家全部入库 `fintech_db`、`raw/companies/造纸/*.md` 与 `wiki/comparisons/造纸-核心专利与全球对标.md`），数据库累计 **2,918** 家。
+
+## [2026-12-14] ingest | 多元金融 23/23 全量完成
+- **完成行业**: `多元金融`（23/23 家全部入库 `fintech_db`、`raw/companies/多元金融/*.md` 与 `wiki/comparisons/多元金融-核心专利与全球对标.md`），数据库累计 **2,941** 家。
+
+## [2026-12-14] 农产品加工 23/23 全量分析入库与全球对标
+- 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/农产品加工/` 全部 23 家上市公司（累计 `2964/5563`），生成对比表 `wiki/comparisons/农产品加工-核心专利与全球对标.md`。
+
+## [2026-12-14] 装修装饰Ⅱ 22/22 全量分析入库与全球对标
+- 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/装修装饰Ⅱ/` 全部 22 家上市公司（累计 `2986/5563`），生成对比表 `wiki/comparisons/装修装饰Ⅱ-核心专利与全球对标.md`。
+
+## [2026-12-14] 普钢 22/22 全量分析入库与全球对标
+- 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/普钢/` 全部 22 家上市公司（累计 `3008/5563`），生成对比表 `wiki/comparisons/普钢-核心专利与全球对标.md`。
+
+## [2026-12-14] 小家电 22/22 全量分析入库与全球对标
+- 写入 PostgreSQL `fintech_db` 并落盘 `raw/companies/小家电/` 全部 22 家上市公司（累计 `3030/5563`），生成对比表 `wiki/comparisons/小家电-核心专利与全球对标.md`。

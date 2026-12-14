@@ -8899,7 +8899,7 @@
     },
     "农产品加工": {
       "count": 24,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000019_SZ_深粮控股.md",
@@ -8908,7 +8908,7 @@
           "market": "SZ",
           "quality_pct": 84.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000505_SZ_京粮控股.md",
@@ -8917,7 +8917,7 @@
           "market": "SZ",
           "quality_pct": 7.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000911_SZ_ST广糖.md",
@@ -8926,7 +8926,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000930_SZ_中粮科技.md",
@@ -8935,7 +8935,7 @@
           "market": "SZ",
           "quality_pct": 77.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000972_SZ__ST中基.md",
@@ -8944,7 +8944,7 @@
           "market": "SZ",
           "quality_pct": 1.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "001338_SZ_永顺泰.md",
@@ -8953,7 +8953,7 @@
           "market": "SZ",
           "quality_pct": 97.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002086_SZ_东方海洋.md",
@@ -8962,7 +8962,7 @@
           "market": "SZ",
           "quality_pct": 5.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002286_SZ_保龄宝.md",
@@ -8971,7 +8971,7 @@
           "market": "SZ",
           "quality_pct": 65.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002481_SZ_双塔食品.md",
@@ -8980,7 +8980,7 @@
           "market": "SZ",
           "quality_pct": 73.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002852_SZ_道道全.md",
@@ -8989,7 +8989,7 @@
           "market": "SZ",
           "quality_pct": 81.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "003030_SZ_祖名股份.md",
@@ -8998,7 +8998,7 @@
           "market": "SZ",
           "quality_pct": 93.4,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_农产品加工_产业信息层级.md",
@@ -9016,7 +9016,7 @@
           "market": "SZ",
           "quality_pct": 43.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300175_SZ_ST朗源.md",
@@ -9025,7 +9025,7 @@
           "market": "SZ",
           "quality_pct": 81.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300268_SZ__ST佳沃.md",
@@ -9034,7 +9034,7 @@
           "market": "SZ",
           "quality_pct": 2.1,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300999_SZ_金龙鱼.md",
@@ -9043,7 +9043,7 @@
           "market": "SZ",
           "quality_pct": 94.4,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600127_SH_金健米业.md",
@@ -9052,7 +9052,7 @@
           "market": "SH",
           "quality_pct": 76.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600191_SH_华资实业.md",
@@ -9061,7 +9061,7 @@
           "market": "SH",
           "quality_pct": 52.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600251_SH_冠农股份.md",
@@ -9070,7 +9070,7 @@
           "market": "SH",
           "quality_pct": 34.2,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600737_SH_中粮糖业.md",
@@ -9079,7 +9079,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600962_SH_国投中鲁.md",
@@ -9088,7 +9088,7 @@
           "market": "SH",
           "quality_pct": 92.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603182_SH_嘉华股份.md",
@@ -9097,7 +9097,7 @@
           "market": "SH",
           "quality_pct": 46.2,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603231_SH_索宝蛋白.md",
@@ -9106,7 +9106,7 @@
           "market": "SH",
           "quality_pct": 55.7,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605198_SH_安德利.md",
@@ -9115,7 +9115,7 @@
           "market": "SH",
           "quality_pct": 73.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -22687,7 +22687,7 @@
     },
     "多元金融": {
       "count": 24,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000415_SZ_渤海租赁.md",
@@ -22696,7 +22696,7 @@
           "market": "SZ",
           "quality_pct": 88.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000532_SZ_华金资本.md",
@@ -22705,7 +22705,7 @@
           "market": "SZ",
           "quality_pct": 45.9,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000563_SZ_陕国投Ａ.md",
@@ -22714,7 +22714,7 @@
           "market": "SZ",
           "quality_pct": 30.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000567_SZ_海德股份.md",
@@ -22723,7 +22723,7 @@
           "market": "SZ",
           "quality_pct": 97.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000617_SZ_中油资本.md",
@@ -22732,7 +22732,7 @@
           "market": "SZ",
           "quality_pct": 18.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000935_SZ_四川双马.md",
@@ -22741,7 +22741,7 @@
           "market": "SZ",
           "quality_pct": 37.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000987_SZ_越秀资本.md",
@@ -22750,7 +22750,7 @@
           "market": "SZ",
           "quality_pct": 62.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "001236_SZ_弘业期货.md",
@@ -22759,7 +22759,7 @@
           "market": "SZ",
           "quality_pct": 69.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002423_SZ_中粮资本.md",
@@ -22768,7 +22768,7 @@
           "market": "SZ",
           "quality_pct": 73.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002647_SZ_仁东控股.md",
@@ -22777,7 +22777,7 @@
           "market": "SZ",
           "quality_pct": 20.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002961_SZ_瑞达期货.md",
@@ -22786,7 +22786,7 @@
           "market": "SZ",
           "quality_pct": 19.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_多元金融_产业信息层级.md",
@@ -22804,7 +22804,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600120_SH_浙江东方.md",
@@ -22813,7 +22813,7 @@
           "market": "SH",
           "quality_pct": 30.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600318_SH_新力金融.md",
@@ -22822,7 +22822,7 @@
           "market": "SH",
           "quality_pct": 7.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600390_SH_五矿资本.md",
@@ -22831,7 +22831,7 @@
           "market": "SH",
           "quality_pct": 9.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600517_SH_国网英大.md",
@@ -22840,7 +22840,7 @@
           "market": "SH",
           "quality_pct": 45.6,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600643_SH_爱建集团.md",
@@ -22849,7 +22849,7 @@
           "market": "SH",
           "quality_pct": 12.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600816_SH_建元信托.md",
@@ -22858,7 +22858,7 @@
           "market": "SH",
           "quality_pct": 2.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600830_SH_香溢融通.md",
@@ -22867,7 +22867,7 @@
           "market": "SH",
           "quality_pct": 24.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600901_SH_江苏金租.md",
@@ -22876,7 +22876,7 @@
           "market": "SH",
           "quality_pct": 35.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600927_SH_永安期货.md",
@@ -22885,7 +22885,7 @@
           "market": "SH",
           "quality_pct": 7.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603093_SH_南华期货.md",
@@ -22894,7 +22894,7 @@
           "market": "SH",
           "quality_pct": 78.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603300_SH_海南华铁.md",
@@ -22903,7 +22903,7 @@
           "market": "SH",
           "quality_pct": 99.6,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -23848,7 +23848,7 @@
     },
     "小家电": {
       "count": 23,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "001259_SZ_利仁科技.md",
@@ -23857,7 +23857,7 @@
           "market": "SZ",
           "quality_pct": 72.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002005_SZ_ST德豪.md",
@@ -23866,7 +23866,7 @@
           "market": "SZ",
           "quality_pct": 3.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002032_SZ_苏_泊_尔.md",
@@ -23875,7 +23875,7 @@
           "market": "SZ",
           "quality_pct": 83.9,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002242_SZ_九阳股份.md",
@@ -23884,7 +23884,7 @@
           "market": "SZ",
           "quality_pct": 78.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002403_SZ_爱仕达.md",
@@ -23893,7 +23893,7 @@
           "market": "SZ",
           "quality_pct": 14.4,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002614_SZ_奥佳华.md",
@@ -23902,7 +23902,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002705_SZ_新宝股份.md",
@@ -23911,7 +23911,7 @@
           "market": "SZ",
           "quality_pct": 62.1,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002959_SZ_小熊电器.md",
@@ -23920,7 +23920,7 @@
           "market": "SZ",
           "quality_pct": 56.0,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "003023_SZ_彩虹集团.md",
@@ -23929,7 +23929,7 @@
           "market": "SZ",
           "quality_pct": 27.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_小家电_产业信息层级.md",
@@ -23947,7 +23947,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300824_SZ_北鼎股份.md",
@@ -23956,7 +23956,7 @@
           "market": "SZ",
           "quality_pct": 63.5,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "301187_SZ_欧圣电气.md",
@@ -23965,7 +23965,7 @@
           "market": "SZ",
           "quality_pct": 30.1,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "301332_SZ_德尔玛.md",
@@ -23974,7 +23974,7 @@
           "market": "SZ",
           "quality_pct": 51.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603215_SH_比依股份.md",
@@ -23983,7 +23983,7 @@
           "market": "SH",
           "quality_pct": 37.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603219_SH_富佳股份.md",
@@ -23992,7 +23992,7 @@
           "market": "SH",
           "quality_pct": 38.9,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603355_SH_莱克电气.md",
@@ -24001,7 +24001,7 @@
           "market": "SH",
           "quality_pct": 73.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603486_SH_科沃斯.md",
@@ -24010,7 +24010,7 @@
           "market": "SH",
           "quality_pct": 78.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603868_SH_飞科电器.md",
@@ -24019,7 +24019,7 @@
           "market": "SH",
           "quality_pct": 68.2,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605555_SH_德昌股份.md",
@@ -24028,7 +24028,7 @@
           "market": "SH",
           "quality_pct": 36.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "688169_SH_石头科技.md",
@@ -24037,7 +24037,7 @@
           "market": "SH",
           "quality_pct": 55.8,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "688793_SH_倍轻松.md",
@@ -24046,7 +24046,7 @@
           "market": "SH",
           "quality_pct": 5.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "920081_BJ_欧伦电气.md",
@@ -24055,7 +24055,7 @@
           "market": "BJ",
           "quality_pct": 0.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -27844,7 +27844,7 @@
     },
     "普钢": {
       "count": 23,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000709_SZ_河钢股份.md",
@@ -27853,7 +27853,7 @@
           "market": "SZ",
           "quality_pct": 90.4,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000717_SZ_中南股份.md",
@@ -27862,7 +27862,7 @@
           "market": "SZ",
           "quality_pct": 5.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000761_SZ_本钢板材.md",
@@ -27871,7 +27871,7 @@
           "market": "SZ",
           "quality_pct": 4.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000778_SZ_新兴铸管.md",
@@ -27880,7 +27880,7 @@
           "market": "SZ",
           "quality_pct": 87.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000898_SZ_鞍钢股份.md",
@@ -27889,7 +27889,7 @@
           "market": "SZ",
           "quality_pct": 18.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000932_SZ_华菱钢铁.md",
@@ -27898,7 +27898,7 @@
           "market": "SZ",
           "quality_pct": 50.8,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "000959_SZ_首钢股份.md",
@@ -27907,7 +27907,7 @@
           "market": "SZ",
           "quality_pct": 83.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002110_SZ_三钢闽光.md",
@@ -27916,7 +27916,7 @@
           "market": "SZ",
           "quality_pct": 72.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_普钢_产业信息层级.md",
@@ -27934,7 +27934,7 @@
           "market": "SH",
           "quality_pct": 88.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600019_SH_宝钢股份.md",
@@ -27943,7 +27943,7 @@
           "market": "SH",
           "quality_pct": 90.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600022_SH_山东钢铁.md",
@@ -27952,7 +27952,7 @@
           "market": "SH",
           "quality_pct": 75.5,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600126_SH_杭钢股份.md",
@@ -27961,7 +27961,7 @@
           "market": "SH",
           "quality_pct": 89.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600231_SH_凌钢股份.md",
@@ -27970,7 +27970,7 @@
           "market": "SH",
           "quality_pct": 5.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600307_SH_酒钢宏兴.md",
@@ -27979,7 +27979,7 @@
           "market": "SH",
           "quality_pct": 6.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600569_SH_安阳钢铁.md",
@@ -27988,7 +27988,7 @@
           "market": "SH",
           "quality_pct": 2.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600581_SH__ST八钢.md",
@@ -27997,7 +27997,7 @@
           "market": "SH",
           "quality_pct": 28.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600782_SH_新钢股份.md",
@@ -28006,7 +28006,7 @@
           "market": "SH",
           "quality_pct": 70.5,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600808_SH_马钢股份.md",
@@ -28015,7 +28015,7 @@
           "market": "SH",
           "quality_pct": 7.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "601003_SH_柳钢股份.md",
@@ -28024,7 +28024,7 @@
           "market": "SH",
           "quality_pct": 75.8,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "601005_SH_重庆钢铁.md",
@@ -28033,7 +28033,7 @@
           "market": "SH",
           "quality_pct": 10.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "601686_SH_友发集团.md",
@@ -28042,7 +28042,7 @@
           "market": "SH",
           "quality_pct": 61.0,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603878_SH_武进不锈.md",
@@ -28051,7 +28051,7 @@
           "market": "SH",
           "quality_pct": 86.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -43156,7 +43156,7 @@
     },
     "装修装饰Ⅱ": {
       "count": 23,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "002047_SZ__ST宝鹰.md",
@@ -43165,7 +43165,7 @@
           "market": "SZ",
           "quality_pct": 10.5,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002081_SZ_金_螳_螂.md",
@@ -43174,7 +43174,7 @@
           "market": "SZ",
           "quality_pct": 25.9,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002163_SZ_海南发展.md",
@@ -43183,7 +43183,7 @@
           "market": "SZ",
           "quality_pct": 3.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002375_SZ_亚厦股份.md",
@@ -43192,7 +43192,7 @@
           "market": "SZ",
           "quality_pct": 34.3,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002482_SZ_广田集团.md",
@@ -43201,7 +43201,7 @@
           "market": "SZ",
           "quality_pct": 0.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002620_SZ_ST瑞和.md",
@@ -43210,7 +43210,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002713_SZ_东易日盛.md",
@@ -43219,7 +43219,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002789_SZ_ST建艺.md",
@@ -43228,7 +43228,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002811_SZ_郑中设计.md",
@@ -43237,7 +43237,7 @@
           "market": "SZ",
           "quality_pct": 56.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002822_SZ_ST中装.md",
@@ -43246,7 +43246,7 @@
           "market": "SZ",
           "quality_pct": 0.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002830_SZ_名雕股份.md",
@@ -43255,7 +43255,7 @@
           "market": "SZ",
           "quality_pct": 71.3,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002856_SZ_ST美芝.md",
@@ -43264,7 +43264,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002963_SZ_豪尔赛.md",
@@ -43273,7 +43273,7 @@
           "market": "SZ",
           "quality_pct": 14.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002989_SZ_中天精装.md",
@@ -43282,7 +43282,7 @@
           "market": "SZ",
           "quality_pct": 10.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_装修装饰Ⅱ_产业信息层级.md",
@@ -43300,7 +43300,7 @@
           "market": "SZ",
           "quality_pct": 6.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "300621_SZ_维业股份.md",
@@ -43309,7 +43309,7 @@
           "market": "SZ",
           "quality_pct": 17.7,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600234_SH_科新发展.md",
@@ -43318,7 +43318,7 @@
           "market": "SH",
           "quality_pct": 29.6,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "601886_SH_江河集团.md",
@@ -43327,7 +43327,7 @@
           "market": "SH",
           "quality_pct": 63.3,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603030_SH_全筑股份.md",
@@ -43336,7 +43336,7 @@
           "market": "SH",
           "quality_pct": 1.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603137_SH_恒尚节能.md",
@@ -43345,7 +43345,7 @@
           "market": "SH",
           "quality_pct": 66.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603828_SH_ST利达.md",
@@ -43354,7 +43354,7 @@
           "market": "SZ",
           "quality_pct": 0.0,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605287_SH_德才股份.md",
@@ -43363,7 +43363,7 @@
           "market": "SH",
           "quality_pct": 67.2,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },
@@ -49576,7 +49576,7 @@
     },
     "造纸": {
       "count": 25,
-      "status": "pending",
+      "status": "in_progress",
       "companies": [
         {
           "file": "000488_SZ_ST晨鸣.md",
@@ -49585,7 +49585,7 @@
           "market": "SZ",
           "quality_pct": 0.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002012_SZ_凯恩股份.md",
@@ -49594,7 +49594,7 @@
           "market": "SZ",
           "quality_pct": 32.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002067_SZ_景兴纸业.md",
@@ -49603,7 +49603,7 @@
           "market": "SZ",
           "quality_pct": 27.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002078_SZ_太阳纸业.md",
@@ -49612,7 +49612,7 @@
           "market": "SZ",
           "quality_pct": 71.6,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002235_SZ_安妮股份.md",
@@ -49621,7 +49621,7 @@
           "market": "SZ",
           "quality_pct": 31.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "002521_SZ_齐峰新材.md",
@@ -49630,7 +49630,7 @@
           "market": "SZ",
           "quality_pct": 59.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "00_造纸_产业信息层级.md",
@@ -49648,7 +49648,7 @@
           "market": "SZ",
           "quality_pct": 29.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600103_SH_青山纸业.md",
@@ -49657,7 +49657,7 @@
           "market": "SH",
           "quality_pct": 59.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600235_SH_民丰特纸.md",
@@ -49666,7 +49666,7 @@
           "market": "SH",
           "quality_pct": 87.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600308_SH_华泰股份.md",
@@ -49675,7 +49675,7 @@
           "market": "SH",
           "quality_pct": 12.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600356_SH_恒丰纸业.md",
@@ -49684,7 +49684,7 @@
           "market": "SH",
           "quality_pct": 59.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600433_SH_冠豪高新.md",
@@ -49693,7 +49693,7 @@
           "market": "SH",
           "quality_pct": 34.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600567_SH_山鹰国际.md",
@@ -49702,7 +49702,7 @@
           "market": "SH",
           "quality_pct": 7.1,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600793_SH_宜宾纸业.md",
@@ -49711,7 +49711,7 @@
           "market": "SH",
           "quality_pct": 53.8,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600963_SH_岳阳林纸.md",
@@ -49720,7 +49720,7 @@
           "market": "SH",
           "quality_pct": 56.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "600966_SH_博汇纸业.md",
@@ -49729,7 +49729,7 @@
           "market": "SH",
           "quality_pct": 79.7,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603165_SH_荣晟环保.md",
@@ -49738,7 +49738,7 @@
           "market": "SH",
           "quality_pct": 20.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603284_SH_林平发展.md",
@@ -49747,7 +49747,7 @@
           "market": "SH",
           "quality_pct": 35.1,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603733_SH_仙鹤股份.md",
@@ -49756,7 +49756,7 @@
           "market": "SH",
           "quality_pct": 56.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "603863_SH_松炀资源.md",
@@ -49765,7 +49765,7 @@
           "market": "SH",
           "quality_pct": 3.4,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605007_SH_五洲特纸.md",
@@ -49774,7 +49774,7 @@
           "market": "SH",
           "quality_pct": 34.9,
           "tier_class": "垃圾型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605377_SH_华旺科技.md",
@@ -49783,7 +49783,7 @@
           "market": "SH",
           "quality_pct": 79.9,
           "tier_class": "投资型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "605500_SH_森林包装.md",
@@ -49792,7 +49792,7 @@
           "market": "SH",
           "quality_pct": 89.6,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         },
         {
           "file": "920288_BJ_华大海天.md",
@@ -49801,7 +49801,7 @@
           "market": "BJ",
           "quality_pct": 0.0,
           "tier_class": "投机型",
-          "status": "pending"
+          "status": "done"
         }
       ]
     },

@@ -2,8 +2,8 @@
   "newLinkFormat": "shortest",
   "useMarkdownLinks": false,
   "showUnsupportedFiles": true,
-  "attachmentFolderPath": "04_Resources/attachments",
-  "newFileLocation": "00_Inbox",
+  "attachmentFolderPath": "raw/assets",
+  "newFileLocation": "raw/inbox",
   "alwaysUpdateLinks": true,
   "pdfExportSettings": {
     "pageSize": "Letter",

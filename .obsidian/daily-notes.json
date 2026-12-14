@@ -1,5 +1,5 @@
 {
     "template":  "05_Templates/Daily_Template",
-    "folder":  "01_Daily",
+    "folder":  "raw/daily",
     "format":  "YYYY-MM-DD"
 }
