@@ -671,3 +671,7 @@ status: active
 ## [2026-12-19] ingest | n8n × InfoML 自动多源情报研判
 - 触发方式：n8n → InfoML HTTP API (`/report/save`)
 - 新增/更新：`wiki/syntheses/2026-12-19-多源情报与选题研判.md`、`wiki/index.md`
+
+## [2026-12-19] ingest | 金融线 n8n × InfoML 自动投研研判
+- 触发方式：n8n → `/finance/report/save`
+- 产物：`wiki/syntheses/2026-12-19-金融多源情报研判.md`
