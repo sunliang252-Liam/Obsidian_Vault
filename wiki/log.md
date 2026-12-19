@@ -656,3 +656,18 @@ status: active
 - 批量更新：`raw/companies/` 下 5,468 份公司页面写入 `<!-- audit-100q:start/end -->` 区块及 frontmatter（`veto_count` / `veto_flags` / `data_credibility` / `profit_sustainability`）
 - 同步产出：`D:\Workspace\trend-intel-cli\runtime\ashare_100q_audit_20261215.csv`（含 `core_driver` / `core_risk` / `key_contradiction` 全量字段）
 - 更新：wiki/index.md、wiki/log.md
+
+## [2026-12-19] ingest | InfoML 多源语料库搭建与首期深度研判
+- 原始资料：财联社 7×24 电报（23 条）、金十快讯/文章（42 条）、Tushare 龙虎榜与估值（30 条）、`raw/daily/2026-12-18_公告机会日报-盘后.md` 与 `2026-12-18_资金异动.md`（109 条）、`ashare_100q_audit_20261215.csv`（5,569 家排雷红线）及 `F:\上市公司年报_MD\`（索引 5,599 份）
+- 工程落盘：`D:\Workspace\InfoML\`（`corpus.db` SQLite+FTS5 语料库、TF-IDF 去重聚类与 LightGBM 底座、输出 `outputs/llm_context_2026-12-19.md` 与 `outputs/report_2026-12-19.md`）；同步信号至 `D:\Workspace\ths-bridge\outbox\signals\signals_2026-12-19.json`
+- 新增：`wiki/syntheses/2026-12-19-多源情报与选题研判.md`
+- 更新：`wiki/index.md`、`wiki/log.md`
+- 备注：同花顺 `ths-bridge/inbox/` 尚未收到客户端导出；LightGBM 处于冷启动阶段（待积累 >=30 条人工反馈后自动接管打分）
+
+## [2026-12-19] ingest | n8n × InfoML 自动多源情报研判
+- 触发方式：n8n → InfoML HTTP API (`/report/save`)
+- 新增/更新：`wiki/syntheses/2026-12-19-多源情报与选题研判.md`、`wiki/index.md`
+
+## [2026-12-19] ingest | n8n × InfoML 自动多源情报研判
+- 触发方式：n8n → InfoML HTTP API (`/report/save`)
+- 新增/更新：`wiki/syntheses/2026-12-19-多源情报与选题研判.md`、`wiki/index.md`
