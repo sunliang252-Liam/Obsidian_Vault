@@ -3,7 +3,7 @@ title: 索引
 type: overview
 tags: [index]
 created: 2026-11-28
-updated: 2026-12-19
+updated: 2026-12-20
 sources: []
 status: active
 ---
@@ -100,6 +100,8 @@ status: active
 - [[2026-12-19-多源情报与选题研判]] — InfoML 本地语料库首期 204 条多源情报（财联社+金十+Tushare+Obsidian 公告/资金）× 100 问红线交叉研判：AI 核电/高息债分化、黄金 ETF 逆势增持 14.2 吨、尊界 V800 联合通报、龙虎榜红线分层与 3 个自媒体选题包（2026-12-19）
 
 - [[2026-12-19-金融多源情报研判]] — 金融线 n8n × InfoML 多源投研采集、100 问排雷与 DeepSeek 研判（2026-12-19）
+
+- [[2026-12-20-金融多源情报研判]] — 金融线 n8n × InfoML 多源投研采集、100 问排雷与 DeepSeek 研判（2026-12-20）
 
 ## 对比（comparisons）
 
